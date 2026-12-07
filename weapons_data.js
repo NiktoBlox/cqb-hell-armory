@@ -1,4 +1,4 @@
-// CQB HELL WEAPONS DATABASE // V2.2 WITH VERIFIED OFFICIAL WIKI LINKS
+// CQB HELL WEAPONS DATABASE // V2.3 (139 WEAPONS)
 var CQB_DATA = {
   "categories": {
     "primary": {
@@ -48728,7 +48728,7 @@ var CQB_DATA = {
       "cat_main": "tertiary",
       "cat_sub": "event",
       "image_local": "images/Hand_Crossbow.png",
-      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/6/62/Hand_Crossbow.png/revision/latest/scale-to-width-down/239?cb=20261023185023",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/6/62/Hand_Crossbow.png/revision/latest?cb=20261023185023",
       "stats": {
         "weapon_class": {
           "en": "TBA",
@@ -55905,6 +55905,188 @@ var CQB_DATA = {
         }
       },
       "wiki_url": "https://cqb-hell.fandom.com/wiki/Machete"
+    },
+    {
+      "id": "Ballistic_Shield",
+      "name": "Ballistic Shield",
+      "filename": "Ballistic Shield.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/Ballistic_Shield.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/0/0b/Ballistic_Shield.png/revision/latest?cb=20261129171247",
+      "irl_counterpart": "Tactical Ballistic Shield",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Ballistic_Shield",
+      "stats": {
+        "weapon_class": {
+          "en": "Shield",
+          "tc": "防彈盾牌",
+          "sc": "防弹盾牌"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Shield Bash",
+          "tc": "盾擊防禦",
+          "sc": "盾击防御"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "N/A",
+          "tc": "N/A",
+          "sc": "N/A"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Marketplace or Rare Enemy Drop",
+        "availability_i18n": {
+          "en": "Marketplace or Rare Enemy Drop",
+          "tc": "僅限市場交易，或擊殺敵人低機率掉落",
+          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+        }
+      },
+      "overview": {
+        "en": "The Ballistic Shield is a heavy-duty, operator-grade defensive system engineered to provide mobile ballistic coverage in high-intensity close-quarters engagements. Featuring reinforced composite plating and an integrated transparent viewport for situational awareness, this deployable asset allows operators to absorb incoming small-arms fire while advancing on fortified positions or reviving downed teammates under suppression. Due to its substantial mass, sprinting is entirely disabled while equipped, and movement speed is reduced by 25% when actively held (hotfixed from 50%) and by 10% when holstered (hotfixed from 20%).",
+        "tc": "Ballistic Shield（防彈盾牌）是一款特戰級重型防禦裝備，專為高強度室內近戰提供移動式彈道掩護。盾身採用強化複合裝甲板並配備透明防彈觀察窗，讓尖兵能在密集火力下安全推進突破防線，或掩護救助倒地隊友。因重量沉重，裝備防彈盾牌時將完全無法衝刺；主動舉盾時移動速度降低 25%（熱修前為 50%），收納背負時移動速度降低 10%（熱修前為 20%）。",
+        "sc": "Ballistic Shield（防弹盾牌）是一款特战级重型防御装备，专为高强度室内近战提供移动式弹道掩护。盾身采用强化复合装甲板并配备透明防弹观察窗，让尖兵能在密集火力下安全推进突破防线，或掩护救助倒地队友。因重量沉重，装备防弹盾牌时将完全无法冲刺；主动举盾时移动速度降低 25%（热修前为 50%），收纳背负时移动速度降低 10%（热修前为 20%）。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準盾擊",
+            "sc": "标准盾击"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
+            },
+            "body": {
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
+            },
+            "limbs": {
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [],
+      "intel": [
+        {
+          "id": "Mobility Hotfix",
+          "title": {
+            "en": "Mobility Balance Note",
+            "tc": "機動性平衡紀錄",
+            "sc": "机动性平衡纪录"
+          },
+          "dossier": {
+            "en": "Sprinting is completely disabled while equipped. Movement penalty was hotfixed from -50% to -25% when actively held, and from -20% to -10% when holstered.",
+            "tc": "裝備時完全禁用衝刺。官方已將舉盾移動懲罰由原本的 -50% 熱修優化為 -25%，背負收納懲罰則由 -20% 優化為 -10%。",
+            "sc": "装备时完全禁用冲刺。官方已将举盾移动惩罚由原本的 -50% 热修优化为 -25%，背负收纳惩罚则由 -20% 优化为 -10%。"
+          }
+        }
+      ],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "Mobile Ballistic Cover & Pointman Shield",
+          "tc": "移動彈道掩體與破門先鋒盾牌",
+          "sc": "移动弹道掩体与破门先锋盾牌"
+        },
+        "pros": {
+          "en": [
+            "Absorbs incoming small-arms fire to safely breach corridors and revive teammates",
+            "Transparent viewport preserves full frontal situational awareness",
+            "Zero ammo dependency and zero jamming risk in the Tertiary slot"
+          ],
+          "tc": [
+            "可吸收正面輕武器火力，安全推進走廊或掩護救援倒地隊友",
+            "內建透明防彈觀察窗，舉盾推進同時保持完整正面視野",
+            "特殊欄位裝備，無彈藥消耗且絕不卡彈"
+          ],
+          "sc": [
+            "可吸收正面轻武器火力，安全推进走廊或掩护救援倒地队友",
+            "内建透明防弹观察窗，举盾推进同时保持完整正面视野",
+            "特殊栏位装备，无弹药消耗且绝不卡弹"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Disables sprinting entirely; -25% move speed when held and -10% when holstered",
+            "Very Low - Low melee bash damage and no attachment slots"
+          ],
+          "tc": [
+            "完全無法衝刺；舉盾降速 25%、背負仍降速 10%",
+            "直接盾擊傷害僅為極低至低，且無任何配件改裝槽位"
+          ],
+          "sc": [
+            "完全无法冲刺；举盾降速 25%、背负仍降速 10%",
+            "直接盾击伤害仅为极低至低，且无任何配件改装槽位"
+          ]
+        },
+        "tips": {
+          "en": "Lead squad entries into fortified rooms while teammates fire from behind your cover, or draw enemy fire to safely revive downed allies.",
+          "tc": "擔任小隊破門尖兵吸引正面火力，讓身後隊友安心輸出清房，或在敵軍壓制下作為移動掩體救援倒地隊友。",
+          "sc": "担任小队破门尖兵吸引正面火力，让身后队友安心输出清房，或在敌军压制下作为移动掩体救援倒地队友。"
+        }
+      }
     }
   ],
   "ammo_guide": [

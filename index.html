@@ -358,7 +358,7 @@
     /* Search & Advanced Filter Row */
     .filter-controls-grid {
       display: grid;
-      grid-template-columns: 2fr repeat(4, 1fr) auto;
+      grid-template-columns: 1.8fr repeat(5, 1fr) auto;
       gap: 10px;
       align-items: center;
       padding-top: 10px;
@@ -1790,6 +1790,7 @@
             <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
             <input type="text" id="search-input" placeholder="Search weapon name, IRL counterpart, fire mode, contract...">
           </div>
+          <select id="filter-firemode" class="tactical-select" onchange="renderWeaponsGrid()"></select>
           <select id="filter-contract" class="tactical-select" onchange="renderWeaponsGrid()"></select>
           <select id="filter-wallbang" class="tactical-select" onchange="renderWeaponsGrid()"></select>
           <select id="filter-ammo" class="tactical-select" onchange="renderWeaponsGrid()"></select>
@@ -2042,6 +2043,7 @@
         globalVisitsLabel: "Global Total Visits: ",
         userVisitsLabel: "Your Visits: ",
         userVisitsUnit: " times",
+        filterFireModeAll: "🔥 All Fire Modes",
         filterContractAll: "🏢 All Contracts",
         filterWbAll: "🧱 All Wallbang",
         filterWb2: "🧱 2 Walls",
@@ -2137,6 +2139,7 @@
         globalVisitsLabel: "全站總造訪次數：",
         userVisitsLabel: "您的造訪次數：",
         userVisitsUnit: " 次",
+        filterFireModeAll: "🔥 全部射擊模式",
         filterContractAll: "🏢 全部軍工契約",
         filterWbAll: "🧱 全部穿牆能力",
         filterWb2: "🧱 穿透 2 面牆",
@@ -2232,6 +2235,7 @@
         globalVisitsLabel: "全站总访问次数：",
         userVisitsLabel: "您的访问次数：",
         userVisitsUnit: " 次",
+        filterFireModeAll: "🔥 全部射击模式",
         filterContractAll: "🏢 全部军工契约",
         filterWbAll: "🧱 全部穿墙能力",
         filterWb2: "🧱 穿透 2 面墙",
@@ -2386,6 +2390,20 @@
     function populateFilterSelects() {
       const t = I18N[currentLang];
 
+      // 0. Fire Modes (Localized + Count)
+      const fmSel = document.getElementById('filter-firemode');
+      const curFm = fmSel.value || 'all';
+      const fmMap = new Map();
+      CQB_DATA.weapons.forEach(w => {
+        const key = (w.stats.fire_mode?.en || 'TBA').trim();
+        const label = w.stats.fire_mode?.[currentLang] || key;
+        if (!fmMap.has(key)) fmMap.set(key, { label, count: 0 });
+        fmMap.get(key).count += 1;
+      });
+      const fmEntries = [...fmMap.entries()].sort((a, b) => b[1].count - a[1].count || a[0].localeCompare(b[0]));
+      fmSel.innerHTML = `<option value="all">${t.filterFireModeAll}</option>` +
+        fmEntries.map(([k, info]) => `<option value="${k}" ${curFm === k ? 'selected' : ''}>${info.label} (${info.count})</option>`).join('');
+
       // 1. Contracts
       const cSel = document.getElementById('filter-contract');
       const curC = cSel.value || 'all';
@@ -2430,6 +2448,7 @@
       currentSubCat = 'all';
       searchQuery = '';
       document.getElementById('search-input').value = '';
+      document.getElementById('filter-firemode').value = 'all';
       document.getElementById('filter-contract').value = 'all';
       document.getElementById('filter-wallbang').value = 'all';
       document.getElementById('filter-ammo').value = 'all';
@@ -2518,6 +2537,7 @@
 
     // ================= FILTER & SORT =================
     function getFilteredWeapons() {
+      const fmFilter = document.getElementById('filter-firemode')?.value || 'all';
       const cFilter = document.getElementById('filter-contract')?.value || 'all';
       const wbFilter = document.getElementById('filter-wallbang')?.value || 'all';
       const aFilter = document.getElementById('filter-ammo')?.value || 'all';
@@ -2527,6 +2547,7 @@
       let list = CQB_DATA.weapons.filter(w => {
         if (currentMainCat !== 'all' && w.cat_main !== currentMainCat) return false;
         if (currentSubCat !== 'all' && w.cat_sub !== currentSubCat) return false;
+        if (fmFilter !== 'all' && (w.stats.fire_mode?.en || 'TBA').trim() !== fmFilter) return false;
         if (cFilter !== 'all' && (w.stats.contract_key || w.stats.contract || 'None (Default)') !== cFilter) return false;
         if (wbFilter !== 'all' && String(getWallbangNum(w)) !== wbFilter) return false;
         if (tFilter !== 'all' && w.advisory.tier !== tFilter) return false;
