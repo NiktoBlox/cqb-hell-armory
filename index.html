@@ -171,6 +171,21 @@
       flex-wrap: wrap;
     }
 
+    .update-date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .update-date-badge strong { color: var(--cyan); }
+
     .author-badge {
       display: inline-flex;
       align-items: center;
@@ -1707,6 +1722,11 @@
       </nav>
 
       <div class="header-actions">
+        <div class="update-date-badge" title="Last Database Update (MM/DD/YYYY)">
+          <span>🕒</span>
+          <span id="ui-update-label">Updated: </span>
+          <strong>12/07/2026</strong>
+        </div>
         <a href="https://www.roblox.com/users/78257680" target="_blank" rel="noopener noreferrer" class="author-badge" title="NiktoBlox Roblox Profile">
           <span>🎖️</span>
           <span id="ui-author-label">Author: </span>
@@ -1945,6 +1965,7 @@
         navArmory: "Armory Codex",
         navLab: "Ammo & Attachments",
         authorLabel: "Author: ",
+        updateLabel: "Updated: ",
         teleTotal: "TOTAL ARSENAL",
         teleWb: "WALLBANG CAPABLE",
         teleAp: "ARMOR LETHAL PLATFORMS",
@@ -2038,6 +2059,7 @@
         navArmory: "武器軍械圖鑑",
         navLab: "彈藥與配件資料庫",
         authorLabel: "網站製作者：",
+        updateLabel: "更新時間：",
         teleTotal: "收錄武器總數",
         teleWb: "具備穿牆能力",
         teleAp: "穿甲級致命平台",
@@ -2131,6 +2153,7 @@
         navArmory: "武器军械图鉴",
         navLab: "弹药与配件数据库",
         authorLabel: "网站制作者：",
+        updateLabel: "更新时间：",
         teleTotal: "收录武器总数",
         teleWb: "具备穿墙能力",
         teleAp: "穿甲级致命平台",
@@ -2311,6 +2334,7 @@
       setText('ui-nav-armory', t.navArmory);
       setText('ui-nav-lab', t.navLab);
       setText('ui-author-label', t.authorLabel);
+      setText('ui-update-label', t.updateLabel);
       setText('ui-footer-author', t.authorLabel);
       setText('ui-tele-total', t.teleTotal);
       setText('ui-tele-wb', t.teleWb);
