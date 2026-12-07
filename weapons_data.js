@@ -54945,8 +54945,8 @@ var CQB_DATA = {
       "filename": "RPG22.html",
       "cat_main": "secondary",
       "cat_sub": "other_secondary",
-      "image_local": "images/placeholder.svg",
-      "image_remote": "",
+      "image_local": "images/RPG22.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/2/26/Background.png/revision/latest?cb=20261024120236",
       "irl_counterpart": "",
       "stats": {
         "weapon_class": {
