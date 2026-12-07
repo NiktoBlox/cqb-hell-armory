@@ -585,6 +585,7 @@
       border: 1px solid rgba(255,255,255,0.04);
       border-radius: 5px;
       padding: 5px 8px;
+      min-width: 0;
     }
     .mini-stat-lbl {
       font-family: var(--font-mono);
@@ -858,25 +859,35 @@
 
     .modal-body {
       padding: 20px 24px 28px;
+      flex: 1 1 auto;
+      min-height: 0;
       overflow-y: auto;
+      overflow-x: hidden;
       display: flex;
       flex-direction: column;
       gap: 18px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .modal-body > * {
+      flex-shrink: 0;
     }
 
     .modal-section {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      overflow: hidden;
+      flex-shrink: 0;
+      min-width: 0;
     }
     .modal-section-header {
       background: rgba(255, 255, 255, 0.025);
       border-bottom: 1px solid var(--border);
+      border-radius: 10px 10px 0 0;
       padding: 11px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 10px;
     }
     .modal-section-title {
@@ -948,6 +959,9 @@
       display: flex;
       flex-direction: column;
       gap: 4px;
+      min-width: 0;
+      word-break: break-word;
+      overflow-wrap: anywhere;
     }
     .profile-data-box .label {
       font-family: var(--font-mono);
@@ -964,7 +978,11 @@
     }
 
     /* Tactical Tables & Damage Badges */
-    .table-responsive { overflow-x: auto; }
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
     .tactical-table {
       width: 100%;
       border-collapse: collapse;
@@ -1023,7 +1041,7 @@
     .dmg-tba { background: rgba(255,255,255,0.04); color: var(--text-dim); border: 1px solid var(--border); }
 
     /* Overview, Slots, Intel, Advisory */
-    .overview-text { font-size: 14px; color: var(--text-main); line-height: 1.75; }
+    .overview-text { font-size: 14px; color: var(--text-main); line-height: 1.75; word-break: break-word; overflow-wrap: anywhere; }
 
     .slots-grid {
       display: grid;
@@ -1047,7 +1065,7 @@
       padding: 12px 14px;
     }
     .intel-card-title { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--cyan); margin-bottom: 5px; }
-    .intel-card-desc { font-size: 13px; color: var(--text-main); line-height: 1.65; }
+    .intel-card-desc { font-size: 13px; color: var(--text-main); line-height: 1.65; word-break: break-word; overflow-wrap: anywhere; }
 
     .advisory-box { display: flex; flex-direction: column; gap: 14px; }
     .advisory-role-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -1270,7 +1288,17 @@
     }
     .compare-dock.visible { transform: translateX(-50%) translateY(0); }
     .dock-title { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); font-weight: 700; white-space: nowrap; }
-    .dock-slots { display: flex; align-items: center; gap: 10px; }
+    .dock-slots { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+    @media (max-width: 640px) {
+      .modal-overlay { padding: 8px; }
+      .modal-container { max-height: 96vh; border-radius: 10px; }
+      .modal-header { padding: 12px 14px; }
+      .modal-body { padding: 14px 14px 22px; }
+      .compare-modal-container { width: 98vw; }
+      .comparison-vs-header { padding: 10px 14px; }
+      .scroll-nav-dock { right: 12px; bottom: 14px; }
+    }
     .dock-slot {
       width: 175px;
       height: 48px;
@@ -2688,7 +2716,7 @@
         <div class="vs-weapon-card">
           <img class="vs-weapon-img" src="${wA.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';">
           <div class="vs-weapon-meta">
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
               <h3>${wA.name}</h3>
               <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(0, this.value)">
                 ${renderWeaponSelectOptions(wA.id)}
@@ -2704,7 +2732,7 @@
         <div class="vs-weapon-card">
           <img class="vs-weapon-img" src="${wB.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';">
           <div class="vs-weapon-meta">
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
               <h3>${wB.name}</h3>
               <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(1, this.value)">
                 ${renderWeaponSelectOptions(wB.id)}
