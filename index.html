@@ -207,31 +207,40 @@
       box-shadow: 0 0 12px rgba(255, 90, 31, 0.25);
     }
 
-    .lang-switcher {
-      display: flex;
+    .lang-select-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .lang-select {
       background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 3px;
-      gap: 3px;
-    }
-    .lang-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-muted);
+      border: 1px solid var(--border-bright);
+      color: var(--text-main);
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 4px;
+      padding: 6px 28px 6px 11px;
+      border-radius: 6px;
       cursor: pointer;
-      transition: all 0.2s;
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
     }
-    .lang-btn:hover { color: #fff; }
-    .lang-btn.active {
-      background: var(--accent);
-      color: #000;
-      font-weight: 700;
+    .lang-select:hover, .lang-select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 10px rgba(255, 90, 31, 0.22);
+    }
+    .lang-select option {
+      background: #10141f;
+      color: #edf1f7;
+    }
+    .lang-select-arrow {
+      position: absolute;
+      right: 9px;
+      pointer-events: none;
+      font-size: 10px;
+      color: var(--accent);
     }
 
     /* ================= CONTAINER ================= */
@@ -1921,10 +1930,17 @@
           <span id="ui-author-label">Author: </span>
           <strong>NiktoBlox</strong>
         </a>
-        <div class="lang-switcher">
-          <button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
-          <button class="lang-btn" data-lang="tc" onclick="setLanguage('tc')">繁中</button>
-          <button class="lang-btn" data-lang="sc" onclick="setLanguage('sc')">简中</button>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" onchange="setLanguage(this.value)" aria-label="Language">
+            <option value="en">🇺🇸 English</option>
+            <option value="tc">🇹🇼 繁體中文</option>
+            <option value="sc">🇨🇳 简体中文</option>
+            <option value="ja">🇯🇵 日本語</option>
+            <option value="ko">🇰🇷 한국어</option>
+            <option value="ru">🇷🇺 Русский</option>
+            <option value="th">🇹🇭 ภาษาไทย</option>
+          </select>
+          <span class="lang-select-arrow">▾</span>
         </div>
       </div>
     </div>
@@ -2489,10 +2505,444 @@
           start_ammo_desc: "初始备弹 (高 → 低)",
           wb_desc: "穿墙能力 (2面 → 无)"
         }
-      }
+      ,
+      ja: {
+        "subtitle": "CQB HELL 高精度武器図鑑 & 2武器フリー比較システム",
+        "navHome": "ホーム",
+        "navArmory": "武器図鑑",
+        "navLab": "弾薬 & アタッチメント",
+        "authorLabel": "制作者：",
+        "updateLabel": "更新日：",
+        "teleTotal": "収録武器総数",
+        "teleWb": "壁貫通対応",
+        "teleAp": "徹甲致死プラットフォーム",
+        "teleAmmo": "特殊弾薬 / アタッチメント",
+        "searchPlaceholder": "武器名、実銃モデル、射撃モード、契約、トリビアを検索...",
+        "resetFilters": "↺ リセット",
+        "sortBy": "並び替え：",
+        "showing": "表示中：",
+        "weaponsUnit": "丁",
+        "allCategory": "すべての武器",
+        "viewDossier": "📖 詳細を見る",
+        "officialWiki": "公式Wiki",
+        "compare": "比較",
+        "compared": "選択済み",
+        "dockTitle": "⚖️ 武器比較システム (最大2丁)",
+        "slot1Empty": "[ スロット1：武器を選択 ]",
+        "slot2Empty": "[ スロット2：武器を選択 ]",
+        "startCompare": "⚡ 比較を開始",
+        "sec1Title": "1. 武器プロフィール // 基本スペック",
+        "sec2Title": "2. 弾薬タイプ & ダメージ表 (無装甲 / 装甲)",
+        "sec3Title": "3. DATA SHEET // 武器概要",
+        "sec4Title": "4. TACTICAL DATA // 🔧 対応スロット",
+        "sec5Title": "5. FIELD INTEL // 豆知識 & 背景情報",
+        "sec6Title": "6. 戦術アドバイス // おすすめ構成",
+        "weaponClass": "武器クラス",
+        "weaponSlot": "装備スロット",
+        "fireMode": "射撃モード",
+        "muzzleVelocity": "銃口初速",
+        "magCap": "装弾数",
+        "startingAmmo": "初期予備弾",
+        "wallbang": "壁貫通",
+        "canJam": "ジャム発生",
+        "jamChance": "ジャム確率",
+        "contract": "軍需契約",
+        "availability": "入手方法",
+        "irlLabel": "実銃モデル",
+        "ammoType": "弾薬タイプ",
+        "unarmored": "無装甲ターゲット",
+        "armored": "装甲ターゲット",
+        "head": "頭部",
+        "body": "胴体",
+        "limbs": "四肢",
+        "combatRole": "戦術ロール",
+        "pros": "長所 (Pros)",
+        "cons": "短所 (Cons)",
+        "loadoutTips": "推奨アタッチメント & 弾薬シナジー",
+        "opticsSlot": "🔧 対応スロット",
+        "compareTitle": "2武器フリー戦術比較",
+        "specMatrix": "スペック比較表",
+        "specParameter": "項目 / パラメータ",
+        "ammoCompareTitle": "💥 弾薬 & ダメージ比較マトリクス",
+        "ammoDirectMatchup": "標準弾 コアダメージ直接比較",
+        "supportedAmmoCount": "種の弾薬対応",
+        "verdictCQB": "🏆 近接戦 (CQB) 勝者",
+        "verdictRange": "🔭 中遠距離 & 壁貫通 勝者",
+        "verdictReliability": "🛡️ 信頼性 & 継戦能力 勝者",
+        "verdictOverall": "🎯 AI 戦術総合判定",
+        "limitToast": "比較できるのは最大2丁までです！1丁外してから選択してください。",
+        "addedToast": "比較リストに追加しました (最大2丁)。",
+        "noAmmoTable": "この武器のダメージデータは現在調査中です。",
+        "noSlotsText": "固定フレームのためアタッチメント装着不可。",
+        "noIntelText": "この武器のトリビア記録はまだありません。",
+        "noResults": "条件に一致する武器が見つかりません。フィルターをリセットしてください。",
+        "switchWeapon": "武器を変更",
+        "labTitle": "💥 CQB HELL // 公式特殊弾薬 & 弾道ガイド",
+        "labDesc": "CQB HELL の全10種特殊弾薬メカニズム（高級弾+30%初速、ゴム弾5回跳弾など）を網羅。",
+        "attTitle": "🔧 公式アタッチメント一覧",
+        "attDesc": "全光学サイト、マズル・サプレッサー、グリップ、レーザー＆ライトを収録。",
+        "filterByAmmo": "この弾薬に対応する武器を表示 →",
+        "globalVisitsLabel": "累計アクセス数：",
+        "userVisitsLabel": "あなたの訪問回数：",
+        "userVisitsUnit": " 回",
+        "filterFireModeAll": "🔥 すべての射撃モード",
+        "filterContractAll": "🏢 すべての契約",
+        "filterBtn": "詳細フィルター",
+        "filterModalTitle": "詳細フィルター（複数選択可）",
+        "filterMultiHint": "複数選択可",
+        "filterClearAll": "条件をクリア",
+        "filterConfirm": "適用する",
+        "filterGroupFireMode": "🔥 射撃モード",
+        "filterGroupContract": "🏢 軍需契約",
+        "filterGroupWallbang": "🧱 壁貫通能力",
+        "filterGroupAmmo": "💥 対応弾薬タイプ",
+        "filterGroupTier": "🏅 戦術ティア",
+        "filterWbAll": "🧱 すべて",
+        "filterWb2": "🧱 壁 2 枚貫通",
+        "filterWb1": "🧱 壁 1 枚貫通",
+        "filterWb0": "🧱 壁貫通なし",
+        "filterAmmoAll": "💥 すべての弾薬",
+        "filterTierAll": "🏅 すべてのティア",
+        "sortOptions": {
+                "name": "名前順 (A-Z)",
+                "tier_desc": "戦術ティア (S → C)",
+                "vel_desc": "銃口初速 (高 → 低)",
+                "mag_desc": "装弾数 (高 → 低)",
+                "start_ammo_desc": "初期予備弾 (高 → 低)",
+                "wb_desc": "壁貫通力 (2枚 → なし)"
+        }
+},
+      ko: {
+        "subtitle": "CQB HELL 정밀 무기 도감 & 2무기 자유 비교 시스템",
+        "navHome": "홈",
+        "navArmory": "무기 도감",
+        "navLab": "탄약 & 부착물",
+        "authorLabel": "제작자: ",
+        "updateLabel": "업데이트: ",
+        "teleTotal": "전체 수록 무기",
+        "teleWb": "벽 관통 가능",
+        "teleAp": "장갑 관통 치명 플랫폼",
+        "teleAmmo": "특수 탄약 / 부착물",
+        "searchPlaceholder": "무기명, 실총 모델, 사격 모드, 계약, 정보 검색...",
+        "resetFilters": "↺ 초기화",
+        "sortBy": "정렬 기준:",
+        "showing": "표시 중:",
+        "weaponsUnit": "정",
+        "allCategory": "전체 무기",
+        "viewDossier": "📖 상세 보기",
+        "officialWiki": "공식 위키",
+        "compare": "비교",
+        "compared": "선택됨",
+        "dockTitle": "⚖️ 무기 비교 시스템 (최대 2정)",
+        "slot1Empty": "[ 슬롯 1: 무기 선택 ]",
+        "slot2Empty": "[ 슬롯 2: 무기 선택 ]",
+        "startCompare": "⚡ 무기 비교 시작",
+        "sec1Title": "1. 무기 프로필 // 핵심 스펙",
+        "sec2Title": "2. 탄약 유형 & 데미지 표 (비무장 / 무장)",
+        "sec3Title": "3. DATA SHEET // 무기 개요",
+        "sec4Title": "4. TACTICAL DATA // 🔧 부착물 슬롯",
+        "sec5Title": "5. FIELD INTEL // 배경 정보 & 트리비아",
+        "sec6Title": "6. 전술 가이드 // 추천 세팅",
+        "weaponClass": "무기 분류",
+        "weaponSlot": "장착 슬롯",
+        "fireMode": "사격 모드",
+        "muzzleVelocity": "총구 탄속",
+        "magCap": "탄창 용량",
+        "startingAmmo": "초기 예비탄",
+        "wallbang": "벽 관통",
+        "canJam": "기능고장 여부",
+        "jamChance": "걸림 확률",
+        "contract": "군수 계약",
+        "availability": "획득 경로",
+        "irlLabel": "실총 원형",
+        "ammoType": "탄약 유형",
+        "unarmored": "비무장 표적",
+        "armored": "무장 표적",
+        "head": "머리",
+        "body": "몸통",
+        "limbs": "사지",
+        "combatRole": "전술 역할",
+        "pros": "전술적 장점 (Pros)",
+        "cons": "운용상 단점 (Cons)",
+        "loadoutTips": "추천 부착물 & 탄약 시너지",
+        "opticsSlot": "🔧 부착물 슬롯",
+        "compareTitle": "2무기 실시간 자유 비교",
+        "specMatrix": "핵심 스펙 비교표",
+        "specParameter": "항목 / 스펙",
+        "ammoCompareTitle": "💥 탄약 & 데미지 매트릭스 심층 비교",
+        "ammoDirectMatchup": "표준 탄약 핵심 데미지 직접 비교",
+        "supportedAmmoCount": "종 탄약 지원",
+        "verdictCQB": "🏆 근접전 (CQB) 승자",
+        "verdictRange": "🔭 중원거리 & 벽 관통 승자",
+        "verdictReliability": "🛡️ 신뢰성 & 지속력 승자",
+        "verdictOverall": "🎯 AI 전술 종합 판정",
+        "limitToast": "무기 비교는 최대 2정까지만 가능합니다! 하나를 제거 후 선택하세요.",
+        "addedToast": "비교 목록에 추가되었습니다 (최대 2정).",
+        "noAmmoTable": "이 무기의 탄약 데미지 데이터는 정리 중입니다.",
+        "noSlotsText": "고정형 플랫폼으로 모듈형 부착물 슬롯이 없습니다.",
+        "noIntelText": "이 무기에 기록된 배경 정보가 아직 없습니다.",
+        "noResults": "조건에 맞는 무기가 없습니다. 필터를 초기화해 보세요.",
+        "switchWeapon": "무기 변경",
+        "labTitle": "💥 CQB HELL // 공식 특수 탄약 & 탄도 가이드",
+        "labDesc": "CQB HELL의 공식 10종 특수 탄약 메커니즘(고급탄 +30% 탄속, 고무탄 5회 도탄 등)을 정리했습니다.",
+        "attTitle": "🔧 공식 부착물 전체 목록",
+        "attDesc": "모든 광학 조준경, 총구 소음기/보정기, 하부 그립, 레이저/손전등 목록입니다.",
+        "filterByAmmo": "이 탄약을 지원하는 무기 보기 →",
+        "globalVisitsLabel": "전체 누적 방문수: ",
+        "userVisitsLabel": "나의 방문 횟수: ",
+        "userVisitsUnit": " 회",
+        "filterFireModeAll": "🔥 전체 사격 모드",
+        "filterContractAll": "🏢 전체 계약",
+        "filterBtn": "상세 필터",
+        "filterModalTitle": "상세 필터 (다중 선택 가능)",
+        "filterMultiHint": "다중 선택",
+        "filterClearAll": "조건 초기화",
+        "filterConfirm": "적용",
+        "filterGroupFireMode": "🔥 사격 모드",
+        "filterGroupContract": "🏢 군수 계약",
+        "filterGroupWallbang": "🧱 벽 관통력",
+        "filterGroupAmmo": "💥 지원 탄약",
+        "filterGroupTier": "🏅 전술 티어",
+        "filterWbAll": "🧱 전체",
+        "filterWb2": "🧱 벽 2개 관통",
+        "filterWb1": "🧱 벽 1개 관통",
+        "filterWb0": "🧱 벽 관통 없음",
+        "filterAmmoAll": "💥 전체 탄약",
+        "filterTierAll": "🏅 전체 티어",
+        "sortOptions": {
+                "name": "이름순 (A-Z)",
+                "tier_desc": "전술 티어 (S → C)",
+                "vel_desc": "총구 탄속 (높음 → 낮음)",
+                "mag_desc": "탄창 용량 (높음 → 낮음)",
+                "start_ammo_desc": "초기 예비탄 (높음 → 낮음)",
+                "wb_desc": "벽 관통력 (2 → 0)"
+        }
+},
+      ru: {
+        "subtitle": "CQB HELL // ТАКТИЧЕСКИЙ СПРАВОЧНИК И СРАВНЕНИЕ ОРУЖИЯ",
+        "navHome": "Главная",
+        "navArmory": "Арсенал",
+        "navLab": "Патроны и обвесы",
+        "authorLabel": "Автор: ",
+        "updateLabel": "Обновлено: ",
+        "teleTotal": "ВСЕГО ОРУЖИЯ",
+        "teleWb": "ПРОБИТИЕ СТЕН",
+        "teleAp": "БРОНЕБОЙНЫЙ ЛЕТАЛ",
+        "teleAmmo": "ПАТРОНЫ / ОБВЕСЫ",
+        "searchPlaceholder": "Поиск по названию, прототипу, режиму огня, контракту...",
+        "resetFilters": "↺ Сброс",
+        "sortBy": "СОРТИРОВКА:",
+        "showing": "ПОКАЗАНО:",
+        "weaponsUnit": "ЕД.",
+        "allCategory": "ВЕСЬ АРСЕНАЛ",
+        "viewDossier": "📖 Досье",
+        "officialWiki": "Оф. Вики",
+        "compare": "Сравнить",
+        "compared": "Выбрано",
+        "dockTitle": "⚖️ СРАВНЕНИЕ ОРУЖИЯ (МАКС. 2)",
+        "slot1Empty": "[ Слот 1: Пусто ]",
+        "slot2Empty": "[ Слот 2: Пусто ]",
+        "startCompare": "⚡ СРАВНИТЬ",
+        "sec1Title": "1. ПРОФИЛЬ ОРУЖИЯ // ХАРАКТЕРИСТИКИ",
+        "sec2Title": "2. БОЕПРИПАСЫ И МАТРИЦА УРОНА",
+        "sec3Title": "3. DATA SHEET // ОБЗОР ОРУЖИЯ",
+        "sec4Title": "4. TACTICAL DATA // 🔧 СЛОТЫ ОБВЕСОВ",
+        "sec5Title": "5. FIELD INTEL // ФАКТЫ И ИСТОРИЯ",
+        "sec6Title": "6. ТАКТИЧЕСКИЕ РЕКОМЕНДАЦИИ",
+        "weaponClass": "Класс оружия",
+        "weaponSlot": "Слот",
+        "fireMode": "Режим огня",
+        "muzzleVelocity": "Скорость пули",
+        "magCap": "Магазин",
+        "startingAmmo": "Боезапас",
+        "wallbang": "Пробитие стен",
+        "canJam": "Клины",
+        "jamChance": "Шанс клина",
+        "contract": "Контракт",
+        "availability": "Получение",
+        "irlLabel": "Прототип",
+        "ammoType": "Тип патронов",
+        "unarmored": "Без брони",
+        "armored": "В броне",
+        "head": "Голова",
+        "body": "Тело",
+        "limbs": "Конечности",
+        "combatRole": "Боевая роль",
+        "pros": "Преимущества (Pros)",
+        "cons": "Недостатки (Cons)",
+        "loadoutTips": "Рекомендуемая сборка и патроны",
+        "opticsSlot": "🔧 Слоты обвесов",
+        "compareTitle": "ТАКТИЧЕСКОЕ СРАВНЕНИЕ ОРУЖИЯ",
+        "specMatrix": "МАТРИЦА ХАРАКТЕРИСТИК",
+        "specParameter": "Параметр",
+        "ammoCompareTitle": "💥 СРАВНЕНИЕ БОЕПРИПАСОВ И УРОНА",
+        "ammoDirectMatchup": "ПРЯМОЕ СРАВНЕНИЕ СТАНДАРТНЫХ ПАТРОНОВ",
+        "supportedAmmoCount": "типов патронов",
+        "verdictCQB": "🏆 Лидер ближнего боя (CQB)",
+        "verdictRange": "🔭 Лидер дальности и пробития",
+        "verdictReliability": "🛡️ Лидер надёжности",
+        "verdictOverall": "🎯 Тактический вердикт AI",
+        "limitToast": "Сравнение ограничено 2 единицами! Уберите одну перед добавлением.",
+        "addedToast": "Добавлено к сравнению (макс. 2).",
+        "noAmmoTable": "Данные по урону боеприпасов уточняются.",
+        "noSlotsText": "Модульные слоты обвесов отсутствуют.",
+        "noIntelText": "Записи с фактами для этого оружия отсутствуют.",
+        "noResults": "Оружие по вашим фильтрам не найдено. Попробуйте сбросить фильтры.",
+        "switchWeapon": "Сменить оружие",
+        "labTitle": "💥 CQB HELL // БАЗА БОЕПРИПАСОВ И БАЛЛИСТИКИ",
+        "labDesc": "Официальная механика всех 10 видов спецбоеприпасов CQB HELL.",
+        "attTitle": "🔧 КАТАЛОГ ОБВЕСОВ",
+        "attDesc": "Полный список прицелов, глушителей, рукояток, лазеров и фонарей.",
+        "filterByAmmo": "Показать оружие с этими патронами →",
+        "globalVisitsLabel": "Всего посещений: ",
+        "userVisitsLabel": "Ваши визиты: ",
+        "userVisitsUnit": " раз",
+        "filterFireModeAll": "🔥 Все режимы огня",
+        "filterContractAll": "🏢 Все контракты",
+        "filterBtn": "Фильтры",
+        "filterModalTitle": "ТАКТИЧЕСКИЕ ФИЛЬТРЫ (МУЛЬТИВЫБОР)",
+        "filterMultiHint": "Мультивыбор",
+        "filterClearAll": "Очистить",
+        "filterConfirm": "Применить",
+        "filterGroupFireMode": "🔥 Режим огня",
+        "filterGroupContract": "🏢 Контракт",
+        "filterGroupWallbang": "🧱 Пробитие стен",
+        "filterGroupAmmo": "💥 Поддерживаемые патроны",
+        "filterGroupTier": "🏅 Тактический тир",
+        "filterWbAll": "🧱 Все",
+        "filterWb2": "🧱 2 стены",
+        "filterWb1": "🧱 1 стена",
+        "filterWb0": "🧱 Без пробития",
+        "filterAmmoAll": "💥 Все патроны",
+        "filterTierAll": "🏅 Все тиры",
+        "sortOptions": {
+                "name": "Название (A-Z)",
+                "tier_desc": "Тир (S → C)",
+                "vel_desc": "Скорость пули (Выс → Низ)",
+                "mag_desc": "Магазин (Выс → Низ)",
+                "start_ammo_desc": "Боезапас (Выс → Низ)",
+                "wb_desc": "Пробитие стен (2 → 0)"
+        }
+},
+      th: {
+        "subtitle": "CQB HELL // คู่มืออาวุธและระบบเปรียบเทียบอาวุธแบบเรียลไทม์",
+        "navHome": "หน้าหลัก",
+        "navArmory": "คลังอาวุธ",
+        "navLab": "กระสุน & ของแต่ง",
+        "authorLabel": "ผู้สร้าง: ",
+        "updateLabel": "อัปเดต: ",
+        "teleTotal": "อาวุธทั้งหมด",
+        "teleWb": "ยิงทะลุกำแพงได้",
+        "teleAp": "เจาะเกราะถึงตาย",
+        "teleAmmo": "ชนิดกระสุน / ของแต่ง",
+        "searchPlaceholder": "ค้นหาชื่ออาวุธ, ต้นแบบจริง, โหมดยิง, สัญญา...",
+        "resetFilters": "↺ รีเซ็ต",
+        "sortBy": "เรียงตาม:",
+        "showing": "กำลังแสดง:",
+        "weaponsUnit": "กระบอก",
+        "allCategory": "คลังอาวุธทั้งหมด",
+        "viewDossier": "📖 ดูข้อมูล",
+        "officialWiki": "วิกิทางการ",
+        "compare": "เปรียบเทียบ",
+        "compared": "เลือกแล้ว",
+        "dockTitle": "⚖️ เปรียบเทียบอาวุธ (สูงสุด 2)",
+        "slot1Empty": "[ ช่อง 1: ว่าง ]",
+        "slot2Empty": "[ ช่อง 2: ว่าง ]",
+        "startCompare": "⚡ เริ่มเปรียบเทียบ",
+        "sec1Title": "1. ข้อมูลอาวุธ // สเปกหลัก",
+        "sec2Title": "2. ชนิดกระสุน & ตารางความเสียหาย",
+        "sec3Title": "3. DATA SHEET // ภาพรวมอาวุธ",
+        "sec4Title": "4. TACTICAL DATA // 🔧 ช่องติดตั้งของแต่ง",
+        "sec5Title": "5. FIELD INTEL // เกร็ดความรู้",
+        "sec6Title": "6. คำแนะนำทางยุทธวิธี",
+        "weaponClass": "ประเภทอาวุธ",
+        "weaponSlot": "ช่องสวมใส่",
+        "fireMode": "โหมดการยิง",
+        "muzzleVelocity": "ความเร็วกระสุน",
+        "magCap": "ความจุซองกระสุน",
+        "startingAmmo": "กระสุนเริ่มต้น",
+        "wallbang": "ยิงทะลุกำแพง",
+        "canJam": "โอกาสขัดลำกล้อง",
+        "jamChance": "อัตราขัดลำกล้อง",
+        "contract": "สัญญาองค์กร",
+        "availability": "ช่องทางได้รับ",
+        "irlLabel": "ต้นแบบจริง",
+        "ammoType": "ชนิดกระสุน",
+        "unarmored": "เป้าหมายไร้เกราะ",
+        "armored": "เป้าหมายสวมเกราะ",
+        "head": "หัว",
+        "body": "ลำตัว",
+        "limbs": "แขน/ขา",
+        "combatRole": "บทบาทการรบ",
+        "pros": "จุดเด่น (Pros)",
+        "cons": "ข้อจำกัด (Cons)",
+        "loadoutTips": "ของแต่งและกระสุนที่แนะนำ",
+        "opticsSlot": "🔧 ช่องของแต่ง",
+        "compareTitle": "เปรียบเทียบอาวุธแบบตัวต่อตัว",
+        "specMatrix": "ตารางเปรียบเทียบสเปก",
+        "specParameter": "หัวข้อ / สเปก",
+        "ammoCompareTitle": "💥 เปรียบเทียบกระสุนและดาเมจ",
+        "ammoDirectMatchup": "เทียบดาเมจกระสุนมาตรฐานโดยตรง",
+        "supportedAmmoCount": "ชนิดกระสุนที่รองรับ",
+        "verdictCQB": "🏆 ชนะด้านระยะประชิด (CQB)",
+        "verdictRange": "🔭 ชนะด้านระยะไกล & ทะลุกำแพง",
+        "verdictReliability": "🛡️ ชนะด้านความเสถียร",
+        "verdictOverall": "🎯 บทสรุปยุทธวิธี AI",
+        "limitToast": "เปรียบเทียบได้สูงสุด 2 กระบอกเท่านั้น! กรุณาลบออกก่อนเลือกใหม่",
+        "addedToast": "เพิ่มลงในรายการเปรียบเทียบแล้ว (สูงสุด 2)",
+        "noAmmoTable": "กำลังรวบรวมข้อมูลตารางดาเมจกระสุน",
+        "noSlotsText": "อาวุธโครงสร้างคงที่ ไม่รองรับช่องติดตั้งของแต่ง",
+        "noIntelText": "ยังไม่มีบันทึกเกร็ดความรู้สำหรับอาวุธนี้",
+        "noResults": "ไม่พบอาวุธที่ตรงตามเงื่อนไข ลองกดรีเซ็ตตัวกรองดูนะครับ",
+        "switchWeapon": "เปลี่ยนอาวุธ",
+        "labTitle": "💥 CQB HELL // คู่มือกระสุนพิเศษและของแต่ง",
+        "labDesc": "ข้อมูลกลไกกระสุนพิเศษทั้ง 10 ชนิดใน CQB HELL อย่างเป็นทางการ",
+        "attTitle": "🔧 รายการของแต่งทางการทั้งหมด",
+        "attDesc": "รวมกล้องเล็ง ท่อเก็บเสียง ด้ามจับ เลเซอร์ และไฟฉายยุทธวิธีทั้งหมด",
+        "filterByAmmo": "กรองอาวุธที่ใช้กระสุนนี้ →",
+        "globalVisitsLabel": "ยอดเข้าชมรวมทั้งหมด: ",
+        "userVisitsLabel": "จำนวนครั้งที่คุณเข้าชม: ",
+        "userVisitsUnit": " ครั้ง",
+        "filterFireModeAll": "🔥 โหมดยิงทั้งหมด",
+        "filterContractAll": "🏢 สัญญาทั้งหมด",
+        "filterBtn": "ตัวกรองขั้นสูง",
+        "filterModalTitle": "ตัวกรองขั้นสูง (เลือกได้หลายข้อ)",
+        "filterMultiHint": "เลือกได้หลายข้อ",
+        "filterClearAll": "ล้างเงื่อนไข",
+        "filterConfirm": "ยืนยัน",
+        "filterGroupFireMode": "🔥 โหมดการยิง",
+        "filterGroupContract": "🏢 สัญญาองค์กร",
+        "filterGroupWallbang": "🧱 การยิงทะลุกำแพง",
+        "filterGroupAmmo": "💥 ชนิดกระสุนที่รองรับ",
+        "filterGroupTier": "🏅 ระดับอาวุธ (Tier)",
+        "filterWbAll": "🧱 ทั้งหมด",
+        "filterWb2": "🧱 ทะลุ 2 กำแพง",
+        "filterWb1": "🧱 ทะลุ 1 กำแพง",
+        "filterWb0": "🧱 ไม่ทะลุกำแพง",
+        "filterAmmoAll": "💥 กระสุนทั้งหมด",
+        "filterTierAll": "🏅 ทุกระดับ",
+        "sortOptions": {
+                "name": "ชื่อ (A-Z)",
+                "tier_desc": "ระดับ Tier (S → C)",
+                "vel_desc": "ความเร็วกระสุน (สูง → ต่ำ)",
+                "mag_desc": "ความจุซอง (สูง → ต่ำ)",
+                "start_ammo_desc": "กระสุนเริ่มต้น (สูง → ต่ำ)",
+                "wb_desc": "ทะลุกำแพง (2 → 0)"
+        }
+}
     };
 
     // ================= HELPERS =================
+    const SUPPORTED_LANGS = ['en', 'tc', 'sc', 'ja', 'ko', 'ru', 'th'];
+    function L(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[currentLang] || obj.en || '';
+    }
+    function L_arr(obj) {
+      if (!obj) return [];
+      return obj[currentLang] || obj.en || [];
+    }
     function showToast(msg) {
       const el = document.getElementById('toast');
       el.textContent = msg;
@@ -2516,7 +2966,7 @@
         (a.id === 'ap' && low.includes('ap')) ||
         (a.id === 'high_grade' && low.includes('high grade'))
       );
-      return found ? found.tags[currentLang].join(' · ') : '';
+      return found ? L_arr(found.tags).join(' · ') : '';
     }
 
     function getAmmoFullDesc(ammoEn) {
@@ -2527,20 +2977,20 @@
         (a.id === 'ap' && low.includes('ap')) ||
         (a.id === 'high_grade' && low.includes('high grade'))
       );
-      return found ? found.desc[currentLang] : '';
+      return found ? L(found.desc) : '';
     }
 
     function renderDamageBadge(val) {
       if (!val) return `<span class="dmg-badge dmg-tba">TBA</span>`;
       const s = val.toLowerCase();
       let cls = 'dmg-tba';
-      if (s.includes('armor lethal') || s.includes('穿甲')) cls = 'dmg-armor-lethal';
-      else if (s.includes('lethal') || s.includes('致命')) cls = 'dmg-lethal';
-      else if (s.includes('very high') || s.includes('非常高')) cls = 'dmg-vhigh';
-      else if (s.includes('high') || s.includes('高')) cls = 'dmg-high';
-      else if (s.includes('mid') || s.includes('中')) cls = 'dmg-mid';
-      else if (s.includes('very low') || s.includes('極低') || s.includes('极低')) cls = 'dmg-vlow';
-      else if (s.includes('low') || s.includes('低')) cls = 'dmg-low';
+      if (s.includes('armor lethal') || s.includes('穿甲') || s.includes('徹甲') || s.includes('장갑 관통') || s.includes('бронебойный') || s.includes('เจาะเกราะ')) cls = 'dmg-armor-lethal';
+      else if (s.includes('lethal') || s.includes('致命') || s.includes('致死') || s.includes('치명') || s.includes('летальный') || s.includes('ถึงตาย')) cls = 'dmg-lethal';
+      else if (s.includes('very high') || s.includes('非常高') || s.includes('非常に高') || s.includes('매우 높음') || s.includes('очень высокий') || s.includes('สูงมาก')) cls = 'dmg-vhigh';
+      else if (s.includes('high') || s.includes('高') || s.includes('높음') || s.includes('высокий') || s.includes('สูง')) cls = 'dmg-high';
+      else if (s.includes('mid') || s.includes('中') || s.includes('중간') || s.includes('средний') || s.includes('ปานกลาง')) cls = 'dmg-mid';
+      else if (s.includes('very low') || s.includes('極低') || s.includes('极低') || s.includes('매우 낮음') || s.includes('очень низкий') || s.includes('ต่ำมาก')) cls = 'dmg-vlow';
+      else if (s.includes('low') || s.includes('低') || s.includes('낮음') || s.includes('низкий') || s.includes('ต่ำ')) cls = 'dmg-low';
       return `<span class="dmg-badge ${cls}">${val}</span>`;
     }
 
@@ -2568,14 +3018,13 @@
 
     // ================= LANGUAGE =================
     function setLanguage(lang) {
-      currentLang = lang;
-      try { localStorage.setItem('cqb_hell_lang', lang); } catch (e) {}
+      currentLang = SUPPORTED_LANGS.includes(lang) ? lang : 'en';
+      try { localStorage.setItem('cqb_hell_lang', currentLang); } catch (e) {}
 
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.lang === lang);
-      });
+      const langSel = document.getElementById('lang-select');
+      if (langSel) langSel.value = currentLang;
 
-      const t = I18N[currentLang];
+      const t = I18N[currentLang] || I18N.en;
       const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
 
       setText('ui-subtitle', t.subtitle);
@@ -2713,7 +3162,7 @@
       ];
 
       // Ammo
-      const ammos = (CQB_DATA.ammo_guide || []).map(a => ({ key: a.name.en, label: a.name[currentLang] }));
+      const ammos = (CQB_DATA.ammo_guide || []).map(a => ({ key: a.name.en, label: L(a.name) }));
 
       // Tiers
       const tiers = ['S', 'A', 'B', 'C', 'SPECIAL', 'EVENT', 'STAFF'].map(tr => ({ key: tr, label: `TIER ${tr}` }));
@@ -2897,10 +3346,10 @@
             w.name,
             w.irl_counterpart || '',
             CQB_DATA.categories[w.cat_sub]?.[currentLang] || '',
-            w.stats.fire_mode[currentLang] || '',
+            L(w.stats.fire_mode) || '',
             w.stats.fire_mode.en || '',
             w.stats.contract || '',
-            w.overview[currentLang] || '',
+            L(w.overview) || '',
             ...(w.intel || []).map(i => i.dossier[currentLang] || '')
           ];
           if (!fields.some(f => f.toLowerCase().includes(q))) return false;
@@ -2941,7 +3390,7 @@
       grid.innerHTML = list.map(w => {
         const isSel = selectedForCompare.includes(w.id);
         const subMeta = CQB_DATA.categories[w.cat_sub] || { emoji: '🎯', [currentLang]: w.cat_sub };
-        const contractTxt = w.stats.contract_i18n ? w.stats.contract_i18n[currentLang] : (w.stats.contract || 'Default');
+        const contractTxt = w.stats.contract_i18n ? L(w.stats.contract_i18n) : (w.stats.contract || 'Default');
         return `
           <article class="weapon-card ${isSel ? 'selected-for-compare' : ''}">
             <div class="card-top-bar">
@@ -2964,19 +3413,19 @@
               <div class="card-stats-grid">
                 <div class="mini-stat">
                   <div class="mini-stat-lbl">${t.fireMode}</div>
-                  <div class="mini-stat-val" style="color: var(--accent);">${w.stats.fire_mode[currentLang]}</div>
+                  <div class="mini-stat-val" style="color: var(--accent);">${L(w.stats.fire_mode)}</div>
                 </div>
                 <div class="mini-stat">
                   <div class="mini-stat-lbl">${t.magCap}</div>
-                  <div class="mini-stat-val" style="color: var(--green);">${w.stats.magazine_cap[currentLang]}</div>
+                  <div class="mini-stat-val" style="color: var(--green);">${L(w.stats.magazine_cap)}</div>
                 </div>
                 <div class="mini-stat">
                   <div class="mini-stat-lbl">${t.wallbang}</div>
-                  <div class="mini-stat-val" style="color: ${getWallbangNum(w) > 0 ? 'var(--cyan)' : 'var(--text-muted)'};">${w.stats.wallbang[currentLang]}</div>
+                  <div class="mini-stat-val" style="color: ${getWallbangNum(w) > 0 ? 'var(--cyan)' : 'var(--text-muted)'};">${L(w.stats.wallbang)}</div>
                 </div>
                 <div class="mini-stat">
                   <div class="mini-stat-lbl">${t.muzzleVelocity}</div>
-                  <div class="mini-stat-val">${w.stats.muzzle_velocity[currentLang]}</div>
+                  <div class="mini-stat-val">${L(w.stats.muzzle_velocity)}</div>
                 </div>
               </div>
               <div class="card-footer-row">
@@ -2998,13 +3447,13 @@
           <div class="ammo-card-head">
             <div class="ammo-card-title">
               <span class="ammo-dot" style="background:${a.badge_color}; box-shadow: 0 0 8px ${a.badge_color};"></span>
-              <span>${a.name[currentLang]}</span>
+              <span>${L(a.name)}</span>
             </div>
           </div>
           <div class="ammo-tags">
-            ${a.tags[currentLang].map(tg => `<span class="ammo-tag">${tg}</span>`).join('')}
+            ${L_arr(a.tags).map(tg => `<span class="ammo-tag">${tg}</span>`).join('')}
           </div>
-          <p class="ammo-desc">${a.desc[currentLang]}</p>
+          <p class="ammo-desc">${L(a.desc)}</p>
           <button class="btn-filter-ammo" onclick="filterByAmmoFromLab('${a.name.en.replace(/'/g, "\\'")}')">${t.filterByAmmo}</button>
         </div>
       `).join('');
@@ -3014,7 +3463,7 @@
         attContainer.innerHTML = Object.values(CQB_DATA.attachments).map(cat => `
           <div class="att-cat-card">
             <div class="att-cat-title">
-              <span>${cat.title[currentLang]}</span>
+              <span>${L(cat.title)}</span>
               <span class="modal-section-badge">${cat.items.length}</span>
             </div>
             <div class="att-chip-list">
@@ -3037,7 +3486,7 @@
       document.getElementById('modal-cat-icon').textContent = subMeta.emoji;
       document.getElementById('modal-weapon-name').textContent = w.name;
       document.getElementById('modal-weapon-subcat').textContent =
-        `${subMeta[currentLang].toUpperCase()}  //  ${w.stats.weapon_class[currentLang]}`;
+        `${subMeta[currentLang].toUpperCase()}  //  ${L(w.stats.weapon_class)}`;
       const wikiEl = document.getElementById('modal-wiki-link');
       if (wikiEl) {
         wikiEl.href = w.wiki_url || `https://cqb-hell.fandom.com/wiki/${encodeURIComponent(w.name.replace(/ /g, '_'))}`;
@@ -3045,8 +3494,8 @@
       }
       updateModalCompareBtn(id);
 
-      const contractTxt = w.stats.contract_i18n ? w.stats.contract_i18n[currentLang] : (w.stats.contract || 'Default');
-      const availTxt = w.stats.availability_i18n ? w.stats.availability_i18n[currentLang] : '';
+      const contractTxt = w.stats.contract_i18n ? L(w.stats.contract_i18n) : (w.stats.contract || 'Default');
+      const availTxt = w.stats.availability_i18n ? L(w.stats.availability_i18n) : '';
 
       // Section 1: Profile
       const sec1 = `
@@ -3064,31 +3513,31 @@
               <div class="profile-info-grid">
                 <div class="profile-data-box">
                   <span class="label">${t.fireMode}</span>
-                  <span class="value" style="color: var(--accent);">${w.stats.fire_mode[currentLang]}</span>
+                  <span class="value" style="color: var(--accent);">${L(w.stats.fire_mode)}</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.muzzleVelocity}</span>
-                  <span class="value" style="color: var(--cyan);">${w.stats.muzzle_velocity[currentLang]}</span>
+                  <span class="value" style="color: var(--cyan);">${L(w.stats.muzzle_velocity)}</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.magCap}</span>
-                  <span class="value" style="color: var(--green);">${w.stats.magazine_cap[currentLang]}</span>
+                  <span class="value" style="color: var(--green);">${L(w.stats.magazine_cap)}</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.startingAmmo}</span>
-                  <span class="value">${w.stats.starting_ammo[currentLang]}</span>
+                  <span class="value">${L(w.stats.starting_ammo)}</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.wallbang}</span>
-                  <span class="value" style="color: ${getWallbangNum(w) > 0 ? 'var(--cyan)' : '#fff'};">${w.stats.wallbang[currentLang]}</span>
+                  <span class="value" style="color: ${getWallbangNum(w) > 0 ? 'var(--cyan)' : '#fff'};">${L(w.stats.wallbang)}</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.canJam} / ${t.jamChance}</span>
-                  <span class="value">${w.stats.can_jam[currentLang]} (${w.stats.jam_chance[currentLang]})</span>
+                  <span class="value">${L(w.stats.can_jam)} (${L(w.stats.jam_chance)})</span>
                 </div>
                 <div class="profile-data-box">
                   <span class="label">${t.weaponSlot}</span>
-                  <span class="value">${w.stats.weapon_slot[currentLang]}</span>
+                  <span class="value">${L(w.stats.weapon_slot)}</span>
                 </div>
                 <div class="profile-data-box" style="grid-column: span 2;">
                   <span class="label">${t.contract}${availTxt ? ' / ' + t.availability : ''}</span>
@@ -3129,15 +3578,15 @@
                       return `
                         <tr>
                           <td class="ammo-cell-label" title="${fullDesc.replace(/"/g, '&quot;')}">
-                            ${row.ammo_type[currentLang]}
+                            ${L(row.ammo_type)}
                             ${hint ? `<span class="ammo-cell-hint">${hint}</span>` : ''}
                           </td>
-                          <td>${renderDamageBadge(row.unarmored.head[currentLang])}</td>
-                          <td>${renderDamageBadge(row.unarmored.body[currentLang])}</td>
-                          <td>${renderDamageBadge(row.unarmored.limbs[currentLang])}</td>
-                          <td>${renderDamageBadge(row.armored.head[currentLang])}</td>
-                          <td>${renderDamageBadge(row.armored.body[currentLang])}</td>
-                          <td>${renderDamageBadge(row.armored.limbs[currentLang])}</td>
+                          <td>${renderDamageBadge(L(row.unarmored.head))}</td>
+                          <td>${renderDamageBadge(L(row.unarmored.body))}</td>
+                          <td>${renderDamageBadge(L(row.unarmored.limbs))}</td>
+                          <td>${renderDamageBadge(L(row.armored.head))}</td>
+                          <td>${renderDamageBadge(L(row.armored.body))}</td>
+                          <td>${renderDamageBadge(L(row.armored.limbs))}</td>
                         </tr>
                       `;
                     }).join('')}
@@ -3157,7 +3606,7 @@
             <span class="modal-section-badge">SYSTEM: ACTIVE</span>
           </div>
           <div class="modal-section-content">
-            <p class="overview-text">${w.overview[currentLang]}</p>
+            <p class="overview-text">${L(w.overview)}</p>
           </div>
         </div>
       `;
@@ -3174,8 +3623,8 @@
               <div class="slots-grid">
                 ${w.slots.map(s => `
                   <div class="slot-item">
-                    <div class="slot-item-title">${s.name[currentLang]}</div>
-                    <div class="slot-item-desc">${s.desc[currentLang]}</div>
+                    <div class="slot-item-title">${L(s.name)}</div>
+                    <div class="slot-item-desc">${L(s.desc)}</div>
                   </div>
                 `).join('')}
               </div>
@@ -3196,8 +3645,8 @@
               <div class="intel-list">
                 ${w.intel.map(item => `
                   <div class="intel-card">
-                    <div class="intel-card-title">▶ ${item.title[currentLang]}</div>
-                    <div class="intel-card-desc">${item.dossier[currentLang]}</div>
+                    <div class="intel-card-title">▶ ${L(item.title)}</div>
+                    <div class="intel-card-desc">${L(item.dossier)}</div>
                   </div>
                 `).join('')}
               </div>
@@ -3219,22 +3668,22 @@
               <div class="advisory-role-row">
                 <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-dim);">${t.combatRole}:</span>
                 <span style="font-family: var(--font-display); font-size: 14px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 4px 12px; border-radius: 5px; border: 1px solid var(--accent);">
-                  ${adv.role[currentLang]}
+                  ${L(adv.role)}
                 </span>
               </div>
               <div class="pros-cons-grid">
                 <div class="pros-box">
                   <div class="box-title pros-title">✓ ${t.pros}</div>
-                  <ul class="bullet-list">${adv.pros[currentLang].map(p => `<li>🟢 ${p}</li>`).join('')}</ul>
+                  <ul class="bullet-list">${L_arr(adv.pros).map(p => `<li>🟢 ${p}</li>`).join('')}</ul>
                 </div>
                 <div class="cons-box">
                   <div class="box-title cons-title">✕ ${t.cons}</div>
-                  <ul class="bullet-list">${adv.cons[currentLang].map(c => `<li>🔴 ${c}</li>`).join('')}</ul>
+                  <ul class="bullet-list">${L_arr(adv.cons).map(c => `<li>🔴 ${c}</li>`).join('')}</ul>
                 </div>
               </div>
               <div class="tips-card">
                 <strong style="color: var(--accent);">💡 ${t.loadoutTips}:</strong>
-                <p style="margin-top: 6px; color: var(--text-main);">${adv.tips[currentLang]}</p>
+                <p style="margin-top: 6px; color: var(--text-main);">${L(adv.tips)}</p>
               </div>
             </div>
           </div>
@@ -3642,13 +4091,13 @@
                 <tbody>
                   ${w.ammo_matrix.map(r => `
                     <tr>
-                      <td class="ammo-cell-label">${r.ammo_type[currentLang]}</td>
-                      <td>${renderDamageBadge(r.unarmored.head[currentLang])}</td>
-                      <td>${renderDamageBadge(r.unarmored.body[currentLang])}</td>
-                      <td>${renderDamageBadge(r.unarmored.limbs[currentLang])}</td>
-                      <td>${renderDamageBadge(r.armored.head[currentLang])}</td>
-                      <td>${renderDamageBadge(r.armored.body[currentLang])}</td>
-                      <td>${renderDamageBadge(r.armored.limbs[currentLang])}</td>
+                      <td class="ammo-cell-label">${L(r.ammo_type)}</td>
+                      <td>${renderDamageBadge(L(r.unarmored.head))}</td>
+                      <td>${renderDamageBadge(L(r.unarmored.body))}</td>
+                      <td>${renderDamageBadge(L(r.unarmored.limbs))}</td>
+                      <td>${renderDamageBadge(L(r.armored.head))}</td>
+                      <td>${renderDamageBadge(L(r.armored.body))}</td>
+                      <td>${renderDamageBadge(L(r.armored.limbs))}</td>
                     </tr>
                   `).join('')}
                 </tbody>
@@ -3660,10 +4109,10 @@
 
       document.getElementById('compare-body-content').innerHTML = `
         <div class="metrics-grid">
-          ${metricBar(t.muzzleVelocity, wA.stats.muzzle_velocity[currentLang], wB.stats.muzzle_velocity[currentLang], velA, velB, maxVel, ' M/S')}
-          ${metricBar(t.magCap, wA.stats.magazine_cap[currentLang], wB.stats.magazine_cap[currentLang], magA, magB, maxMag, ' RNDs')}
-          ${metricBar(t.startingAmmo, wA.stats.starting_ammo[currentLang], wB.stats.starting_ammo[currentLang], ammoA, ammoB, maxAmmo, '')}
-          ${metricBar(t.wallbang, wA.stats.wallbang[currentLang], wB.stats.wallbang[currentLang], wbA, wbB, 2, '')}
+          ${metricBar(t.muzzleVelocity, L(wA.stats.muzzle_velocity), L(wB.stats.muzzle_velocity), velA, velB, maxVel, ' M/S')}
+          ${metricBar(t.magCap, L(wA.stats.magazine_cap), L(wB.stats.magazine_cap), magA, magB, maxMag, ' RNDs')}
+          ${metricBar(t.startingAmmo, L(wA.stats.starting_ammo), L(wB.stats.starting_ammo), ammoA, ammoB, maxAmmo, '')}
+          ${metricBar(t.wallbang, L(wA.stats.wallbang), L(wB.stats.wallbang), wbA, wbB, 2, '')}
         </div>
 
         <div class="modal-section">
@@ -3681,12 +4130,12 @@
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td>${t.fireMode}</td><td><strong>${wA.stats.fire_mode[currentLang]}</strong></td><td><strong>${wB.stats.fire_mode[currentLang]}</strong></td></tr>
-                  <tr><td>${t.wallbang}</td><td>${wA.stats.wallbang[currentLang]}</td><td>${wB.stats.wallbang[currentLang]}</td></tr>
-                  <tr><td>${t.canJam} / ${t.jamChance}</td><td>${wA.stats.can_jam[currentLang]} (${wA.stats.jam_chance[currentLang]})</td><td>${wB.stats.can_jam[currentLang]} (${wB.stats.jam_chance[currentLang]})</td></tr>
-                  <tr><td>${t.contract}</td><td>${wA.stats.contract_i18n ? wA.stats.contract_i18n[currentLang] : wA.stats.contract}</td><td>${wB.stats.contract_i18n ? wB.stats.contract_i18n[currentLang] : wB.stats.contract}</td></tr>
-                  <tr><td>${t.combatRole}</td><td>${wA.advisory.role[currentLang]}</td><td>${wB.advisory.role[currentLang]}</td></tr>
-                  <tr><td>${t.opticsSlot}</td><td>${(wA.slots || []).map(s => s.name[currentLang]).join(', ') || 'None'}</td><td>${(wB.slots || []).map(s => s.name[currentLang]).join(', ') || 'None'}</td></tr>
+                  <tr><td>${t.fireMode}</td><td><strong>${L(wA.stats.fire_mode)}</strong></td><td><strong>${L(wB.stats.fire_mode)}</strong></td></tr>
+                  <tr><td>${t.wallbang}</td><td>${L(wA.stats.wallbang)}</td><td>${L(wB.stats.wallbang)}</td></tr>
+                  <tr><td>${t.canJam} / ${t.jamChance}</td><td>${L(wA.stats.can_jam)} (${L(wA.stats.jam_chance)})</td><td>${L(wB.stats.can_jam)} (${L(wB.stats.jam_chance)})</td></tr>
+                  <tr><td>${t.contract}</td><td>${wA.stats.contract_i18n ? L(wA.stats.contract_i18n) : wA.stats.contract}</td><td>${wB.stats.contract_i18n ? L(wB.stats.contract_i18n) : wB.stats.contract}</td></tr>
+                  <tr><td>${t.combatRole}</td><td>${L(wA.advisory.role)}</td><td>${L(wB.advisory.role)}</td></tr>
+                  <tr><td>${t.opticsSlot}</td><td>${(wA.slots || []).map(s => L(s.name)).join(', ') || 'None'}</td><td>${(wB.slots || []).map(s => L(s.name)).join(', ') || 'None'}</td></tr>
                 </tbody>
               </table>
             </div>
@@ -3704,19 +4153,19 @@
               <div class="matchup-grid">
                 <div class="matchup-item">
                   <span class="matchup-title">${t.unarmored} // ${t.head}</span>
-                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(stdA.unarmored.head[currentLang]) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(stdB.unarmored.head[currentLang]) : 'N/A'}</div>
+                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(L(stdA.unarmored.head)) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(L(stdB.unarmored.head)) : 'N/A'}</div>
                 </div>
                 <div class="matchup-item">
                   <span class="matchup-title">${t.unarmored} // ${t.body}</span>
-                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(stdA.unarmored.body[currentLang]) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(stdB.unarmored.body[currentLang]) : 'N/A'}</div>
+                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(L(stdA.unarmored.body)) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(L(stdB.unarmored.body)) : 'N/A'}</div>
                 </div>
                 <div class="matchup-item">
                   <span class="matchup-title">${t.unarmored} // ${t.limbs}</span>
-                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(stdA.unarmored.limbs[currentLang]) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(stdB.unarmored.limbs[currentLang]) : 'N/A'}</div>
+                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(L(stdA.unarmored.limbs)) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(L(stdB.unarmored.limbs)) : 'N/A'}</div>
                 </div>
                 <div class="matchup-item">
                   <span class="matchup-title">${t.armored} // ${t.body}</span>
-                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(stdA.armored.body[currentLang]) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(stdB.armored.body[currentLang]) : 'N/A'}</div>
+                  <div class="matchup-vs-row">${stdA ? renderDamageBadge(L(stdA.armored.body)) : 'N/A'} <span style="color:#666;font-size:10px;">VS</span> ${stdB ? renderDamageBadge(L(stdB.armored.body)) : 'N/A'}</div>
                 </div>
               </div>
             ` : ''}
@@ -3737,17 +4186,17 @@
               <div class="verdict-card highlight">
                 <div class="verdict-badge">${t.verdictCQB}</div>
                 <div class="verdict-winner-name" style="color:${cqbWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${cqbWinner.name}</div>
-                <div class="verdict-desc">${cqbReason[currentLang]}</div>
+                <div class="verdict-desc">${L(cqbReason)}</div>
               </div>
               <div class="verdict-card">
                 <div class="verdict-badge">${t.verdictRange}</div>
                 <div class="verdict-winner-name" style="color:${rangeWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${rangeWinner.name}</div>
-                <div class="verdict-desc">${rangeReason[currentLang]}</div>
+                <div class="verdict-desc">${L(rangeReason)}</div>
               </div>
               <div class="verdict-card">
                 <div class="verdict-badge">${t.verdictReliability}</div>
                 <div class="verdict-winner-name" style="color:${relWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${relWinner.name}</div>
-                <div class="verdict-desc">${relReason[currentLang]}</div>
+                <div class="verdict-desc">${L(relReason)}</div>
               </div>
             </div>
           </div>
@@ -3797,7 +4246,7 @@
       let initialLang = 'en';
       try {
         const saved = localStorage.getItem('cqb_hell_lang');
-        if (saved === 'en' || saved === 'tc' || saved === 'sc') initialLang = saved;
+        if (SUPPORTED_LANGS.includes(saved)) initialLang = saved;
       } catch (e) {}
 
       renderTelemetry();
