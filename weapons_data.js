@@ -1,4 +1,4 @@
-// CQB HELL WEAPONS DATABASE // V2.0 HIGH-ACCURACY EDITION
+// CQB HELL WEAPONS DATABASE // V2.1 LIVE-WIKI SYNCED
 var CQB_DATA = {
   "categories": {
     "primary": {
@@ -3176,9 +3176,9 @@ var CQB_DATA = {
           "sc": "主武器"
         },
         "fire_mode": {
-          "en": "Burst / Semi",
-          "tc": "點放 / 半自動",
-          "sc": "点放 / 半自动"
+          "en": "Auto / Burst / Semi",
+          "tc": "全自動 / 點放 / 半自動",
+          "sc": "全自动 / 点放 / 半自动"
         },
         "wallbang": {
           "en": "1 Wall",
@@ -3192,26 +3192,26 @@ var CQB_DATA = {
         },
         "vel_val": null,
         "starting_ammo": {
-          "en": "100 RNDs",
-          "tc": "100 RNDs",
-          "sc": "100 RNDs"
+          "en": "100 + 20 RNDs",
+          "tc": "100 + 20 RNDs",
+          "sc": "100 + 20 RNDs"
         },
         "start_ammo_val": 100,
         "magazine_cap": {
-          "en": "20 RNDs",
-          "tc": "20 RNDs",
-          "sc": "20 RNDs"
+          "en": "20 + 1 RNDs",
+          "tc": "20 + 1 RNDs",
+          "sc": "20 + 1 RNDs"
         },
         "mag_val": 20,
         "can_jam": {
-          "en": "NO",
-          "tc": "否",
-          "sc": "否"
+          "en": "YES",
+          "tc": "會",
+          "sc": "会"
         },
         "jam_chance": {
-          "en": "Never",
-          "tc": "從不",
-          "sc": "从不"
+          "en": "Low",
+          "tc": "低",
+          "sc": "低"
         },
         "contract": "Ravenwood Armaments & Redline Group",
         "availability": "",
@@ -3247,26 +3247,26 @@ var CQB_DATA = {
               "sc": "高 - 非常高"
             },
             "limbs": {
-              "en": "Mid",
-              "tc": "中",
-              "sc": "中"
+              "en": "Low - Mid",
+              "tc": "低 - 中",
+              "sc": "低 - 中"
             }
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3295,19 +3295,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3336,19 +3336,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3377,19 +3377,224 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Incendiary Ammo",
+            "tc": "燃燒子彈",
+            "sc": "燃烧子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Tracer Ammo",
+            "tc": "曳光彈",
+            "sc": "曳光弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "High - Very High",
+              "tc": "高 - 非常高",
+              "sc": "高 - 非常高"
+            },
+            "limbs": {
+              "en": "Low - Mid",
+              "tc": "低 - 中",
+              "sc": "低 - 中"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Rubber Ammo",
+            "tc": "橡膠子彈",
+            "sc": "橡胶子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "High Grade Ammo",
+            "tc": "高級子彈",
+            "sc": "高级子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "High - Very High",
+              "tc": "高 - 非常高",
+              "sc": "高 - 非常高"
+            },
+            "limbs": {
+              "en": "Low - Mid",
+              "tc": "低 - 中",
+              "sc": "低 - 中"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Explosive Ammo",
+            "tc": "爆炸子彈",
+            "sc": "爆炸子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         }
@@ -3536,17 +3741,17 @@ var CQB_DATA = {
         },
         "vel_val": null,
         "starting_ammo": {
-          "en": "100 RNDs",
-          "tc": "100 RNDs",
-          "sc": "100 RNDs"
+          "en": "100 + 8 RNDs",
+          "tc": "100 + 8 RNDs",
+          "sc": "100 + 8 RNDs"
         },
         "start_ammo_val": 100,
         "magazine_cap": {
-          "en": "10 RNDs",
-          "tc": "10 RNDs",
-          "sc": "10 RNDs"
+          "en": "8 RNDs",
+          "tc": "8 RNDs",
+          "sc": "8 RNDs"
         },
-        "mag_val": 10,
+        "mag_val": 8,
         "can_jam": {
           "en": "NO",
           "tc": "否",
@@ -3591,26 +3796,26 @@ var CQB_DATA = {
               "sc": "高"
             },
             "limbs": {
-              "en": "Low",
-              "tc": "低",
-              "sc": "低"
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
             }
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3639,19 +3844,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3680,19 +3885,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -3721,19 +3926,224 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Incendiary Ammo",
+            "tc": "燃燒子彈",
+            "sc": "燃烧子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Tracer Ammo",
+            "tc": "曳光彈",
+            "sc": "曳光弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Rubber Ammo",
+            "tc": "橡膠子彈",
+            "sc": "橡胶子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "High Grade Ammo",
+            "tc": "高級子彈",
+            "sc": "高级子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "Very Low - Low",
+              "tc": "極低 - 低",
+              "sc": "极低 - 低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Explosive Ammo",
+            "tc": "爆炸子彈",
+            "sc": "爆炸子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         }
@@ -4212,26 +4622,26 @@ var CQB_DATA = {
         },
         "vel_val": null,
         "starting_ammo": {
-          "en": "100 RNDs",
-          "tc": "100 RNDs",
-          "sc": "100 RNDs"
+          "en": "100 + 20 RNDs",
+          "tc": "100 + 20 RNDs",
+          "sc": "100 + 20 RNDs"
         },
         "start_ammo_val": 100,
         "magazine_cap": {
-          "en": "30 RNDs",
-          "tc": "30 RNDs",
-          "sc": "30 RNDs"
+          "en": "20 + 1 RNDs",
+          "tc": "20 + 1 RNDs",
+          "sc": "20 + 1 RNDs"
         },
-        "mag_val": 30,
+        "mag_val": 20,
         "can_jam": {
-          "en": "NO",
-          "tc": "否",
-          "sc": "否"
+          "en": "YES",
+          "tc": "會",
+          "sc": "会"
         },
         "jam_chance": {
-          "en": "Never",
-          "tc": "從不",
-          "sc": "从不"
+          "en": "Low",
+          "tc": "低",
+          "sc": "低"
         },
         "contract": "Ravenwood Armaments & Redline Group",
         "availability": "",
@@ -4257,9 +4667,9 @@ var CQB_DATA = {
           },
           "unarmored": {
             "head": {
-              "en": "Lethal",
-              "tc": "致命",
-              "sc": "致命"
+              "en": "Very High - Lethal",
+              "tc": "非常高 - 致命",
+              "sc": "非常高 - 致命"
             },
             "body": {
               "en": "High",
@@ -4274,19 +4684,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4315,19 +4725,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4356,19 +4766,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4397,19 +4807,224 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Incendiary Ammo",
+            "tc": "燃燒子彈",
+            "sc": "燃烧子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Tracer Ammo",
+            "tc": "曳光彈",
+            "sc": "曳光弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Very High - Lethal",
+              "tc": "非常高 - 致命",
+              "sc": "非常高 - 致命"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "Very Low",
+              "tc": "極低",
+              "sc": "极低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Rubber Ammo",
+            "tc": "橡膠子彈",
+            "sc": "橡胶子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "High Grade Ammo",
+            "tc": "高級子彈",
+            "sc": "高级子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Very High - Lethal",
+              "tc": "非常高 - 致命",
+              "sc": "非常高 - 致命"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "Very Low",
+              "tc": "極低",
+              "sc": "极低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Explosive Ammo",
+            "tc": "爆炸子彈",
+            "sc": "爆炸子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         }
@@ -4528,9 +5143,9 @@ var CQB_DATA = {
           "sc": "主武器"
         },
         "fire_mode": {
-          "en": "Semi-Auto",
-          "tc": "半自動",
-          "sc": "半自动"
+          "en": "Auto / Burst / Semi",
+          "tc": "全自動 / 點放 / 半自動",
+          "sc": "全自动 / 点放 / 半自动"
         },
         "wallbang": {
           "en": "1 Wall",
@@ -4544,26 +5159,26 @@ var CQB_DATA = {
         },
         "vel_val": null,
         "starting_ammo": {
-          "en": "100 RNDs",
-          "tc": "100 RNDs",
-          "sc": "100 RNDs"
+          "en": "100 + 10 RNDs",
+          "tc": "100 + 10 RNDs",
+          "sc": "100 + 10 RNDs"
         },
         "start_ammo_val": 100,
         "magazine_cap": {
-          "en": "10 RNDs",
-          "tc": "10 RNDs",
-          "sc": "10 RNDs"
+          "en": "10 + 1 RNDs",
+          "tc": "10 + 1 RNDs",
+          "sc": "10 + 1 RNDs"
         },
         "mag_val": 10,
         "can_jam": {
-          "en": "NO",
-          "tc": "否",
-          "sc": "否"
+          "en": "YES",
+          "tc": "會",
+          "sc": "会"
         },
         "jam_chance": {
-          "en": "Never",
-          "tc": "從不",
-          "sc": "从不"
+          "en": "Low",
+          "tc": "低",
+          "sc": "低"
         },
         "contract": "Fabrique Militaire",
         "availability": "",
@@ -4606,19 +5221,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4647,19 +5262,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4688,19 +5303,19 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         },
@@ -4729,19 +5344,224 @@ var CQB_DATA = {
           },
           "armored": {
             "head": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "body": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             },
             "limbs": {
-              "en": "Coming Soon",
-              "tc": "即將公開",
-              "sc": "即将公开"
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Incendiary Ammo",
+            "tc": "燃燒子彈",
+            "sc": "燃烧子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Tracer Ammo",
+            "tc": "曳光彈",
+            "sc": "曳光弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Very High",
+              "tc": "非常高",
+              "sc": "非常高"
+            },
+            "limbs": {
+              "en": "Mid",
+              "tc": "中",
+              "sc": "中"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Rubber Ammo",
+            "tc": "橡膠子彈",
+            "sc": "橡胶子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "High Grade Ammo",
+            "tc": "高級子彈",
+            "sc": "高级子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Very High",
+              "tc": "非常高",
+              "sc": "非常高"
+            },
+            "limbs": {
+              "en": "Mid",
+              "tc": "中",
+              "sc": "中"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Explosive Ammo",
+            "tc": "爆炸子彈",
+            "sc": "爆炸子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "body": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
+            },
+            "limbs": {
+              "en": "TBA",
+              "tc": "待確認",
+              "sc": "待确认"
             }
           }
         }
@@ -47505,9 +48325,9 @@ var CQB_DATA = {
           "sc": "特殊武器"
         },
         "fire_mode": {
-          "en": "TBA",
-          "tc": "待確認",
-          "sc": "待确认"
+          "en": "Semi-Auto",
+          "tc": "半自動",
+          "sc": "半自动"
         },
         "wallbang": {
           "en": "None",
@@ -47515,11 +48335,11 @@ var CQB_DATA = {
           "sc": "无"
         },
         "muzzle_velocity": {
-          "en": "TBA M/S",
-          "tc": "TBA M/S",
-          "sc": "TBA M/S"
+          "en": "500 M/S",
+          "tc": "500 M/S",
+          "sc": "500 M/S"
         },
-        "vel_val": null,
+        "vel_val": 500,
         "starting_ammo": {
           "en": "150 RNDs",
           "tc": "150 RNDs",
@@ -51638,9 +52458,9 @@ var CQB_DATA = {
           "sc": "否"
         },
         "jam_chance": {
-          "en": "Never",
-          "tc": "從不",
-          "sc": "从不"
+          "en": "Low",
+          "tc": "低",
+          "sc": "低"
         },
         "contract": "None (Default)",
         "availability": "Marketplace or Rare Enemy Drop",
@@ -52018,14 +52838,14 @@ var CQB_DATA = {
         },
         "mag_val": 1,
         "can_jam": {
-          "en": "NO",
-          "tc": "否",
-          "sc": "否"
+          "en": "YES",
+          "tc": "會",
+          "sc": "会"
         },
         "jam_chance": {
-          "en": "Never",
-          "tc": "從不",
-          "sc": "从不"
+          "en": "Very High",
+          "tc": "非常高",
+          "sc": "非常高"
         },
         "contract": "Marketplace / Rare Enemy Drop",
         "availability": "",
@@ -53416,6 +54236,1537 @@ var CQB_DATA = {
         }
       },
       "irl_counterpart": ""
+    },
+    {
+      "id": "MPD-EMGS",
+      "name": "MPD-EMGS",
+      "filename": "MPD-EMGS.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/MPD-EMGS.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/b/b6/MPD-EMGS.png/revision/latest?cb=20261129171100",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "LMG",
+          "tc": "輕機槍",
+          "sc": "轻机枪"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Auto / Semi",
+          "tc": "全自動 / 半自動",
+          "sc": "全自动 / 半自动"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "TBA M/S",
+          "tc": "TBA M/S",
+          "sc": "TBA M/S"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "TBA RNDs",
+          "tc": "TBA RNDs",
+          "sc": "TBA RNDs"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "TBA RNDs",
+          "tc": "TBA RNDs",
+          "sc": "TBA RNDs"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Gold Vending Machine or Marketplace",
+        "availability_i18n": {
+          "en": "Gold Vending Machine or Marketplace",
+          "tc": "僅限黃金販賣機 (Gold Vending Machine) 或市場交易取得",
+          "sc": "仅限黄金贩卖机 (Gold Vending Machine) 或市场交易获取"
+        }
+      },
+      "overview": {
+        "en": "The MPD-EMGS is a belt‑fed machine gun that makes the close‑quarters battlefield a no‑go area. It feeds from an ammunition belt and this MPD‑family prototype fires at a relentless rate that can shred cover, silence fortified positions and wipe out whole enemy squads in seconds. The downside is a recoil and a heavy, slow frame.. When the operator pulls the trigger, nothing passes through the kill zone alive. It is the choice for those who think the best defense is a huge amount of lead.",
+        "tc": "MPD-EMGS 是一款彈鏈供彈的實驗型輕機槍，能將近距離戰場化為禁區。這款 MPD 系列原型槍具備不間斷的高射速火力，可撕裂掩體、壓制堅固陣地並在數秒內殲滅整支敵軍小隊。代價是沉重緩慢的槍身與強烈後座力，適合信奉「最強防禦就是壓倒性火力」的特戰人員。",
+        "sc": "MPD-EMGS 是一款弹链供弹的实验型轻机枪，能将近距离战场化为禁区。这款 MPD 系列原型枪具备不间断的高射速火力，可撕裂掩体、压制坚固阵地并在数秒内歼灭整支敌军小队。代价是沉重缓慢的枪身与强烈后座力，适合信奉「最强防御就是压倒性火力」的特战人员。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "body": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "limbs": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Light Ammo",
+            "tc": "輕型子彈",
+            "sc": "轻型子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Armor-Piercing (AP) Ammo",
+            "tc": "穿甲彈",
+            "sc": "穿甲弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Heavy Ammo",
+            "tc": "重型子彈",
+            "sc": "重型子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": {
+            "en": "📦 Ammo Conversion",
+            "tc": "📦 彈藥類型",
+            "sc": "📦 弹药类型"
+          },
+          "desc": {
+            "en": "Allows loading specialized CQB HELL ammunition profiles (AP, Heavy, High Grade, Incendiary, Rubber, etc.).",
+            "tc": "支援切換特種彈藥（穿甲彈、重型彈、高級彈、燃燒彈、橡膠彈等），因應不同裝甲與戰場需求。",
+            "sc": "支持切换特种弹药（穿甲弹、重型弹、高级弹、燃烧弹、橡胶弹等），因应不同装甲与战场需求。"
+          }
+        }
+      ],
+      "intel": [],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "Belt-Fed Heavy Suppression Prototype",
+          "tc": "彈鏈重火力壓制原型機槍",
+          "sc": "弹链重火力压制原型机枪"
+        },
+        "pros": {
+          "en": [
+            "Relentless belt-fed full-auto firepower capable of wiping squads in seconds",
+            "Tertiary slot LMG lets you pair heavy suppression with any Primary"
+          ],
+          "tc": [
+            "彈鏈供彈的極致連射火力，數秒內可瓦解整支敵軍小隊",
+            "裝備於特殊武器欄位，可與任意主武器形成雙重火力配置"
+          ],
+          "sc": [
+            "弹链供弹的极致连射火力，数秒内可瓦解整支敌军小队",
+            "装备于特殊武器栏位，可与任意主武器形成双重火力配置"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Heavy, slow handling frame with pronounced recoil",
+            "Rare acquisition (Gold Vending Machine / Marketplace only)"
+          ],
+          "tc": [
+            "槍身沉重、機動性較慢且連射後座力顯著",
+            "取得門檻極高，僅限黃金販賣機或市場交易獲得"
+          ],
+          "sc": [
+            "枪身沉重、机动性较慢且连射后座力显著",
+            "获取门槛极高，仅限黄金贩卖机或市场交易获得"
+          ]
+        },
+        "tips": {
+          "en": "Anchor corridors and pre-fire choke points; pair with a high-mobility primary or SMG for room clearing.",
+          "tc": "負責架槍封鎖長廊與出入口要道，建議搭配高機動主武器或衝鋒槍進行快速轉移。",
+          "sc": "负责架枪封锁长廊与出入口要道，建议搭配高机动主武器或冲锋枪进行快速转移。"
+        }
+      }
+    },
+    {
+      "id": "Eagle_50",
+      "name": "Eagle.50",
+      "filename": "Eagle.50.html",
+      "cat_main": "secondary",
+      "cat_sub": "pistols",
+      "image_local": "images/Eagle_50.webp",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/b/be/Eagle.50.webp/revision/latest?cb=20260524223053",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Pistol",
+          "tc": "手槍",
+          "sc": "手枪"
+        },
+        "weapon_slot": {
+          "en": "Secondary",
+          "tc": "副武器",
+          "sc": "副武器"
+        },
+        "fire_mode": {
+          "en": "Semi-Auto",
+          "tc": "半自動",
+          "sc": "半自动"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "500 M/S",
+          "tc": "500 M/S",
+          "sc": "500 M/S"
+        },
+        "vel_val": 500,
+        "starting_ammo": {
+          "en": "300 RNDs",
+          "tc": "300 RNDs",
+          "sc": "300 RNDs"
+        },
+        "start_ammo_val": 300,
+        "magazine_cap": {
+          "en": "7 RNDs",
+          "tc": "7 RNDs",
+          "sc": "7 RNDs"
+        },
+        "mag_val": 7,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "",
+        "availability_i18n": null
+      },
+      "overview": {
+        "en": "The Eagle.50 is an iconic, high-caliber semi-automatic pistol designed for operators who prioritize raw stopping power over volume of fire. Delivering massive terminal impact with every trigger pull, this secondary weapon is capable of compromising heavy armor and neutralizing threats that shrug off lesser calibers. While its significant recoil and limited capacity present a challenge to the inexperienced, the Eagle.50 remains an uncompromising tool for those who can manage its kick, offering unparalleled punch in a sidearm format.",
+        "tc": "Eagle.50 是一款經典大口徑半自動手槍，專為重視單發極致制止力的特戰人員打造。每一次扣動扳機都能輸出驚人的終端動能，足以擊穿重甲並放倒普通口徑難以制止的威脅。儘管後座力猛烈且彈匣容量有限，但對控槍老手而言仍是無可取代的副武器重砲。",
+        "sc": "Eagle.50 是一款经典大口径半自动手枪，专为重视单发极致制止力的特战人员打造。每一次扣动扳机都能输出惊人的终端动能，足以击穿重甲并放倒普通口径难以制止的威胁。尽管后座力猛烈且弹匣容量有限，但对控枪老手而言仍是无可取代的副武器重砲。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Very High",
+              "tc": "非常高",
+              "sc": "非常高"
+            },
+            "limbs": {
+              "en": "Mid",
+              "tc": "中",
+              "sc": "中"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Light Ammo",
+            "tc": "輕型子彈",
+            "sc": "轻型子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Very High",
+              "tc": "非常高",
+              "sc": "非常高"
+            },
+            "body": {
+              "en": "High - Mid",
+              "tc": "高 - 中",
+              "sc": "高 - 中"
+            },
+            "limbs": {
+              "en": "Low",
+              "tc": "低",
+              "sc": "低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Armor-Piercing (AP) Ammo",
+            "tc": "穿甲彈",
+            "sc": "穿甲弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "limbs": {
+              "en": "Very High",
+              "tc": "非常高",
+              "sc": "非常高"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Heavy Ammo",
+            "tc": "重型子彈",
+            "sc": "重型子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "body": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "limbs": {
+              "en": "Lethal - Very High",
+              "tc": "致命 - 非常高",
+              "sc": "致命 - 非常高"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Incendiary Ammo",
+            "tc": "燃燒子彈",
+            "sc": "燃烧子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "body": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "limbs": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        },
+        {
+          "ammo_type": {
+            "en": "Rubber Ammo",
+            "tc": "橡膠子彈",
+            "sc": "橡胶子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Mid",
+              "tc": "中",
+              "sc": "中"
+            },
+            "body": {
+              "en": "Low",
+              "tc": "低",
+              "sc": "低"
+            },
+            "limbs": {
+              "en": "Very Low",
+              "tc": "極低",
+              "sc": "极低"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": {
+            "en": "🎯 Optics",
+            "tc": "🎯 瞄具配件",
+            "sc": "🎯 瞄具配件"
+          },
+          "desc": {
+            "en": "Provides tactical sights and optics for rapid target acquisition and precision alignment.",
+            "tc": "支援安裝各類內紅點、全息或倍率光學瞄具，大幅提升目標捕獲與精準度。",
+            "sc": "支持安装各类红点、全息或倍率光学瞄具，大幅提升目标捕获与精准度。"
+          }
+        },
+        {
+          "name": {
+            "en": "🔇 Muzzle Device",
+            "tc": "🔇 槍口配件",
+            "sc": "🔇 枪口配件"
+          },
+          "desc": {
+            "en": "Mounts suppressors, compensators, or muzzle brakes for recoil dampening and signature reduction.",
+            "tc": "可安裝消音器、制退器或補償器，有效抑制後座力與槍口火光。",
+            "sc": "可安装消音器、制退器或补偿器，有效抑制后座力与枪口火光。"
+          }
+        },
+        {
+          "name": {
+            "en": "📦 Ammo Conversion",
+            "tc": "📦 彈藥類型",
+            "sc": "📦 弹药类型"
+          },
+          "desc": {
+            "en": "Allows loading specialized CQB HELL ammunition profiles (AP, Heavy, High Grade, Incendiary, Rubber, etc.).",
+            "tc": "支援切換特種彈藥（穿甲彈、重型彈、高級彈、燃燒彈、橡膠彈等），因應不同裝甲與戰場需求。",
+            "sc": "支持切换特种弹药（穿甲弹、重型弹、高级弹、燃烧弹、橡胶弹等），因应不同装甲与战场需求。"
+          }
+        }
+      ],
+      "intel": [],
+      "advisory": {
+        "tier": "A",
+        "role": {
+          "en": "High-Caliber .50 Sidearm Cannon",
+          "tc": "大口徑 .50 重型制止手槍",
+          "sc": "大口径 .50 重型制止手枪"
+        },
+        "pros": {
+          "en": [
+            "Devastating .50-caliber stopping power with 500 M/S muzzle velocity",
+            "Default unlocked secondary with 6 supported specialty ammo types"
+          ],
+          "tc": [
+            "驚人的 .50 口徑單發制止力與 500 M/S 優異初速",
+            "預設解鎖且支援高達 6 種特種彈藥配置"
+          ],
+          "sc": [
+            "惊人的 .50 口径单发制止力与 500 M/S 优异初速",
+            "默认解锁且支持高达 6 种特种弹药配置"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Heavy recoil kick and limited 7-round magazine require disciplined aiming",
+            "No baseline wallbang penetration without AP Ammo"
+          ],
+          "tc": [
+            "猛烈後座力與僅 7 發的彈匣容量考驗單發精準度",
+            "無基礎穿牆能力，破甲與穿牆需依賴穿甲彈"
+          ],
+          "sc": [
+            "猛烈后座力与仅 7 发的弹匣容量考验单发精准度",
+            "无基础穿墙能力，破甲与穿墙需依赖穿甲弹"
+          ]
+        },
+        "tips": {
+          "en": "Pace your shots for lethal headshots and pair with AP Ammo or Heavy Ammo to punch through armored NPCs.",
+          "tc": "掌控射擊節奏專注爆頭點射，建議搭配「穿甲彈」或「重型子彈」最大化對重甲目標的威脅。",
+          "sc": "掌控射击节奏专注爆头点射，建议搭配「穿甲弹」或「重型子弹」最大化对重甲目标的威胁。"
+        }
+      }
+    },
+    {
+      "id": "RPG22",
+      "name": "RPG22",
+      "filename": "RPG22.html",
+      "cat_main": "secondary",
+      "cat_sub": "other_secondary",
+      "image_local": "images/placeholder.svg",
+      "image_remote": "",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Rocket Launcher",
+          "tc": "火箭發射器",
+          "sc": "火箭发射器"
+        },
+        "weapon_slot": {
+          "en": "Secondary",
+          "tc": "副武器",
+          "sc": "副武器"
+        },
+        "fire_mode": {
+          "en": "Single-Shot",
+          "tc": "單發裝填",
+          "sc": "单发装填"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "230 M/S",
+          "tc": "230 M/S",
+          "sc": "230 M/S"
+        },
+        "vel_val": 230,
+        "starting_ammo": {
+          "en": "20 RNDs",
+          "tc": "20 RNDs",
+          "sc": "20 RNDs"
+        },
+        "start_ammo_val": 20,
+        "magazine_cap": {
+          "en": "1 RNDs",
+          "tc": "1 RNDs",
+          "sc": "1 RNDs"
+        },
+        "mag_val": 1,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "",
+        "availability_i18n": null
+      },
+      "overview": {
+        "en": "The Soviet RPG-22 Netto is a one-shot disposable anti-tank rocket launcher first deployed in 1985. With it being a successor of sorts for the RPG-18, re-using the same ammuniton but now fin-stablized and upscaled to 72.5mm to accomodate a potent warhead.  Allowing it to punch through reinforced concrete, and hordes of enemies, hidden peakers alike with deadly potentacy. But despite its qualities, its ordinance will tear apart its own operator and his allies if its own operator lack the strict spatial awareness. But the RPG-22's pin-prick sights will guide your shots to décimate those who used to stand infront of you.",
+        "tc": "蘇聯製 RPG-22 Netto 是於 1985 年列裝的單發拋棄式反戰車火箭筒，作為 RPG-18 的後繼型號，升級至 72.5mm 尾翼穩定高爆彈頭。能輕鬆轟穿鋼筋混凝土與固守敵群，但若缺乏空間安全距離極易傷及自身與隊友。",
+        "sc": "苏联制 RPG-22 Netto 是于 1985 年列装的单发抛弃式反战车火箭筒，作为 RPG-18 的后继型号，升级至 72.5mm 尾翼稳定高爆弹头。能轻松轰穿钢筋混凝土与固守敌群，但若缺乏空间安全距离极易伤及自身与队友。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "body": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            },
+            "limbs": {
+              "en": "Armor Lethal",
+              "tc": "穿甲級致命",
+              "sc": "穿甲级致命"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "limbs": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            }
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": {
+            "en": "📦 Ammo Conversion",
+            "tc": "📦 彈藥類型",
+            "sc": "📦 弹药类型"
+          },
+          "desc": {
+            "en": "Allows loading specialized CQB HELL ammunition profiles (AP, Heavy, High Grade, Incendiary, Rubber, etc.).",
+            "tc": "支援切換特種彈藥（穿甲彈、重型彈、高級彈、燃燒彈、橡膠彈等），因應不同裝甲與戰場需求。",
+            "sc": "支持切换特种弹药（穿甲弹、重型弹、高级弹、燃烧弹、橡胶弹等），因应不同装甲与战场需求。"
+          }
+        }
+      ],
+      "intel": [],
+      "advisory": {
+        "tier": "A",
+        "role": {
+          "en": "Secondary Pocket Anti-Armor Launcher",
+          "tc": "副手單發破陣火箭筒",
+          "sc": "副手单发破阵火箭筒"
+        },
+        "pros": {
+          "en": [
+            "Equippable in the Secondary slot — carry a Rocket Launcher alongside any Primary rifle",
+            "Default unlocked with explosive room-clearing power"
+          ],
+          "tc": [
+            "可裝備於副武器欄位，能與任意主武器步槍自由混搭",
+            "預設解鎖，具備極強的破陣與範圍爆破殺傷力"
+          ],
+          "sc": [
+            "可装备于副武器栏位，能与任意主武器步枪自由混搭",
+            "默认解锁，具备极强的破阵与范围爆破杀伤力"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Single-shot capacity with 230 M/S slow rocket travel speed",
+            "High self-damage and friendly splash risk in tight CQB rooms"
+          ],
+          "tc": [
+            "單發裝填且火箭飛行速度較慢 (230 M/S)",
+            "狹窄室內發射具極高自傷與誤傷隊友風險"
+          ],
+          "sc": [
+            "单发装填且火箭飞行速度较慢 (230 M/S)",
+            "狭窄室内发射具极高自伤与误伤队友风险"
+          ]
+        },
+        "tips": {
+          "en": "Check blast clearance before firing; ideal for wiping clustered enemies down long corridors without sacrificing your Primary slot.",
+          "tc": "發射前務必確認掩體與隊友安全距離，專用於遠距清理集結敵群且不佔用主武器欄位。",
+          "sc": "发射前务必确认掩体与队友安全距离，专用于远距清理集结敌群且不占用主武器栏位。"
+        }
+      }
+    },
+    {
+      "id": "Sledgehammer",
+      "name": "Sledgehammer",
+      "filename": "Sledgehammer.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/Sledgehammer.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/1/1f/Slegdehammer.png/revision/latest?cb=20261129171040",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Melee",
+          "tc": "近戰武器",
+          "sc": "近战武器"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Melee Swing",
+          "tc": "近戰重擊",
+          "sc": "近战重击"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "N/A",
+          "tc": "N/A",
+          "sc": "N/A"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Marketplace or Boss Allik Drop",
+        "availability_i18n": {
+          "en": "Marketplace or Boss Allik Drop",
+          "tc": "市場交易，或擊殺初始 Boss Allik 掉落",
+          "sc": "市场交易，或击杀初始 Boss Allik 掉落"
+        }
+      },
+      "overview": {
+        "en": "The Sledgehammer is a high-impact melee tool. It is built for operators who choose blunt force over ballistic precision. The weapon has a forged steel head and a reinforced wooden handle. This combination allows it to generate kinetic energy with every swing. It can crush armor, stagger heavily fortified targets and tear through environmental barriers. The Sledgehammer is slow to wield. It drains stamina quickly.. When it connects, the result is certain. Anything within its arc—whether a locked door or an armored enemy—will be reduced to rubble. One decisive blow is all it takes.",
+        "tc": "Sledgehammer 是一款高衝擊力重型近戰破門鎚，以鍛造鋼鎚頭搭配強化木柄打造。每一次揮擊都能釋放驚人動能，足以砸碎護甲、擊退重裝敵人並破壞障礙物。雖然揮舞速度較慢且耗費體力，但只要命中便能一擊定勝負。",
+        "sc": "Sledgehammer 是一款高冲击力重型近战破门锤，以锻造钢锤头搭配强化木柄打造。每一次挥击都能释放惊人动能，足以砸碎护甲、击退重装敌人并破坏障碍物。虽然挥舞速度较慢且耗费体力，但只要命中便能一击定胜负。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "limbs": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [],
+      "intel": [],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "Heavy Breaching & Armor-Crushing Melee",
+          "tc": "重型破門與破甲近戰重鎚",
+          "sc": "重型破门与破甲近战重锤"
+        },
+        "pros": {
+          "en": [
+            "Crushes enemy armor and staggers heavily fortified targets in one decisive blow",
+            "Zero ammo dependency in the Tertiary slot"
+          ],
+          "tc": [
+            "單次重擊即可粉碎護甲並造成重裝目標硬直",
+            "特殊欄位近戰武器，完全不受彈藥消耗與卡彈影響"
+          ],
+          "sc": [
+            "单次重击即可粉碎护甲并造成重装目标硬直",
+            "特殊栏位近战武器，完全不受弹药消耗与卡弹影响"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Slow swing speed and heavy stamina consumption",
+            "Strict point-blank melee range"
+          ],
+          "tc": [
+            "揮擊速度較慢且體力消耗高",
+            "僅限極近距離貼身接戰"
+          ],
+          "sc": [
+            "挥击速度较慢且体力消耗高",
+            "仅限极近距离贴身接战"
+          ]
+        },
+        "tips": {
+          "en": "Ambush armored enemies around tight doorways and conserve stamina before committing to a heavy swing.",
+          "tc": "利用門框轉角埋伏貼近重甲敵人，出鎚前留意剩餘體力以確保一擊必殺。",
+          "sc": "利用门框转角埋伏贴近重甲敌人，出锤前留意剩余体力以确保一击必杀。"
+        }
+      }
+    },
+    {
+      "id": "Tactical_Axe",
+      "name": "Tactical Axe",
+      "filename": "Tactical Axe.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/Tactical_Axe.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/1/14/Tactical_Axe.png/revision/latest?cb=20261129171007",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Melee",
+          "tc": "近戰武器",
+          "sc": "近战武器"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Melee Swing",
+          "tc": "近戰劈砍",
+          "sc": "近战劈砍"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "N/A",
+          "tc": "N/A",
+          "sc": "N/A"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Marketplace or Rare Enemy Drop",
+        "availability_i18n": {
+          "en": "Marketplace or Rare Enemy Drop",
+          "tc": "僅限市場交易，或擊殺敵人低機率掉落",
+          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+        }
+      },
+      "overview": {
+        "en": "The Tactical Axe is a precision‑engineered, dual‑purpose melee weapon designed for close‑quarters combat and breaching operations. The Tactical Axe features an axe blade on one side and a hardened armor‑piercing spike on the reverse, allowing the Tactical Axe to deliver both devastating slashing attacks and concentrated piercing strikes capable of penetrating reinforced helmets and light body armor. The aircraft‑grade aluminum handle of the Tactical Axe incorporates a textured grip for maximum control during rapid swings, while the integrated steel pommel ring serves as both a lanyard attachment point and an improvised striking surface for close‑range engagements. Though the Tactical Axe requires timing and positioning to maximize effectiveness, the Tactical Axe provides operators with unmatched versatility in tight environments where traditional firearms prove impractical.",
+        "tc": "Tactical Axe 是一款雙用途精密戰術斧，一側為鋒利斧刃、另一側為硬化破甲尖刺，兼具致命劈砍與穿透頭盔／輕甲的集中穿刺威力。航太級鋁合金防滑握柄提供優異操控感，是近距離攻堅與破門的精銳近戰利器。",
+        "sc": "Tactical Axe 是一款双用途精密战术斧，一侧为锋利斧刃、另一侧为硬化破甲尖刺，兼具致命劈砍与穿透头盔／轻甲的集中穿刺威力。航太级铝合金防滑握柄提供优异操控感，是近距离攻坚与破门的精锐近战利器。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "body": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            },
+            "limbs": {
+              "en": "Lethal",
+              "tc": "致命",
+              "sc": "致命"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [],
+      "intel": [],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "Dual-Purpose Armor-Piercing Melee",
+          "tc": "雙用途破甲近戰戰術斧",
+          "sc": "双用途破甲近战战术斧"
+        },
+        "pros": {
+          "en": [
+            "Combines slashing damage with armor-piercing spike strikes against helmets and light armor",
+            "Faster handling than heavy blunt weapons"
+          ],
+          "tc": [
+            "兼具劈砍殺傷與破甲尖刺穿刺能力，可有效對付頭盔與輕甲",
+            "操控性與揮擊節奏比大型重鎚更靈活"
+          ],
+          "sc": [
+            "兼具劈砍杀伤与破甲尖刺穿刺能力，可有效对付头盔与轻甲",
+            "操控性与挥击节奏比大型重锤更灵活"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Melee-only engagement distance",
+            "Low drop rate / Marketplace exclusive"
+          ],
+          "tc": [
+            "僅限近身格鬥距離使用",
+            "掉落率低，主要需透過市場交易取得"
+          ],
+          "sc": [
+            "仅限近身格斗距离使用",
+            "掉落率低，主要需通过市场交易获取"
+          ]
+        },
+        "tips": {
+          "en": "Use for silent corner takedowns or quick finishers when your firearms run dry in tight rooms.",
+          "tc": "適合靜音轉角突襲，或在狹窄房間槍械打空彈匣時迅速切換收頭。",
+          "sc": "适合静音转角突袭，或在狭窄房间枪械打空弹匣时迅速切换收头。"
+        }
+      }
+    },
+    {
+      "id": "Aluminium_Bat",
+      "name": "Aluminium Bat",
+      "filename": "Aluminium Bat.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/Aluminium_Bat.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/0/0c/Aluminium_Bat.png/revision/latest?cb=20261129171319",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Melee",
+          "tc": "近戰武器",
+          "sc": "近战武器"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Melee Swing",
+          "tc": "近戰橫掃",
+          "sc": "近战横扫"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "N/A",
+          "tc": "N/A",
+          "sc": "N/A"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Marketplace or Rare Enemy Drop",
+        "availability_i18n": {
+          "en": "Marketplace or Rare Enemy Drop",
+          "tc": "僅限市場交易，或擊殺敵人低機率掉落",
+          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+        }
+      },
+      "overview": {
+        "en": "The Aluminium Bat is a melee weapon built for speed and close combat. It is made from aerospace-grade aluminum alloy. Has two green accent bands near the barrel. This weapon is designed for sweeping attacks that cover a wide area and can knock enemies off balance. The long barrel gives it reach than shorter melee tools and the grip tape on the handle helps keep it steady during fast swings. Even though it doesn’t hit hard as heavier weapons, it makes up for it with quick swings, less stamina use and the ability to hit multiple times in a row. Because it’s well-balanced and light, it’s perfect for players who want to stay on the move, attack continuously and control enemies at once with fast, steady attacks.",
+        "tc": "Aluminium Bat 是專為高速近戰打造的航太鋁合金球棒，棒身帶有雙道綠色飾紋。較長的棒身帶來優異攻擊距離與大範圍橫掃控制力，且揮擊迅速、體力消耗低，適合主打高機動連續打擊的近戰玩家。",
+        "sc": "Aluminium Bat 是专为高速近战打造的航太铝合金球棒，棒身带有双道绿色饰纹。较长的棒身带来优异攻击距离与大范围横扫控制力，且挥击迅速、体力消耗低，适合主打高机动连续打击的近战玩家。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [],
+      "intel": [],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "High-Speed Sweeping Melee",
+          "tc": "高速長距橫掃近戰武器",
+          "sc": "高速长距横扫近战武器"
+        },
+        "pros": {
+          "en": [
+            "Fast swing speed, low stamina drain, and extended melee reach",
+            "Wide sweeping arcs knock enemies off balance for continuous combos"
+          ],
+          "tc": [
+            "揮擊迅速、體力消耗極低且具備優異近戰攻擊距離",
+            "大範圍橫掃可打亂敵人平衡並支援連續打擊"
+          ],
+          "sc": [
+            "挥击迅速、体力消耗极低且具备优异近战攻击距离",
+            "大范围横扫可打乱敌人平衡并支持连续打击"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Lower single-hit impact than heavier melee weapons like the Sledgehammer",
+            "Requires closing distance against firearms"
+          ],
+          "tc": [
+            "單發擊打威力低於大鎚等重型近戰武器",
+            "面對持槍敵人時需要利用掩體拉近距離"
+          ],
+          "sc": [
+            "单发击打威力低于大锤等重型近战武器",
+            "面对持枪敌人时需要利用掩体拉近距离"
+          ]
+        },
+        "tips": {
+          "en": "Stay mobile and chain rapid sweeping swings in cramped corridors to stun-lock rushing hostiles.",
+          "tc": "善用高速移動與低體力消耗優勢，在窄道中連續橫掃壓制衝鋒敵人。",
+          "sc": "善用高速移动与低体力消耗优势，在窄道中连续横扫压制冲锋敌人。"
+        }
+      }
+    },
+    {
+      "id": "Machete",
+      "name": "Machete",
+      "filename": "Machete.html",
+      "cat_main": "tertiary",
+      "cat_sub": "special",
+      "image_local": "images/Machete.png",
+      "image_remote": "https://static.wikia.nocookie.net/cqb-hell/images/0/0c/Machete.png/revision/latest?cb=20261129171121",
+      "irl_counterpart": "",
+      "stats": {
+        "weapon_class": {
+          "en": "Melee",
+          "tc": "近戰武器",
+          "sc": "近战武器"
+        },
+        "weapon_slot": {
+          "en": "Tertiary",
+          "tc": "特殊武器",
+          "sc": "特殊武器"
+        },
+        "fire_mode": {
+          "en": "Melee Slash",
+          "tc": "近戰砍擊",
+          "sc": "近战砍击"
+        },
+        "wallbang": {
+          "en": "None",
+          "tc": "無",
+          "sc": "无"
+        },
+        "muzzle_velocity": {
+          "en": "N/A",
+          "tc": "N/A",
+          "sc": "N/A"
+        },
+        "vel_val": null,
+        "starting_ammo": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "start_ammo_val": null,
+        "magazine_cap": {
+          "en": "None",
+          "tc": "None",
+          "sc": "None"
+        },
+        "mag_val": null,
+        "can_jam": {
+          "en": "NO",
+          "tc": "否",
+          "sc": "否"
+        },
+        "jam_chance": {
+          "en": "Never",
+          "tc": "從不",
+          "sc": "从不"
+        },
+        "contract": "None (Default)",
+        "contract_key": "None (Default)",
+        "contract_i18n": {
+          "en": "None (Default)",
+          "tc": "無 (預設解鎖)",
+          "sc": "无 (默认解锁)"
+        },
+        "availability": "Marketplace or Rare Enemy Drop",
+        "availability_i18n": {
+          "en": "Marketplace or Rare Enemy Drop",
+          "tc": "僅限市場交易，或擊殺敵人低機率掉落",
+          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+        }
+      },
+      "overview": {
+        "en": "The Machete is a rugged, heavy-duty melee weapon engineered for versatile close-quarters combat and survival operations. Featuring a broad, high-carbon steel blade with a reinforced spine and a specialized serrated sawback edge near the tip, this tool delivers devastating chopping power capable of severing limbs and cleaving through light barricades. The ergonomic, heavily textured handle incorporates a pronounced finger guard to ensure secure grip retention during high-intensity, blood-slicked engagements. Offering a superior balance of reach, slashing momentum, and swing speed compared to heavier blunt instruments, the Machete serves as a reliable fallback for operators who need to maintain lethal aggression and cut through both environmental obstacles and unarmored threats when firearms are no longer an option.",
+        "tc": "Machete 是一款粗獷耐用的重型高碳鋼開山刀，具備強化刀背與近尖端鋸齒設計，劈砍威力驚人並可劈開輕型障礙物。它在攻擊距離、砍擊動能與揮舞速度之間取得絕佳平衡，是高強度近戰中極為可靠的備援利刃。",
+        "sc": "Machete 是一款粗犷耐用的重型高碳钢开山刀，具备强化刀背与近尖端锯齿设计，劈砍威力惊人并可劈开轻型障碍物。它在攻击距离、砍击动能与挥舞速度之间取得绝佳平衡，是高强度近战中极为可靠的备援利刃。"
+      },
+      "ammo_matrix": [
+        {
+          "ammo_type": {
+            "en": "Standard",
+            "tc": "標準子彈",
+            "sc": "标准子弹"
+          },
+          "unarmored": {
+            "head": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "body": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            },
+            "limbs": {
+              "en": "High",
+              "tc": "高",
+              "sc": "高"
+            }
+          },
+          "armored": {
+            "head": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "body": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            },
+            "limbs": {
+              "en": "Coming Soon",
+              "tc": "即將公開",
+              "sc": "即将公开"
+            }
+          }
+        }
+      ],
+      "slots": [],
+      "intel": [],
+      "advisory": {
+        "tier": "SPECIAL",
+        "role": {
+          "en": "Balanced High-Momentum Slashing Blade",
+          "tc": "均衡高動能近戰開山刀",
+          "sc": "均衡高动能近战开山刀"
+        },
+        "pros": {
+          "en": [
+            "Excellent balance of reach, slashing lethality, and swing speed",
+            "Never runs out of ammo or jams in emergency CQB fights"
+          ],
+          "tc": [
+            "在攻擊距離、砍擊威力與揮舞速度間取得極佳平衡",
+            "緊急近身交戰中永不卡彈且零彈藥消耗"
+          ],
+          "sc": [
+            "在攻击距离、砍击威力与挥舞速度间取得极佳平衡",
+            "紧急近身交战中永不卡弹且零弹药消耗"
+          ]
+        },
+        "cons": {
+          "en": [
+            "Melee-only range",
+            "Rare enemy drop or Marketplace acquisition"
+          ],
+          "tc": [
+            "僅限近距離貼身交火",
+            "僅能透過敵人低機率掉落或市場交易取得"
+          ],
+          "sc": [
+            "仅限近距离贴身交火",
+            "仅能通过敌人低几率掉落或市场交易获取"
+          ]
+        },
+        "tips": {
+          "en": "Reliable all-round melee fallback for quick room sweeps and finishing wounded enemies around corners.",
+          "tc": "泛用性極佳的近戰副手利器，適合轉角補刀與快速清理殘血目標。",
+          "sc": "泛用性极佳的近战副手利器，适合转角补刀与快速清理残血目标。"
+        }
+      }
     }
   ],
   "ammo_guide": [
