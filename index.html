@@ -355,20 +355,206 @@
       font-weight: 700;
     }
 
-    /* Search & Advanced Filter Row */
+    /* Search & Filter Trigger Row */
     .filter-controls-grid {
-      display: grid;
-      grid-template-columns: 1.8fr repeat(5, 1fr) auto;
+      display: flex;
       gap: 10px;
       align-items: center;
+      flex-wrap: wrap;
       padding-top: 10px;
       border-top: 1px solid rgba(255,255,255,0.05);
     }
-    @media (max-width: 1200px) {
-      .filter-controls-grid { grid-template-columns: 1fr 1fr 1fr; }
+    .filter-controls-grid .search-box {
+      flex: 1 1 320px;
     }
-    @media (max-width: 640px) {
-      .filter-controls-grid { grid-template-columns: 1fr; }
+
+    .btn-open-filter {
+      background: var(--bg-card);
+      border: 1px solid var(--border-bright);
+      color: var(--text-main);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-open-filter:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      box-shadow: 0 0 12px rgba(255, 90, 31, 0.22);
+    }
+    .btn-open-filter.has-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .filter-badge-count {
+      background: var(--accent);
+      color: #000;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 10px;
+      display: none;
+    }
+    .filter-badge-count.visible { display: inline-block; }
+
+    /* Active Filter Tags Strip */
+    .active-filters-bar {
+      display: none;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      padding-top: 8px;
+    }
+    .active-filters-bar.visible { display: flex; }
+    .active-filter-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--cyan-soft);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      color: var(--cyan);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 5px;
+    }
+    .active-filter-tag button {
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+      font-size: 12px;
+      line-height: 1;
+      padding: 0 2px;
+    }
+    .active-filter-tag button:hover { color: #fff; }
+
+    /* Multi-Select Filter Modal (Reference-Image Chip Grid Style) */
+    #filter-modal { z-index: 1150; }
+    .filter-modal-container {
+      width: 94vw;
+      max-width: 820px;
+      max-height: 88vh;
+    }
+    .filter-modal-body {
+      padding: 20px 24px;
+      overflow-y: auto;
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .filter-group-title {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: 0.4px;
+    }
+    .filter-group-sub {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-dim);
+      font-weight: 500;
+    }
+    .filter-chip-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    @media (max-width: 720px) { .filter-chip-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 480px) { .filter-chip-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .filter-chip-btn {
+      background: #141824;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.16s;
+      line-height: 1.3;
+      word-break: break-word;
+    }
+    .filter-chip-btn:hover {
+      border-color: var(--border-bright);
+      color: #fff;
+      background: #1a2030;
+    }
+    .filter-chip-btn.selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+      box-shadow: 0 0 10px rgba(255, 90, 31, 0.22);
+    }
+
+    .filter-modal-footer {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 12px;
+      padding: 14px 24px;
+      background: #0e1119;
+      border-top: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .btn-filter-clear {
+      background: #181d2b;
+      border: 1px solid var(--border-bright);
+      color: var(--text-muted);
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-filter-clear:hover {
+      background: rgba(239, 68, 68, 0.16);
+      border-color: var(--red);
+      color: #fca5a5;
+    }
+    .btn-filter-confirm {
+      background: var(--accent);
+      border: none;
+      color: #000;
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      box-shadow: 0 0 16px rgba(255, 90, 31, 0.35);
+    }
+    .btn-filter-confirm:hover {
+      background: #ff6f38;
+      box-shadow: 0 0 24px var(--accent-glow);
     }
 
     .search-box {
@@ -1784,19 +1970,21 @@
         <div class="category-tabs" id="main-cat-tabs"></div>
         <div class="subcat-pills" id="subcat-pills"></div>
 
-        <!-- Search + CQB HELL Precision Filters -->
+        <!-- Search + Filter Panel Trigger -->
         <div class="filter-controls-grid">
           <div class="search-box">
             <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
             <input type="text" id="search-input" placeholder="Search weapon name, IRL counterpart, fire mode, contract...">
           </div>
-          <select id="filter-firemode" class="tactical-select" onchange="renderWeaponsGrid()"></select>
-          <select id="filter-contract" class="tactical-select" onchange="renderWeaponsGrid()"></select>
-          <select id="filter-wallbang" class="tactical-select" onchange="renderWeaponsGrid()"></select>
-          <select id="filter-ammo" class="tactical-select" onchange="renderWeaponsGrid()"></select>
-          <select id="filter-tier" class="tactical-select" onchange="renderWeaponsGrid()"></select>
-          <button class="btn-reset-filters" id="ui-reset-btn" onclick="resetAllFilters()">↺ Reset</button>
+          <button type="button" class="btn-open-filter" id="btn-open-filter" onclick="openFilterModal()">
+            <span>🎛️</span>
+            <span id="ui-open-filter">Filters</span>
+            <span class="filter-badge-count" id="filter-active-count">0</span>
+          </button>
+          <button type="button" class="btn-reset-filters" id="ui-reset-btn" onclick="resetAllFilters()">↺ Reset</button>
         </div>
+        <!-- Active Filter Summary Chips -->
+        <div class="active-filters-bar" id="active-filters-bar"></div>
       </section>
 
       <!-- Stats & Sort Bar -->
@@ -1941,6 +2129,24 @@
     </div>
   </div>
 
+  <!-- MULTI-SELECT CHIP-GRID FILTER MODAL (REFERENCE-IMAGE STYLE) -->
+  <div class="modal-overlay" id="filter-modal" onclick="if(event.target.id==='filter-modal') closeFilterModal()">
+    <div class="modal-container filter-modal-container">
+      <div class="modal-header" style="padding: 14px 22px;">
+        <div class="modal-header-title">
+          <span style="font-size: 19px;">🎛️</span>
+          <h2 id="ui-filter-modal-title" style="font-size: 18px;">FILTERS</h2>
+        </div>
+        <button class="modal-close-btn" onclick="closeFilterModal()" title="Close">✕</button>
+      </div>
+      <div class="filter-modal-body" id="filter-modal-body"></div>
+      <div class="filter-modal-footer">
+        <button type="button" class="btn-filter-clear" id="ui-filter-clear" onclick="clearDraftFilters()">Clear All</button>
+        <button type="button" class="btn-filter-confirm" id="ui-filter-confirm" onclick="applyDraftFilters()">Apply</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Load Database -->
   <script src="weapons_data.js"></script>
 
@@ -1952,6 +2158,8 @@
     let currentSubCat = 'all';
     let searchQuery = '';
     let selectedForCompare = [];
+    let activeFilters = { firemode: new Set(), contract: new Set(), wallbang: new Set(), ammo: new Set(), tier: new Set() };
+    let draftFilters = { firemode: new Set(), contract: new Set(), wallbang: new Set(), ammo: new Set(), tier: new Set() };
 
     const MAIN_CATS = ['all', 'primary', 'secondary', 'tertiary'];
     const SUB_CATS = {
@@ -2045,6 +2253,16 @@
         userVisitsUnit: " times",
         filterFireModeAll: "🔥 All Fire Modes",
         filterContractAll: "🏢 All Contracts",
+        filterBtn: "Filters",
+        filterModalTitle: "TACTICAL FILTERS (MULTI-SELECT)",
+        filterMultiHint: "Multi-select",
+        filterClearAll: "Clear All",
+        filterConfirm: "Apply",
+        filterGroupFireMode: "🔥 Fire Mode",
+        filterGroupContract: "🏢 Corporate Contract",
+        filterGroupWallbang: "🧱 Wallbang Penetration",
+        filterGroupAmmo: "💥 Supported Ammo",
+        filterGroupTier: "🏅 Tactical Tier",
         filterWbAll: "🧱 All Wallbang",
         filterWb2: "🧱 2 Walls",
         filterWb1: "🧱 1 Wall",
@@ -2141,6 +2359,16 @@
         userVisitsUnit: " 次",
         filterFireModeAll: "🔥 全部射擊模式",
         filterContractAll: "🏢 全部軍工契約",
+        filterBtn: "進階篩選",
+        filterModalTitle: "進階篩選條件（支援複選）",
+        filterMultiHint: "可複選",
+        filterClearAll: "清空條件",
+        filterConfirm: "確定",
+        filterGroupFireMode: "🔥 射擊模式",
+        filterGroupContract: "🏢 軍工契約",
+        filterGroupWallbang: "🧱 穿牆能力",
+        filterGroupAmmo: "💥 支援彈藥類型",
+        filterGroupTier: "🏅 戰術評級",
         filterWbAll: "🧱 全部穿牆能力",
         filterWb2: "🧱 穿透 2 面牆",
         filterWb1: "🧱 穿透 1 面牆",
@@ -2237,6 +2465,16 @@
         userVisitsUnit: " 次",
         filterFireModeAll: "🔥 全部射击模式",
         filterContractAll: "🏢 全部军工契约",
+        filterBtn: "高级筛选",
+        filterModalTitle: "高级筛选条件（支持多选）",
+        filterMultiHint: "可多选",
+        filterClearAll: "清空条件",
+        filterConfirm: "确定",
+        filterGroupFireMode: "🔥 射击模式",
+        filterGroupContract: "🏢 军工契约",
+        filterGroupWallbang: "🧱 穿墙能力",
+        filterGroupAmmo: "💥 支持弹药类型",
+        filterGroupTier: "🏅 战术评级",
         filterWbAll: "🧱 全部穿墙能力",
         filterWb2: "🧱 穿透 2 面墙",
         filterWb1: "🧱 穿透 1 面墙",
@@ -2319,12 +2557,12 @@
 
     function filterByAmmoFromLab(ammoNameEn) {
       switchView('armory');
-      const sel = document.getElementById('filter-ammo');
-      if (sel) sel.value = ammoNameEn;
+      activeFilters.ammo = new Set([ammoNameEn]);
       currentMainCat = 'all';
       currentSubCat = 'all';
       renderMainCatTabs();
       renderSubCatPills();
+      renderActiveFiltersBar();
       renderWeaponsGrid();
     }
 
@@ -2352,6 +2590,9 @@
       setText('ui-tele-ap', t.teleAp);
       setText('ui-tele-ammo', t.teleAmmo);
       setText('ui-reset-btn', t.resetFilters);
+      setText('ui-open-filter', t.filterBtn);
+      setText('ui-filter-modal-title', t.filterModalTitle);
+      setText('ui-filter-clear', t.filterClearAll);
       setText('ui-sort-by', t.sortBy);
       setText('ui-showing', t.showing);
       setText('ui-weapons-unit', t.weaponsUnit);
@@ -2373,8 +2614,12 @@
       populateFilterSelects();
       renderMainCatTabs();
       renderSubCatPills();
+      renderActiveFiltersBar();
       renderWeaponsGrid();
       updateCompareDock();
+      if (document.getElementById('filter-modal')?.classList.contains('active')) {
+        renderFilterModalBody();
+      }
       if (currentView === 'lab') renderLabView();
 
       const wModal = document.getElementById('weapon-modal');
@@ -2389,53 +2634,6 @@
 
     function populateFilterSelects() {
       const t = I18N[currentLang];
-
-      // 0. Fire Modes (Localized + Count)
-      const fmSel = document.getElementById('filter-firemode');
-      const curFm = fmSel.value || 'all';
-      const fmMap = new Map();
-      CQB_DATA.weapons.forEach(w => {
-        const key = (w.stats.fire_mode?.en || 'TBA').trim();
-        const label = w.stats.fire_mode?.[currentLang] || key;
-        if (!fmMap.has(key)) fmMap.set(key, { label, count: 0 });
-        fmMap.get(key).count += 1;
-      });
-      const fmEntries = [...fmMap.entries()].sort((a, b) => b[1].count - a[1].count || a[0].localeCompare(b[0]));
-      fmSel.innerHTML = `<option value="all">${t.filterFireModeAll}</option>` +
-        fmEntries.map(([k, info]) => `<option value="${k}" ${curFm === k ? 'selected' : ''}>${info.label} (${info.count})</option>`).join('');
-
-      // 1. Contracts
-      const cSel = document.getElementById('filter-contract');
-      const curC = cSel.value || 'all';
-      const contracts = [...new Set(CQB_DATA.weapons.map(w => w.stats.contract_key || w.stats.contract || 'None (Default)'))].sort();
-      cSel.innerHTML = `<option value="all">${t.filterContractAll}</option>` +
-        contracts.map(c => `<option value="${c}" ${curC === c ? 'selected' : ''}>${c}</option>`).join('');
-
-      // 2. Wallbang
-      const wbSel = document.getElementById('filter-wallbang');
-      const curWb = wbSel.value || 'all';
-      wbSel.innerHTML = `
-        <option value="all" ${curWb === 'all' ? 'selected' : ''}>${t.filterWbAll}</option>
-        <option value="2" ${curWb === '2' ? 'selected' : ''}>${t.filterWb2}</option>
-        <option value="1" ${curWb === '1' ? 'selected' : ''}>${t.filterWb1}</option>
-        <option value="0" ${curWb === '0' ? 'selected' : ''}>${t.filterWb0}</option>
-      `;
-
-      // 3. Ammo Compatibility
-      const aSel = document.getElementById('filter-ammo');
-      const curA = aSel.value || 'all';
-      const ammoList = CQB_DATA.ammo_guide || [];
-      aSel.innerHTML = `<option value="all">${t.filterAmmoAll}</option>` +
-        ammoList.map(a => `<option value="${a.name.en}" ${curA === a.name.en ? 'selected' : ''}>${a.name[currentLang]}</option>`).join('');
-
-      // 4. Tier
-      const tSel = document.getElementById('filter-tier');
-      const curT = tSel.value || 'all';
-      const tiers = ['S', 'A', 'B', 'C', 'SPECIAL', 'EVENT', 'STAFF'];
-      tSel.innerHTML = `<option value="all">${t.filterTierAll}</option>` +
-        tiers.map(tr => `<option value="${tr}" ${curT === tr ? 'selected' : ''}>TIER ${tr}</option>`).join('');
-
-      // 5. Sort
       const sSel = document.getElementById('sort-select');
       const curS = sSel.value || 'name';
       sSel.innerHTML = Object.entries(t.sortOptions)
@@ -2443,19 +2641,163 @@
         .join('');
     }
 
+    function cloneFilterState(src) {
+      return {
+        firemode: new Set(src.firemode),
+        contract: new Set(src.contract),
+        wallbang: new Set(src.wallbang),
+        ammo: new Set(src.ammo),
+        tier: new Set(src.tier)
+      };
+    }
+
+    function openFilterModal() {
+      draftFilters = cloneFilterState(activeFilters);
+      renderFilterModalBody();
+      document.getElementById('filter-modal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeFilterModal() {
+      const fm = document.getElementById('filter-modal');
+      if (fm) fm.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    function toggleDraftFilter(group, val) {
+      if (draftFilters[group].has(val)) draftFilters[group].delete(val);
+      else draftFilters[group].add(val);
+      renderFilterModalBody();
+    }
+
+    function clearDraftFilters() {
+      draftFilters = { firemode: new Set(), contract: new Set(), wallbang: new Set(), ammo: new Set(), tier: new Set() };
+      renderFilterModalBody();
+    }
+
+    function applyDraftFilters() {
+      activeFilters = cloneFilterState(draftFilters);
+      closeFilterModal();
+      renderActiveFiltersBar();
+      renderWeaponsGrid();
+    }
+
+    function removeSingleFilter(group, val) {
+      activeFilters[group].delete(val);
+      renderActiveFiltersBar();
+      renderWeaponsGrid();
+    }
+
+    function getFilterOptionsData() {
+      const t = I18N[currentLang];
+      // Fire modes
+      const fmMap = new Map();
+      CQB_DATA.weapons.forEach(w => {
+        const key = (w.stats.fire_mode?.en || 'TBA').trim();
+        const label = w.stats.fire_mode?.[currentLang] || key;
+        if (!fmMap.has(key)) fmMap.set(key, { key, label, count: 0 });
+        fmMap.get(key).count += 1;
+      });
+      const firemodes = [...fmMap.values()].sort((a, b) => b.count - a.count || a.key.localeCompare(b.key));
+
+      // Contracts
+      const contracts = [...new Set(CQB_DATA.weapons.map(w => w.stats.contract_key || w.stats.contract || 'None (Default)'))]
+        .sort()
+        .map(c => ({ key: c, label: c }));
+
+      // Wallbang
+      const wallbangs = [
+        { key: '2', label: t.filterWb2.replace('🧱 ', '') },
+        { key: '1', label: t.filterWb1.replace('🧱 ', '') },
+        { key: '0', label: t.filterWb0.replace('🧱 ', '') }
+      ];
+
+      // Ammo
+      const ammos = (CQB_DATA.ammo_guide || []).map(a => ({ key: a.name.en, label: a.name[currentLang] }));
+
+      // Tiers
+      const tiers = ['S', 'A', 'B', 'C', 'SPECIAL', 'EVENT', 'STAFF'].map(tr => ({ key: tr, label: `TIER ${tr}` }));
+
+      return { firemodes, contracts, wallbangs, ammos, tiers };
+    }
+
+    function renderFilterModalBody() {
+      const t = I18N[currentLang];
+      const opts = getFilterOptionsData();
+      const body = document.getElementById('filter-modal-body');
+
+      const renderGroup = (title, groupKey, items) => `
+        <div class="filter-group">
+          <div class="filter-group-title">
+            <span>${title}</span>
+            <span class="filter-group-sub">${t.filterMultiHint}</span>
+          </div>
+          <div class="filter-chip-grid">
+            ${items.map(it => {
+              const isSel = draftFilters[groupKey].has(it.key) ? 'selected' : '';
+              const safeKey = it.key.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+              return `<button type="button" class="filter-chip-btn ${isSel}" onclick="toggleDraftFilter('${groupKey}', '${safeKey}')">${it.label}${it.count ? ` (${it.count})` : ''}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      body.innerHTML =
+        renderGroup(t.filterGroupFireMode, 'firemode', opts.firemodes) +
+        renderGroup(t.filterGroupWallbang, 'wallbang', opts.wallbangs) +
+        renderGroup(t.filterGroupAmmo, 'ammo', opts.ammos) +
+        renderGroup(t.filterGroupTier, 'tier', opts.tiers) +
+        renderGroup(t.filterGroupContract, 'contract', opts.contracts);
+
+      // Update live match count on Confirm button
+      const previewCount = filterWeaponsWithState(draftFilters).length;
+      const confirmBtn = document.getElementById('ui-filter-confirm');
+      if (confirmBtn) confirmBtn.textContent = `${t.filterConfirm} (${previewCount} ${t.weaponsUnit})`;
+    }
+
+    function renderActiveFiltersBar() {
+      const bar = document.getElementById('active-filters-bar');
+      const countEl = document.getElementById('filter-active-count');
+      const openBtn = document.getElementById('btn-open-filter');
+      const opts = getFilterOptionsData();
+      const labelLookup = {
+        firemode: Object.fromEntries(opts.firemodes.map(x => [x.key, x.label])),
+        contract: Object.fromEntries(opts.contracts.map(x => [x.key, x.label])),
+        wallbang: Object.fromEntries(opts.wallbangs.map(x => [x.key, x.label])),
+        ammo: Object.fromEntries(opts.ammos.map(x => [x.key, x.label])),
+        tier: Object.fromEntries(opts.tiers.map(x => [x.key, x.label]))
+      };
+
+      const tags = [];
+      ['firemode', 'wallbang', 'ammo', 'tier', 'contract'].forEach(g => {
+        activeFilters[g].forEach(val => {
+          const safeVal = val.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+          const lbl = labelLookup[g][val] || val;
+          tags.push(`<span class="active-filter-tag">${lbl} <button type="button" onclick="removeSingleFilter('${g}', '${safeVal}')">✕</button></span>`);
+        });
+      });
+
+      if (countEl) {
+        countEl.textContent = tags.length;
+        countEl.classList.toggle('visible', tags.length > 0);
+      }
+      if (openBtn) openBtn.classList.toggle('has-active', tags.length > 0);
+      if (bar) {
+        bar.innerHTML = tags.join('');
+        bar.classList.toggle('visible', tags.length > 0);
+      }
+    }
+
     function resetAllFilters() {
       currentMainCat = 'all';
       currentSubCat = 'all';
       searchQuery = '';
       document.getElementById('search-input').value = '';
-      document.getElementById('filter-firemode').value = 'all';
-      document.getElementById('filter-contract').value = 'all';
-      document.getElementById('filter-wallbang').value = 'all';
-      document.getElementById('filter-ammo').value = 'all';
-      document.getElementById('filter-tier').value = 'all';
+      activeFilters = { firemode: new Set(), contract: new Set(), wallbang: new Set(), ammo: new Set(), tier: new Set() };
       document.getElementById('sort-select').value = 'name';
       renderMainCatTabs();
       renderSubCatPills();
+      renderActiveFiltersBar();
       renderWeaponsGrid();
     }
 
@@ -2536,24 +2878,18 @@
     }
 
     // ================= FILTER & SORT =================
-    function getFilteredWeapons() {
-      const fmFilter = document.getElementById('filter-firemode')?.value || 'all';
-      const cFilter = document.getElementById('filter-contract')?.value || 'all';
-      const wbFilter = document.getElementById('filter-wallbang')?.value || 'all';
-      const aFilter = document.getElementById('filter-ammo')?.value || 'all';
-      const tFilter = document.getElementById('filter-tier')?.value || 'all';
-      const sortBy = document.getElementById('sort-select')?.value || 'name';
-
-      let list = CQB_DATA.weapons.filter(w => {
+    function filterWeaponsWithState(fState) {
+      return CQB_DATA.weapons.filter(w => {
         if (currentMainCat !== 'all' && w.cat_main !== currentMainCat) return false;
         if (currentSubCat !== 'all' && w.cat_sub !== currentSubCat) return false;
-        if (fmFilter !== 'all' && (w.stats.fire_mode?.en || 'TBA').trim() !== fmFilter) return false;
-        if (cFilter !== 'all' && (w.stats.contract_key || w.stats.contract || 'None (Default)') !== cFilter) return false;
-        if (wbFilter !== 'all' && String(getWallbangNum(w)) !== wbFilter) return false;
-        if (tFilter !== 'all' && w.advisory.tier !== tFilter) return false;
-        if (aFilter !== 'all') {
-          const hasAmmo = (w.ammo_matrix || []).some(r => r.ammo_type.en.toLowerCase() === aFilter.toLowerCase());
-          if (!hasAmmo) return false;
+        if (fState.firemode.size > 0 && !fState.firemode.has((w.stats.fire_mode?.en || 'TBA').trim())) return false;
+        if (fState.contract.size > 0 && !fState.contract.has(w.stats.contract_key || w.stats.contract || 'None (Default)')) return false;
+        if (fState.wallbang.size > 0 && !fState.wallbang.has(String(getWallbangNum(w)))) return false;
+        if (fState.tier.size > 0 && !fState.tier.has(w.advisory.tier)) return false;
+        if (fState.ammo.size > 0) {
+          const supported = new Set((w.ammo_matrix || []).map(r => r.ammo_type.en.toLowerCase()));
+          const anyMatch = [...fState.ammo].some(a => supported.has(a.toLowerCase()));
+          if (!anyMatch) return false;
         }
         if (searchQuery) {
           const q = searchQuery.toLowerCase();
@@ -2571,6 +2907,11 @@
         }
         return true;
       });
+    }
+
+    function getFilteredWeapons() {
+      const sortBy = document.getElementById('sort-select')?.value || 'name';
+      let list = filterWeaponsWithState(activeFilters);
 
       list.sort((a, b) => {
         if (sortBy === 'tier_desc') return (TIER_RANK[b.advisory.tier] || 0) - (TIER_RANK[a.advisory.tier] || 0) || a.name.localeCompare(b.name);
@@ -3427,6 +3768,11 @@
           const pm = document.getElementById('weapon-picker-modal');
           if (pm && pm.classList.contains('active')) {
             closeWeaponPickerModal();
+            return;
+          }
+          const fm = document.getElementById('filter-modal');
+          if (fm && fm.classList.contains('active')) {
+            closeFilterModal();
             return;
           }
           closeWeaponModal();
