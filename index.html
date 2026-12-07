@@ -2748,11 +2748,11 @@
 
       // 1. Render Excel-style Sticky Freeze Pane Header
       document.getElementById('comparison-vs-header-slot').innerHTML = `
-        <div class="vs-weapon-card">
+        <div class="vs-weapon-card" style="border-color: rgba(255, 90, 31, 0.45); border-left: 4px solid var(--accent);">
           <img class="vs-weapon-img" src="${wA.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';">
           <div class="vs-weapon-meta">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-              <h3>${wA.name}</h3>
+              <h3 style="color: var(--accent); text-shadow: 0 0 12px var(--accent-glow);">${wA.name}</h3>
               <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(0, this.value)">
                 ${renderWeaponSelectOptions(wA.id)}
               </select>
@@ -2764,11 +2764,11 @@
           </div>
         </div>
         <div class="vs-badge-center">VS</div>
-        <div class="vs-weapon-card">
+        <div class="vs-weapon-card" style="border-color: rgba(0, 229, 255, 0.45); border-left: 4px solid var(--cyan);">
           <img class="vs-weapon-img" src="${wB.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';">
           <div class="vs-weapon-meta">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-              <h3>${wB.name}</h3>
+              <h3 style="color: var(--cyan); text-shadow: 0 0 12px var(--cyan-glow);">${wB.name}</h3>
               <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(1, this.value)">
                 ${renderWeaponSelectOptions(wB.id)}
               </select>
@@ -2983,17 +2983,17 @@
             <div class="verdict-grid">
               <div class="verdict-card highlight">
                 <div class="verdict-badge">${t.verdictCQB}</div>
-                <div class="verdict-winner-name">${cqbWinner.name}</div>
+                <div class="verdict-winner-name" style="color:${cqbWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${cqbWinner.name}</div>
                 <div class="verdict-desc">${cqbReason[currentLang]}</div>
               </div>
               <div class="verdict-card">
                 <div class="verdict-badge">${t.verdictRange}</div>
-                <div class="verdict-winner-name">${rangeWinner.name}</div>
+                <div class="verdict-winner-name" style="color:${rangeWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${rangeWinner.name}</div>
                 <div class="verdict-desc">${rangeReason[currentLang]}</div>
               </div>
               <div class="verdict-card">
                 <div class="verdict-badge">${t.verdictReliability}</div>
-                <div class="verdict-winner-name">${relWinner.name}</div>
+                <div class="verdict-winner-name" style="color:${relWinner.id === wA.id ? 'var(--accent)' : 'var(--cyan)'};">${relWinner.name}</div>
                 <div class="verdict-desc">${relReason[currentLang]}</div>
               </div>
             </div>
