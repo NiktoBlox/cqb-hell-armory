@@ -1176,6 +1176,148 @@
       max-width: 210px;
       cursor: pointer;
     }
+
+    /* Visual Weapon Picker Dropdown (Accessible Image-Based Selector) */
+    .visual-picker {
+      position: relative;
+      display: inline-block;
+    }
+    .visual-picker-btn {
+      background: var(--bg-input);
+      border: 1px solid var(--border-bright);
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px 4px 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+      max-width: 240px;
+    }
+    .visual-picker-btn:hover { border-color: var(--accent); color: #fff; }
+    .visual-picker-btn.side-b:hover { border-color: var(--cyan); }
+    .visual-picker-btn img {
+      width: 34px;
+      height: 20px;
+      object-fit: contain;
+      background: #0d1017;
+      border-radius: 3px;
+      padding: 1px;
+      flex-shrink: 0;
+    }
+    .visual-picker-btn .vp-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .visual-picker-panel {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      width: 360px;
+      max-width: 88vw;
+      max-height: 54vh;
+      background: #0b0e15;
+      border: 1px solid var(--border-bright);
+      border-radius: 10px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(255, 90, 31, 0.25);
+      z-index: 250;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .visual-picker-panel.open { display: flex; }
+    .visual-picker-search-wrap {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      background: #10141f;
+      flex-shrink: 0;
+    }
+    .visual-picker-search {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      outline: none;
+    }
+    .visual-picker-search:focus { border-color: var(--accent); }
+    .visual-picker-list {
+      overflow-y: auto;
+      padding: 6px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+    .vp-group-header {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent);
+      background: rgba(255, 90, 31, 0.08);
+      padding: 5px 8px;
+      border-radius: 4px;
+      margin: 6px 0 4px;
+      letter-spacing: 0.5px;
+    }
+    .vp-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .vp-option:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--border-bright);
+    }
+    .vp-option.selected {
+      background: rgba(0, 229, 255, 0.14);
+      border-color: var(--cyan);
+    }
+    .vp-option img {
+      width: 64px;
+      height: 34px;
+      object-fit: contain;
+      background: radial-gradient(circle at 50% 50%, #1d2231 0%, #090b10 100%);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 5px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .vp-opt-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .vp-opt-name {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .vp-opt-meta {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
     .vs-badge-center {
       font-family: var(--font-display);
       font-size: 20px;
@@ -2732,6 +2874,90 @@
       return out;
     }
 
+    function renderVisualPickerHtml(slotIdx, currentWeapon) {
+      const t = I18N[currentLang];
+      const sideCls = slotIdx === 1 ? 'side-b' : '';
+      return `
+        <div class="visual-picker" id="vp-wrap-${slotIdx}" onclick="event.stopPropagation()">
+          <button type="button" class="visual-picker-btn ${sideCls}" onclick="toggleVisualPicker(${slotIdx})" title="${t.switchWeapon}">
+            <img src="${currentWeapon.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="">
+            <span class="vp-label">${currentWeapon.name}</span>
+            <span style="opacity:0.7; font-size:10px;">▾</span>
+          </button>
+          <div class="visual-picker-panel" id="vp-panel-${slotIdx}">
+            <div class="visual-picker-search-wrap">
+              <input type="text" class="visual-picker-search" id="vp-search-${slotIdx}" placeholder="🔍 ${t.switchWeapon}..." oninput="renderVisualPickerList(${slotIdx}, this.value)">
+            </div>
+            <div class="visual-picker-list" id="vp-list-${slotIdx}"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderVisualPickerList(slotIdx, query) {
+      const listEl = document.getElementById(`vp-list-${slotIdx}`);
+      if (!listEl) return;
+      const q = (query || '').trim().toLowerCase();
+      const selectedId = selectedForCompare[slotIdx];
+      let html = '';
+
+      ['primary', 'secondary', 'tertiary'].forEach(mainCat => {
+        (SUB_CATS[mainCat] || []).forEach(sub => {
+          const meta = CQB_DATA.categories[sub];
+          const items = CQB_DATA.weapons.filter(w => {
+            if (w.cat_sub !== sub) return false;
+            if (!q) return true;
+            return w.name.toLowerCase().includes(q) ||
+              (w.irl_counterpart || '').toLowerCase().includes(q) ||
+              (meta?.[currentLang] || '').toLowerCase().includes(q);
+          });
+          if (!items.length) return;
+          html += `<div class="vp-group-header">${meta.emoji} ${meta[currentLang]} (${items.length})</div>`;
+          items.forEach(w => {
+            const isSel = w.id === selectedId ? 'selected' : '';
+            html += `
+              <div class="vp-option ${isSel}" onclick="selectVisualPickerWeapon(${slotIdx}, '${w.id}')">
+                <img src="${w.image_local}" loading="lazy" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="${w.name}">
+                <div class="vp-opt-info">
+                  <div class="vp-opt-name">${w.name}</div>
+                  <div class="vp-opt-meta">
+                    <span>${meta.emoji} ${meta[currentLang]}</span>
+                    <span class="tier-badge tier-${w.advisory.tier}" style="padding:1px 5px; font-size:9px;">${w.advisory.tier}</span>
+                  </div>
+                </div>
+              </div>
+            `;
+          });
+        });
+      });
+
+      listEl.innerHTML = html || `<div style="padding:16px; text-align:center; font-family:var(--font-mono); font-size:11px; color:var(--text-dim);">—</div>`;
+    }
+
+    function closeAllVisualPickers() {
+      document.querySelectorAll('.visual-picker-panel.open').forEach(p => p.classList.remove('open'));
+    }
+
+    function toggleVisualPicker(slotIdx) {
+      const panel = document.getElementById(`vp-panel-${slotIdx}`);
+      if (!panel) return;
+      const wasOpen = panel.classList.contains('open');
+      closeAllVisualPickers();
+      if (!wasOpen) {
+        renderVisualPickerList(slotIdx, '');
+        panel.classList.add('open');
+        const inp = document.getElementById(`vp-search-${slotIdx}`);
+        if (inp) { inp.value = ''; setTimeout(() => inp.focus(), 30); }
+        const activeOpt = panel.querySelector('.vp-option.selected');
+        if (activeOpt) activeOpt.scrollIntoView({ block: 'center' });
+      }
+    }
+
+    function selectVisualPickerWeapon(slotIdx, newId) {
+      closeAllVisualPickers();
+      changeCompareWeapon(slotIdx, newId);
+    }
+
     function changeCompareWeapon(slotIdx, newId) {
       selectedForCompare[slotIdx] = newId;
       renderComparisonModal();
@@ -2753,9 +2979,7 @@
           <div class="vs-weapon-meta">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
               <h3 style="color: var(--accent); text-shadow: 0 0 12px var(--accent-glow);">${wA.name}</h3>
-              <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(0, this.value)">
-                ${renderWeaponSelectOptions(wA.id)}
-              </select>
+              ${renderVisualPickerHtml(0, wA)}
             </div>
             <div style="display:flex; align-items:center; gap:8px; margin-top:4px;">
               <span style="font-family:var(--font-mono); font-size:11px; color:var(--accent);">${CQB_DATA.categories[wA.cat_sub]?.[currentLang]}</span>
@@ -2769,9 +2993,7 @@
           <div class="vs-weapon-meta">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
               <h3 style="color: var(--cyan); text-shadow: 0 0 12px var(--cyan-glow);">${wB.name}</h3>
-              <select class="freeze-weapon-select" title="${t.switchWeapon}" onchange="changeCompareWeapon(1, this.value)">
-                ${renderWeaponSelectOptions(wB.id)}
-              </select>
+              ${renderVisualPickerHtml(1, wB)}
             </div>
             <div style="display:flex; align-items:center; gap:8px; margin-top:4px;">
               <span style="font-family:var(--font-mono); font-size:11px; color:var(--cyan);">${CQB_DATA.categories[wB.cat_sub]?.[currentLang]}</span>
@@ -3009,9 +3231,11 @@
         renderWeaponsGrid();
       });
 
-      // Keyboard Escape to close modals
+      // Keyboard Escape & outside click to close pickers/modals
+      document.addEventListener('click', () => closeAllVisualPickers());
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
+          closeAllVisualPickers();
           closeWeaponModal();
           closeCompareModal();
         }
