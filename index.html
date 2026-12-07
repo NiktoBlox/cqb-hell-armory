@@ -1713,6 +1713,9 @@
 
       <!-- View Switcher -->
       <nav class="nav-mode-switcher">
+        <a class="nav-mode-btn" href="https://niktoblox.github.io/better-cqb-hell-wiki/" title="Better CQB HELL | Advanced Wiki" style="text-decoration: none;">
+          <span>🏠</span> <span id="ui-nav-home">Home</span>
+        </a>
         <button class="nav-mode-btn active" id="nav-armory" onclick="switchView('armory')">
           <span>🔫</span> <span id="ui-nav-armory">Armory Codex</span>
         </button>
@@ -1962,6 +1965,7 @@
     const I18N = {
       en: {
         subtitle: "TACTICAL WEAPON CODEX & HEAD-TO-HEAD COMPARISON",
+        navHome: "Home",
         navArmory: "Armory Codex",
         navLab: "Ammo & Attachments",
         authorLabel: "Author: ",
@@ -2056,6 +2060,7 @@
       },
       tc: {
         subtitle: "CQB HELL 高精度武器圖鑑與雙武器自由對比系統",
+        navHome: "返回首頁",
         navArmory: "武器軍械圖鑑",
         navLab: "彈藥與配件資料庫",
         authorLabel: "網站製作者：",
@@ -2150,6 +2155,7 @@
       },
       sc: {
         subtitle: "CQB HELL 高精度武器图鉴与双武器自由对比系统",
+        navHome: "返回首页",
         navArmory: "武器军械图鉴",
         navLab: "弹药与配件数据库",
         authorLabel: "网站制作者：",
@@ -2331,6 +2337,7 @@
       const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
 
       setText('ui-subtitle', t.subtitle);
+      setText('ui-nav-home', t.navHome);
       setText('ui-nav-armory', t.navArmory);
       setText('ui-nav-lab', t.navLab);
       setText('ui-author-label', t.authorLabel);
