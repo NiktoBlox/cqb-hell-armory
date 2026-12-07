@@ -1177,11 +1177,7 @@
       cursor: pointer;
     }
 
-    /* Visual Weapon Picker Dropdown (Accessible Image-Based Selector) */
-    .visual-picker {
-      position: relative;
-      display: inline-block;
-    }
+    /* Tabbed Grid Visual Weapon Picker Modal (Image-2 Style) */
     .visual-picker-btn {
       background: var(--bg-input);
       border: 1px solid var(--border-bright);
@@ -1198,8 +1194,8 @@
       transition: all 0.2s;
       max-width: 240px;
     }
-    .visual-picker-btn:hover { border-color: var(--accent); color: #fff; }
-    .visual-picker-btn.side-b:hover { border-color: var(--cyan); }
+    .visual-picker-btn:hover { border-color: var(--accent); color: #fff; box-shadow: 0 0 10px rgba(255, 90, 31, 0.25); }
+    .visual-picker-btn.side-b:hover { border-color: var(--cyan); box-shadow: 0 0 10px rgba(0, 229, 255, 0.25); }
     .visual-picker-btn img {
       width: 34px;
       height: 20px;
@@ -1214,109 +1210,173 @@
       text-overflow: ellipsis;
       white-space: nowrap;
     }
-    .visual-picker-panel {
-      display: none;
-      position: absolute;
-      top: calc(100% + 6px);
-      right: 0;
-      width: 360px;
-      max-width: 88vw;
-      max-height: 54vh;
-      background: #0b0e15;
-      border: 1px solid var(--border-bright);
-      border-radius: 10px;
-      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(255, 90, 31, 0.25);
-      z-index: 250;
-      flex-direction: column;
-      overflow: hidden;
+
+    #weapon-picker-modal { z-index: 1200; }
+    .picker-modal-container {
+      width: 94vw;
+      max-width: 1240px;
+      max-height: 88vh;
     }
-    .visual-picker-panel.open { display: flex; }
-    .visual-picker-search-wrap {
-      padding: 8px 10px;
+    .picker-top-controls {
+      background: #0e1119;
       border-bottom: 1px solid var(--border);
-      background: #10141f;
+      padding: 14px 22px 0;
       flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
-    .visual-picker-search {
-      width: 100%;
-      background: var(--bg-input);
+    .picker-main-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .picker-main-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .picker-main-tab {
+      background: #141824;
       border: 1px solid var(--border);
+      border-left: 3px solid transparent;
+      color: var(--text-muted);
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.18s;
+      letter-spacing: 0.5px;
+    }
+    .picker-main-tab:hover { color: #fff; border-color: var(--border-bright); }
+    .picker-main-tab.active {
+      background: #1a1f2e;
+      border-color: var(--border-bright);
+      border-left: 4px solid var(--accent);
+      color: #fff;
+    }
+    .picker-search-input {
+      background: var(--bg-input);
+      border: 1px solid var(--border-bright);
       color: var(--text-main);
       font-family: var(--font-mono);
       font-size: 12px;
-      padding: 7px 10px;
+      padding: 8px 12px;
       border-radius: 6px;
+      width: 260px;
+      max-width: 100%;
       outline: none;
     }
-    .visual-picker-search:focus { border-color: var(--accent); }
-    .visual-picker-list {
+    .picker-search-input:focus { border-color: var(--accent); }
+
+    /* Underline Subcategory Tabs (Exact Image-2 Style) */
+    .picker-sub-tabs {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      padding-bottom: 0;
+    }
+    .picker-sub-tab {
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.18s, border-color 0.18s;
+    }
+    .picker-sub-tab:hover { color: #fff; }
+    .picker-sub-tab.active {
+      color: #fff;
+      border-bottom-color: var(--accent);
+    }
+
+    /* 5-Column Visual Weapon Tile Grid (Exact Image-2 Style) */
+    .picker-tile-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      padding: 20px 22px 26px;
       overflow-y: auto;
-      padding: 6px;
       flex: 1 1 auto;
       min-height: 0;
     }
-    .vp-group-header {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--accent);
-      background: rgba(255, 90, 31, 0.08);
-      padding: 5px 8px;
-      border-radius: 4px;
-      margin: 6px 0 4px;
-      letter-spacing: 0.5px;
-    }
-    .vp-option {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 8px;
-      border-radius: 6px;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: background 0.15s, border-color 0.15s;
-    }
-    .vp-option:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: var(--border-bright);
-    }
-    .vp-option.selected {
-      background: rgba(0, 229, 255, 0.14);
-      border-color: var(--cyan);
-    }
-    .vp-option img {
-      width: 64px;
-      height: 34px;
-      object-fit: contain;
-      background: radial-gradient(circle at 50% 50%, #1d2231 0%, #090b10 100%);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 5px;
-      padding: 3px;
-      flex-shrink: 0;
-    }
-    .vp-opt-info {
-      flex: 1;
-      min-width: 0;
+    @media (max-width: 1050px) { .picker-tile-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 800px) { .picker-tile-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 540px) { .picker-tile-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .picker-tile {
+      background: #131722;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 12px 14px;
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      transition: transform 0.18s, border-color 0.18s, background 0.18s, box-shadow 0.18s;
+      text-align: center;
+      position: relative;
     }
-    .vp-opt-name {
+    .picker-tile:hover {
+      transform: translateY(-2px);
+      background: #191f2e;
+      border-color: var(--accent);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+    }
+    .picker-tile.selected-a {
+      border-color: var(--accent);
+      background: rgba(255, 90, 31, 0.12);
+      box-shadow: 0 0 18px rgba(255, 90, 31, 0.3);
+    }
+    .picker-tile.selected-b {
+      border-color: var(--cyan);
+      background: rgba(0, 229, 255, 0.12);
+      box-shadow: 0 0 18px rgba(0, 229, 255, 0.3);
+    }
+    .picker-tile-img-wrap {
+      width: 100%;
+      height: 82px;
+      background: radial-gradient(circle at 50% 50%, #23293a 0%, #0d1017 100%);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+    .picker-tile-img-wrap img {
+      max-width: 96%;
+      max-height: 70px;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,0.75));
+    }
+    .picker-tile-name {
       font-family: var(--font-display);
       font-size: 13px;
       font-weight: 700;
       color: #fff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      line-height: 1.3;
+      word-break: break-word;
     }
-    .vp-opt-meta {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      color: var(--text-dim);
-      display: flex;
-      align-items: center;
-      gap: 6px;
+    .picker-tile-tier {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      font-size: 9px !important;
+      padding: 1px 5px !important;
     }
     .vs-badge-center {
       font-family: var(--font-display);
@@ -1831,6 +1891,27 @@
         <div class="comparison-vs-header" id="comparison-vs-header-slot"></div>
       </div>
       <div class="modal-body" id="compare-body-content" style="padding-top: 16px;"></div>
+    </div>
+  </div>
+
+  <!-- TABBED VISUAL WEAPON PICKER MODAL (IMAGE-2 STYLE) -->
+  <div class="modal-overlay" id="weapon-picker-modal" onclick="if(event.target.id==='weapon-picker-modal') closeWeaponPickerModal()">
+    <div class="modal-container picker-modal-container">
+      <div class="modal-header" style="padding: 14px 22px;">
+        <div class="modal-header-title">
+          <span style="font-size: 20px;">🔫</span>
+          <h2 id="picker-modal-title" style="font-size: 18px;">SELECT WEAPON</h2>
+        </div>
+        <button class="modal-close-btn" onclick="closeWeaponPickerModal()" title="Close">✕</button>
+      </div>
+      <div class="picker-top-controls">
+        <div class="picker-main-row">
+          <div class="picker-main-tabs" id="picker-main-tabs"></div>
+          <input type="text" class="picker-search-input" id="picker-search-input" placeholder="🔍 Search..." oninput="renderWeaponPickerGrid()">
+        </div>
+        <div class="picker-sub-tabs" id="picker-sub-tabs"></div>
+      </div>
+      <div class="picker-tile-grid" id="picker-tile-grid"></div>
     </div>
   </div>
 
@@ -2874,87 +2955,125 @@
       return out;
     }
 
+    // ================= TABBED VISUAL WEAPON PICKER MODAL =================
+    let pickerTargetSlot = 0;
+    let pickerMainCat = 'primary';
+    let pickerSubCat = 'assault_rifles';
+
     function renderVisualPickerHtml(slotIdx, currentWeapon) {
       const t = I18N[currentLang];
       const sideCls = slotIdx === 1 ? 'side-b' : '';
       return `
-        <div class="visual-picker" id="vp-wrap-${slotIdx}" onclick="event.stopPropagation()">
-          <button type="button" class="visual-picker-btn ${sideCls}" onclick="toggleVisualPicker(${slotIdx})" title="${t.switchWeapon}">
-            <img src="${currentWeapon.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="">
-            <span class="vp-label">${currentWeapon.name}</span>
-            <span style="opacity:0.7; font-size:10px;">▾</span>
-          </button>
-          <div class="visual-picker-panel" id="vp-panel-${slotIdx}">
-            <div class="visual-picker-search-wrap">
-              <input type="text" class="visual-picker-search" id="vp-search-${slotIdx}" placeholder="🔍 ${t.switchWeapon}..." oninput="renderVisualPickerList(${slotIdx}, this.value)">
-            </div>
-            <div class="visual-picker-list" id="vp-list-${slotIdx}"></div>
-          </div>
-        </div>
+        <button type="button" class="visual-picker-btn ${sideCls}" onclick="openWeaponPickerModal(${slotIdx})" title="${t.switchWeapon}">
+          <img src="${currentWeapon.image_local}" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="">
+          <span class="vp-label">${currentWeapon.name}</span>
+          <span style="opacity:0.75; font-size:10px;">▾</span>
+        </button>
       `;
     }
 
-    function renderVisualPickerList(slotIdx, query) {
-      const listEl = document.getElementById(`vp-list-${slotIdx}`);
-      if (!listEl) return;
-      const q = (query || '').trim().toLowerCase();
-      const selectedId = selectedForCompare[slotIdx];
-      let html = '';
+    function openWeaponPickerModal(slotIdx) {
+      pickerTargetSlot = slotIdx;
+      const curW = CQB_DATA.weapons.find(w => w.id === selectedForCompare[slotIdx]);
+      if (curW) {
+        pickerMainCat = curW.cat_main || 'primary';
+        pickerSubCat = curW.cat_sub || SUB_CATS[pickerMainCat][0];
+      }
+      const t = I18N[currentLang];
+      const titleEl = document.getElementById('picker-modal-title');
+      if (titleEl) {
+        titleEl.textContent = `${t.switchWeapon} — ${slotIdx === 0 ? 'SLOT 1' : 'SLOT 2'}`;
+        titleEl.style.color = slotIdx === 0 ? 'var(--accent)' : 'var(--cyan)';
+      }
+      const searchEl = document.getElementById('picker-search-input');
+      if (searchEl) {
+        searchEl.value = '';
+        searchEl.placeholder = `🔍 ${t.switchWeapon}...`;
+      }
+      renderWeaponPickerTabs();
+      renderWeaponPickerGrid();
+      document.getElementById('weapon-picker-modal').classList.add('active');
+    }
 
-      ['primary', 'secondary', 'tertiary'].forEach(mainCat => {
-        (SUB_CATS[mainCat] || []).forEach(sub => {
-          const meta = CQB_DATA.categories[sub];
-          const items = CQB_DATA.weapons.filter(w => {
-            if (w.cat_sub !== sub) return false;
-            if (!q) return true;
-            return w.name.toLowerCase().includes(q) ||
-              (w.irl_counterpart || '').toLowerCase().includes(q) ||
-              (meta?.[currentLang] || '').toLowerCase().includes(q);
-          });
-          if (!items.length) return;
-          html += `<div class="vp-group-header">${meta.emoji} ${meta[currentLang]} (${items.length})</div>`;
-          items.forEach(w => {
-            const isSel = w.id === selectedId ? 'selected' : '';
-            html += `
-              <div class="vp-option ${isSel}" onclick="selectVisualPickerWeapon(${slotIdx}, '${w.id}')">
-                <img src="${w.image_local}" loading="lazy" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="${w.name}">
-                <div class="vp-opt-info">
-                  <div class="vp-opt-name">${w.name}</div>
-                  <div class="vp-opt-meta">
-                    <span>${meta.emoji} ${meta[currentLang]}</span>
-                    <span class="tier-badge tier-${w.advisory.tier}" style="padding:1px 5px; font-size:9px;">${w.advisory.tier}</span>
-                  </div>
-                </div>
-              </div>
-            `;
-          });
-        });
-      });
-
-      listEl.innerHTML = html || `<div style="padding:16px; text-align:center; font-family:var(--font-mono); font-size:11px; color:var(--text-dim);">—</div>`;
+    function closeWeaponPickerModal() {
+      const m = document.getElementById('weapon-picker-modal');
+      if (m) m.classList.remove('active');
     }
 
     function closeAllVisualPickers() {
-      document.querySelectorAll('.visual-picker-panel.open').forEach(p => p.classList.remove('open'));
+      closeWeaponPickerModal();
     }
 
-    function toggleVisualPicker(slotIdx) {
-      const panel = document.getElementById(`vp-panel-${slotIdx}`);
-      if (!panel) return;
-      const wasOpen = panel.classList.contains('open');
-      closeAllVisualPickers();
-      if (!wasOpen) {
-        renderVisualPickerList(slotIdx, '');
-        panel.classList.add('open');
-        const inp = document.getElementById(`vp-search-${slotIdx}`);
-        if (inp) { inp.value = ''; setTimeout(() => inp.focus(), 30); }
-        const activeOpt = panel.querySelector('.vp-option.selected');
-        if (activeOpt) activeOpt.scrollIntoView({ block: 'center' });
+    function selectPickerMainCat(mainCat) {
+      pickerMainCat = mainCat;
+      pickerSubCat = (SUB_CATS[mainCat] || [])[0] || '';
+      const searchEl = document.getElementById('picker-search-input');
+      if (searchEl) searchEl.value = '';
+      renderWeaponPickerTabs();
+      renderWeaponPickerGrid();
+    }
+
+    function selectPickerSubCat(subCat) {
+      pickerSubCat = subCat;
+      const searchEl = document.getElementById('picker-search-input');
+      if (searchEl) searchEl.value = '';
+      renderWeaponPickerTabs();
+      renderWeaponPickerGrid();
+    }
+
+    function renderWeaponPickerTabs() {
+      const mainWrap = document.getElementById('picker-main-tabs');
+      mainWrap.innerHTML = ['primary', 'secondary', 'tertiary'].map(mc => {
+        const meta = CQB_DATA.categories[mc];
+        const isAct = mc === pickerMainCat ? 'active' : '';
+        return `<button type="button" class="picker-main-tab ${isAct}" onclick="selectPickerMainCat('${mc}')">${meta.emoji} ${meta[currentLang]}</button>`;
+      }).join('');
+
+      const subWrap = document.getElementById('picker-sub-tabs');
+      const subs = SUB_CATS[pickerMainCat] || [];
+      subWrap.innerHTML = subs.map(sc => {
+        const meta = CQB_DATA.categories[sc];
+        const cnt = CQB_DATA.weapons.filter(w => w.cat_sub === sc).length;
+        const isAct = sc === pickerSubCat ? 'active' : '';
+        return `<button type="button" class="picker-sub-tab ${isAct}" onclick="selectPickerSubCat('${sc}')">${meta.emoji} ${meta[currentLang]} (${cnt})</button>`;
+      }).join('');
+    }
+
+    function renderWeaponPickerGrid() {
+      const grid = document.getElementById('picker-tile-grid');
+      if (!grid) return;
+      const q = (document.getElementById('picker-search-input')?.value || '').trim().toLowerCase();
+      const selectedId = selectedForCompare[pickerTargetSlot];
+
+      const list = CQB_DATA.weapons.filter(w => {
+        if (q) {
+          const meta = CQB_DATA.categories[w.cat_sub];
+          return w.name.toLowerCase().includes(q) ||
+            (w.irl_counterpart || '').toLowerCase().includes(q) ||
+            (meta?.[currentLang] || '').toLowerCase().includes(q);
+        }
+        return w.cat_sub === pickerSubCat;
+      }).sort((a, b) => a.name.localeCompare(b.name));
+
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty-state">${I18N[currentLang].noResults}</div>`;
+        return;
       }
+
+      const selCls = pickerTargetSlot === 0 ? 'selected-a' : 'selected-b';
+      grid.innerHTML = list.map(w => `
+        <div class="picker-tile ${w.id === selectedId ? selCls : ''}" onclick="selectVisualPickerWeapon(${pickerTargetSlot}, '${w.id}')">
+          <span class="tier-badge tier-${w.advisory.tier} picker-tile-tier">${w.advisory.tier}</span>
+          <div class="picker-tile-img-wrap">
+            <img src="${w.image_local}" loading="lazy" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="${w.name}">
+          </div>
+          <div class="picker-tile-name">${w.name}</div>
+        </div>
+      `).join('');
     }
 
     function selectVisualPickerWeapon(slotIdx, newId) {
-      closeAllVisualPickers();
+      closeWeaponPickerModal();
       changeCompareWeapon(slotIdx, newId);
     }
 
@@ -3231,11 +3350,14 @@
         renderWeaponsGrid();
       });
 
-      // Keyboard Escape & outside click to close pickers/modals
-      document.addEventListener('click', () => closeAllVisualPickers());
+      // Keyboard Escape to close picker / modals cleanly
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
-          closeAllVisualPickers();
+          const pm = document.getElementById('weapon-picker-modal');
+          if (pm && pm.classList.contains('active')) {
+            closeWeaponPickerModal();
+            return;
+          }
           closeWeaponModal();
           closeCompareModal();
         }
