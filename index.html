@@ -851,6 +851,174 @@
       box-shadow: 0 0 12px var(--accent-glow);
     }
 
+
+    /* Attachments 4-Tab Bar & Visual Cards */
+    .att-subtabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+    }
+    .att-subtab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s;
+    }
+    .att-subtab-btn:hover { color: #fff; background: rgba(255,255,255,0.04); }
+    .att-subtab-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      box-shadow: 0 0 12px rgba(255, 90, 31, 0.2);
+    }
+
+    .att-visual-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 14px;
+    }
+    .att-visual-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .att-visual-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.6);
+    }
+    .att-img-box {
+      width: 100%;
+      height: 112px;
+      background: radial-gradient(circle at 50% 50%, #1e2436 0%, #0b0d14 100%);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      overflow: hidden;
+    }
+    .att-img-box img {
+      max-width: 96%;
+      max-height: 96%;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,0.75));
+    }
+    .att-card-name {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.25;
+    }
+    .att-card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      justify-content: center;
+    }
+
+    /* Equipment View */
+    .eq-category-block {
+      margin-bottom: 26px;
+    }
+    .eq-category-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .eq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 14px;
+    }
+    .eq-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .eq-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+    }
+    .eq-thumb {
+      width: 78px;
+      height: 78px;
+      border-radius: 8px;
+      background: radial-gradient(circle at 50% 50%, #1e2436 0%, #0b0d14 100%);
+      border: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      flex-shrink: 0;
+    }
+    .eq-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    .eq-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .eq-name {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .eq-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .lab-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
     /* ================= AMMO & ATTACHMENTS LAB VIEW ================= */
     .lab-section { display: none; }
     .lab-section.active { display: block; }
@@ -1914,8 +2082,14 @@
         <button class="nav-mode-btn active" id="nav-armory" onclick="switchView('armory')">
           <span>🔫</span> <span id="ui-nav-armory">Armory Codex</span>
         </button>
-        <button class="nav-mode-btn" id="nav-lab" onclick="switchView('lab')">
-          <span>💥</span> <span id="ui-nav-lab">Ammo &amp; Attachments</span>
+        <button class="nav-mode-btn" id="nav-attachments" onclick="switchView('attachments')">
+          <span>🔧</span> <span id="ui-nav-attachments">Attachments</span>
+        </button>
+        <button class="nav-mode-btn" id="nav-ammo" onclick="switchView('ammo')">
+          <span>💥</span> <span id="ui-nav-ammo">Ammo</span>
+        </button>
+        <button class="nav-mode-btn" id="nav-equipment" onclick="switchView('equipment')">
+          <span>🎒</span> <span id="ui-nav-equipment">Equipment</span>
         </button>
       </nav>
 
@@ -2020,18 +2194,53 @@
       <div class="weapons-grid" id="weapons-grid"></div>
     </div>
 
-    <!-- ==================== VIEW 2: AMMO & ATTACHMENTS LAB ==================== -->
-    <div id="view-lab" class="lab-section">
+    <!-- ==================== VIEW 2: ATTACHMENTS (4 SUB-TABS) ==================== -->
+    <div id="view-attachments" class="lab-section">
+      <div class="lab-header" style="border-left-color: var(--accent);">
+        <div class="lab-header-row">
+          <div>
+            <h2 id="ui-att-title">🔧 COMPATIBLE ATTACHMENT INVENTORY</h2>
+            <p id="ui-att-desc">Complete catalog of optics, muzzle suppressors/compensators, underbarrel grips/bipods, and tactical lasers/flashlights.</p>
+          </div>
+          <a class="modal-wiki-btn" href="https://cqb-hell.fandom.com/wiki/Attachments" target="_blank" rel="noopener noreferrer">
+            <span>🔗</span> <span class="ui-wiki-btn-lbl">Official Wiki</span>
+          </a>
+        </div>
+      </div>
+      <div class="att-subtabs-bar" id="att-subtabs-bar"></div>
+      <div class="att-visual-grid" id="attachments-visual-grid"></div>
+    </div>
+
+    <!-- ==================== VIEW 3: AMMUNITION ==================== -->
+    <div id="view-ammo" class="lab-section">
       <div class="lab-header">
-        <h2 id="ui-lab-title">💥 CQB HELL // AMMUNITION &amp; ATTACHMENT DATABASE</h2>
-        <p id="ui-lab-desc">Official CQB HELL ballistics breakdowns, specialty ammunition mechanics, and complete weapon modification inventory.</p>
+        <div class="lab-header-row">
+          <div>
+            <h2 id="ui-lab-title">💥 CQB HELL // AMMUNITION &amp; BALLISTICS GUIDE</h2>
+            <p id="ui-lab-desc">Official CQB HELL ballistics breakdowns, specialty ammunition mechanics, and penetration trade-offs.</p>
+          </div>
+          <a class="modal-wiki-btn" href="https://cqb-hell.fandom.com/wiki/Attachments#5._Ammo_" target="_blank" rel="noopener noreferrer">
+            <span>🔗</span> <span class="ui-wiki-btn-lbl">Official Wiki</span>
+          </a>
+        </div>
       </div>
       <div id="ammo-guide-container" class="ammo-guide-grid"></div>
-      <div class="lab-header" style="border-left-color: var(--accent);">
-        <h2 id="ui-att-title">🔧 COMPATIBLE ATTACHMENT INVENTORY</h2>
-        <p id="ui-att-desc">Complete catalog of optics, muzzle suppressors/compensators, underbarrel grips/bipods, and tactical lasers/flashlights.</p>
+    </div>
+
+    <!-- ==================== VIEW 4: EQUIPMENT ==================== -->
+    <div id="view-equipment" class="lab-section">
+      <div class="lab-header" style="border-left-color: var(--green);">
+        <div class="lab-header-row">
+          <div>
+            <h2 id="ui-eq-title">🎒 CQB HELL // EQUIPMENT MANIFEST</h2>
+            <p id="ui-eq-desc">Medical supplies, body armor, ammo packs, grenades, tactical loot, and interactive map vending machines.</p>
+          </div>
+          <a class="modal-wiki-btn" href="https://cqb-hell.fandom.com/wiki/Equipment" target="_blank" rel="noopener noreferrer">
+            <span>🔗</span> <span class="ui-wiki-btn-lbl">Official Wiki</span>
+          </a>
+        </div>
       </div>
-      <div id="attachments-container" class="attachments-grid"></div>
+      <div id="equipment-container"></div>
     </div>
   </main>
 
@@ -2192,6 +2401,11 @@
         subtitle: "TACTICAL WEAPON CODEX & HEAD-TO-HEAD COMPARISON",
         navHome: "Home",
         navArmory: "Armory Codex",
+        navAttachments: "Attachments",
+        navAmmo: "Ammo",
+        navEquipment: "Equipment",
+        eqTitle: "🎒 CQB HELL // EQUIPMENT MANIFEST",
+        eqDesc: "Medical supplies, body armor, ammo packs, grenades, tactical loot, and interactive map vending machines.",
         navLab: "Ammo & Attachments",
         authorLabel: "Author: ",
         updateLabel: "Updated: ",
@@ -2298,6 +2512,11 @@
         subtitle: "CQB HELL 高精度武器圖鑑與雙武器自由對比系統",
         navHome: "返回首頁",
         navArmory: "武器軍械圖鑑",
+        navAttachments: "槍械配件",
+        navAmmo: "彈藥",
+        navEquipment: "物品",
+        eqTitle: "🎒 CQB HELL // 物品與戰術裝備清冊",
+        eqDesc: "完整收錄醫療物資、防彈護甲、五種規格彈藥補給箱、手榴彈與投擲物、敵人戰利品及地圖互動販賣機。",
         navLab: "彈藥與配件資料庫",
         authorLabel: "網站製作者：",
         updateLabel: "更新時間：",
@@ -2404,6 +2623,11 @@
         subtitle: "CQB HELL 高精度武器图鉴与双武器自由对比系统",
         navHome: "返回首页",
         navArmory: "武器军械图鉴",
+        navAttachments: "枪械配件",
+        navAmmo: "弹药",
+        navEquipment: "物品",
+        eqTitle: "🎒 CQB HELL // 物品与战术装备清册",
+        eqDesc: "完整收录医疗物资、防弹护甲、五种规格弹药补给箱、手榴弹与投掷物、敌人战利品及地图互动贩卖机。",
         navLab: "弹药与配件数据库",
         authorLabel: "网站制作者：",
         updateLabel: "更新时间：",
@@ -2510,6 +2734,11 @@
         "subtitle": "CQB HELL 高精度武器図鑑 & 2武器フリー比較システム",
         "navHome": "ホーム",
         "navArmory": "武器図鑑",
+        "navAttachments": "アタッチメント",
+        "navAmmo": "弾薬",
+        "navEquipment": "アイテム・装備",
+        "eqTitle": "🎒 CQB HELL // アイテム & 装備データベース",
+        "eqDesc": "医療品、アーマー、弾薬パック、グレネード、敵ドロップ装備、自販機一覧。",
         "navLab": "弾薬 & アタッチメント",
         "authorLabel": "制作者：",
         "updateLabel": "更新日：",
@@ -2616,6 +2845,11 @@
         "subtitle": "CQB HELL 정밀 무기 도감 & 2무기 자유 비교 시스템",
         "navHome": "홈",
         "navArmory": "무기 도감",
+        "navAttachments": "총기 부착물",
+        "navAmmo": "탄약",
+        "navEquipment": "아이템 / 장비",
+        "eqTitle": "🎒 CQB HELL // 아이템 & 전술 장비 도감",
+        "eqDesc": "의료품, 방탄복, 탄약팩, 수류탄, 적 드랍 전리품 및 맵 자판기 전체 목록.",
         "navLab": "탄약 & 부착물",
         "authorLabel": "제작자: ",
         "updateLabel": "업데이트: ",
@@ -2722,6 +2956,11 @@
         "subtitle": "CQB HELL // ТАКТИЧЕСКИЙ СПРАВОЧНИК И СРАВНЕНИЕ ОРУЖИЯ",
         "navHome": "Главная",
         "navArmory": "Арсенал",
+        "navAttachments": "Обвесы",
+        "navAmmo": "Патроны",
+        "navEquipment": "Снаряжение",
+        "eqTitle": "🎒 CQB HELL // СНАРЯЖЕНИЕ И ПРЕДМЕТЫ",
+        "eqDesc": "Медицина, броня, пачки патронов, гранаты, тактический лут и автоматы на картах.",
         "navLab": "Патроны и обвесы",
         "authorLabel": "Автор: ",
         "updateLabel": "Обновлено: ",
@@ -2828,6 +3067,11 @@
         "subtitle": "CQB HELL // คู่มืออาวุธและระบบเปรียบเทียบอาวุธแบบเรียลไทม์",
         "navHome": "หน้าหลัก",
         "navArmory": "คลังอาวุธ",
+        "navAttachments": "ของแต่งปืน",
+        "navAmmo": "กระสุน",
+        "navEquipment": "ไอเทม & อุปกรณ์",
+        "eqTitle": "🎒 CQB HELL // รายการไอเทมและอุปกรณ์",
+        "eqDesc": "ยาและเกราะ กล่องกระสุน ระเบิด ของดรอปจากศัตรู และตู้ขายของในแผนที่ทั้งหมด",
         "navLab": "กระสุน & ของแต่ง",
         "authorLabel": "ผู้สร้าง: ",
         "updateLabel": "อัปเดต: ",
@@ -2995,13 +3239,20 @@
     }
 
     // ================= VIEW SWITCHING =================
+    let currentAttTab = 'optics';
     function switchView(view) {
       currentView = view;
-      document.getElementById('nav-armory').classList.toggle('active', view === 'armory');
-      document.getElementById('nav-lab').classList.toggle('active', view === 'lab');
+      ['armory', 'attachments', 'ammo', 'equipment'].forEach(v => {
+        const btn = document.getElementById('nav-' + v);
+        if (btn) btn.classList.toggle('active', v === view);
+      });
       document.getElementById('view-armory').classList.toggle('hidden', view !== 'armory');
-      document.getElementById('view-lab').classList.toggle('active', view === 'lab');
-      if (view === 'lab') renderLabView();
+      document.getElementById('view-attachments').classList.toggle('active', view === 'attachments');
+      document.getElementById('view-ammo').classList.toggle('active', view === 'ammo');
+      document.getElementById('view-equipment').classList.toggle('active', view === 'equipment');
+      if (view === 'attachments') renderAttachmentsView();
+      if (view === 'ammo') renderAmmoView();
+      if (view === 'equipment') renderEquipmentView();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -3030,7 +3281,12 @@
       setText('ui-subtitle', t.subtitle);
       setText('ui-nav-home', t.navHome);
       setText('ui-nav-armory', t.navArmory);
-      setText('ui-nav-lab', t.navLab);
+      setText('ui-nav-attachments', t.navAttachments);
+      setText('ui-nav-ammo', t.navAmmo);
+      setText('ui-nav-equipment', t.navEquipment);
+      setText('ui-eq-title', t.eqTitle);
+      setText('ui-eq-desc', t.eqDesc);
+      document.querySelectorAll('.ui-wiki-btn-lbl').forEach(el => { el.textContent = t.officialWiki; });
       setText('ui-author-label', t.authorLabel);
       setText('ui-update-label', t.updateLabel);
       setText('ui-footer-author', t.authorLabel);
@@ -3069,7 +3325,9 @@
       if (document.getElementById('filter-modal')?.classList.contains('active')) {
         renderFilterModalBody();
       }
-      if (currentView === 'lab') renderLabView();
+      if (currentView === 'attachments') renderAttachmentsView();
+      if (currentView === 'ammo') renderAmmoView();
+      if (currentView === 'equipment') renderEquipmentView();
 
       const wModal = document.getElementById('weapon-modal');
       if (wModal && wModal.classList.contains('active') && wModal.dataset.weaponId) {
@@ -3438,10 +3696,48 @@
       }).join('');
     }
 
-    // ================= RENDER LAB VIEW =================
-    function renderLabView() {
+    // ================= RENDER ATTACHMENTS (4 SUB-TABS), AMMO & EQUIPMENT =================
+    function selectAttachmentTab(key) {
+      currentAttTab = key;
+      renderAttachmentsView();
+    }
+
+    function renderAttachmentsView() {
+      if (!CQB_DATA.attachments) return;
+      const keys = ['optics', 'muzzle', 'underbarrel', 'utility'];
+      const tabBar = document.getElementById('att-subtabs-bar');
+      if (tabBar) {
+        tabBar.innerHTML = keys.map((k, idx) => {
+          const cat = CQB_DATA.attachments[k];
+          if (!cat) return '';
+          const cnt = (cat.cards || cat.items || []).length;
+          return `<button type="button" class="att-subtab-btn ${currentAttTab === k ? 'active' : ''}" onclick="selectAttachmentTab('${k}')">${idx + 1}. ${L(cat.title)} <span class="cat-count">${cnt}</span></button>`;
+        }).join('');
+      }
+
+      const grid = document.getElementById('attachments-visual-grid');
+      const activeCat = CQB_DATA.attachments[currentAttTab];
+      if (!grid || !activeCat) return;
+      const cards = activeCat.cards || [];
+      if (cards.length > 0) {
+        grid.innerHTML = cards.map(c => `
+          <div class="att-visual-card">
+            <div class="att-img-box">
+              <img src="${c.image}" loading="lazy" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="${c.name}">
+            </div>
+            <div class="att-card-name">${c.name}</div>
+            ${c.tags && c.tags.length ? `<div class="att-card-tags">${c.tags.map(tg => `<span class="ammo-tag">${tg}</span>`).join('')}</div>` : ''}
+          </div>
+        `).join('');
+      } else {
+        grid.innerHTML = (activeCat.items || []).map(it => `<div class="att-visual-card"><div class="att-card-name">${it}</div></div>`).join('');
+      }
+    }
+
+    function renderAmmoView() {
       const t = I18N[currentLang];
       const ammoContainer = document.getElementById('ammo-guide-container');
+      if (!ammoContainer) return;
       ammoContainer.innerHTML = (CQB_DATA.ammo_guide || []).map(a => `
         <div class="ammo-guide-card">
           <div class="ammo-card-head">
@@ -3457,21 +3753,30 @@
           <button class="btn-filter-ammo" onclick="filterByAmmoFromLab('${a.name.en.replace(/'/g, "\\'")}')">${t.filterByAmmo}</button>
         </div>
       `).join('');
+    }
 
-      const attContainer = document.getElementById('attachments-container');
-      if (CQB_DATA.attachments) {
-        attContainer.innerHTML = Object.values(CQB_DATA.attachments).map(cat => `
-          <div class="att-cat-card">
-            <div class="att-cat-title">
-              <span>${L(cat.title)}</span>
-              <span class="modal-section-badge">${cat.items.length}</span>
-            </div>
-            <div class="att-chip-list">
-              ${cat.items.map(it => `<span class="att-chip">${it}</span>`).join('')}
-            </div>
+    function renderEquipmentView() {
+      const container = document.getElementById('equipment-container');
+      if (!container || !CQB_DATA.equipment) return;
+      container.innerHTML = CQB_DATA.equipment.map(cat => `
+        <section class="eq-category-block">
+          <div class="eq-category-title">
+            <span>${L(cat.title)}</span>
+            <span class="modal-section-badge">${cat.items.length}</span>
           </div>
-        `).join('');
-      }
+          <div class="eq-grid">
+            ${cat.items.map(it => `
+              <div class="eq-card">
+                ${it.image ? `<div class="eq-thumb"><img src="${it.image}" loading="lazy" onerror="this.onerror=null; this.src='images/placeholder.svg';" alt="${it.name}"></div>` : ''}
+                <div class="eq-info">
+                  <div class="eq-name">${it.name}</div>
+                  <div class="eq-desc">${L(it.desc)}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `).join('');
     }
 
     // ================= WEAPON DETAIL MODAL =================

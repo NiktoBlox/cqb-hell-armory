@@ -1,4 +1,4 @@
-// CQB HELL WEAPONS DATABASE // V2.4 (139 WEAPONS, 7 LANGUAGES)
+// CQB HELL WEAPONS DATABASE // V2.5 (139 WEAPONS + ATTACHMENTS + AMMO + EQUIPMENT, 7 LANGUAGES)
 var CQB_DATA = {
   "categories": {
     "primary": {
@@ -83946,6 +83946,148 @@ var CQB_DATA = {
         "Acog Dual (Main)",
         "Acog Dual (Secondary)",
         "Prism Aimpoint"
+      ],
+      "cards": [
+        {
+          "name": "Mini",
+          "tags": [],
+          "image": "images/attachments/optics_Mini_0.png"
+        },
+        {
+          "name": "Mini REFLEX",
+          "tags": [],
+          "image": "images/attachments/optics_Mini_REFLEX_1.png"
+        },
+        {
+          "name": "SRO",
+          "tags": [],
+          "image": "images/attachments/optics_SRO_2.png"
+        },
+        {
+          "name": "AimPRO",
+          "tags": [],
+          "image": "images/attachments/optics_AimPRO_3.png"
+        },
+        {
+          "name": "Aimpoint 2",
+          "tags": [],
+          "image": "images/attachments/optics_Aimpoint_2_4.png"
+        },
+        {
+          "name": "OLDTech",
+          "tags": [],
+          "image": "images/attachments/optics_OLDTech_5.png"
+        },
+        {
+          "name": "EOTech",
+          "tags": [],
+          "image": "images/attachments/optics_EOTech_6.png"
+        },
+        {
+          "name": "P87 Sight",
+          "tags": [],
+          "image": "images/attachments/optics_P87_Sight_7.png"
+        },
+        {
+          "name": "S5C",
+          "tags": [],
+          "image": "images/attachments/optics_S5C_8.png"
+        },
+        {
+          "name": "UM-51",
+          "tags": [],
+          "image": "images/attachments/optics_UM-51_9.png"
+        },
+        {
+          "name": "RSS56",
+          "tags": [],
+          "image": "images/attachments/optics_RSS56_10.png"
+        },
+        {
+          "name": "2AOM",
+          "tags": [],
+          "image": "images/attachments/optics_2AOM_11.png"
+        },
+        {
+          "name": "Acog",
+          "tags": [],
+          "image": "images/attachments/optics_Acog_12.png"
+        },
+        {
+          "name": "PV2 (Main)",
+          "tags": [],
+          "image": "images/attachments/optics_PV2__Main_13.png"
+        },
+        {
+          "name": "PV2 (Secondary)",
+          "tags": [],
+          "image": "images/attachments/optics_PV2__Secondary_14.png"
+        },
+        {
+          "name": "VZ SeriesScope",
+          "tags": [],
+          "image": "images/attachments/optics_VZ_SeriesScope_15.png"
+        },
+        {
+          "name": "LPVO",
+          "tags": [],
+          "image": "images/attachments/optics_LPVO_16.png"
+        },
+        {
+          "name": "PVS",
+          "tags": [],
+          "image": "images/attachments/optics_PVS_17.png"
+        },
+        {
+          "name": "Cover",
+          "tags": [],
+          "image": "images/attachments/optics_Cover_18.png"
+        },
+        {
+          "name": "Acog Snake",
+          "tags": [
+            "+ Laserpoint"
+          ],
+          "image": "images/attachments/optics_Acog_Snake_19.png"
+        },
+        {
+          "name": "Cobra",
+          "tags": [],
+          "image": "images/attachments/optics_Cobra_20.png"
+        },
+        {
+          "name": "Mark4 (Main)",
+          "tags": [],
+          "image": "images/attachments/optics_Mark4__Main_21.png"
+        },
+        {
+          "name": "Mark4 (Secondary)",
+          "tags": [],
+          "image": "images/attachments/optics_Mark4__Secondary_22.png"
+        },
+        {
+          "name": "Acog Dual (Main)",
+          "tags": [],
+          "image": "images/attachments/optics_Acog_Dual__Main_23.png"
+        },
+        {
+          "name": "Acog Dual (Secondary)",
+          "tags": [],
+          "image": "images/attachments/optics_Acog_Dual__Secondary_24.png"
+        },
+        {
+          "name": "Prism Aimpoint",
+          "tags": [],
+          "image": "images/attachments/optics_Prism_Aimpoint_25.png"
+        },
+        {
+          "name": "NEW",
+          "tags": [
+            "LWTS",
+            "Thermal Scope"
+          ],
+          "image": "images/attachments/optics_NEW_26.png"
+        }
       ]
     },
     "muzzle": {
@@ -83973,6 +84115,83 @@ var CQB_DATA = {
         "50BMG Suppression",
         "Hydrogen Suppression",
         "CG Suppression"
+      ],
+      "cards": [
+        {
+          "name": "Muzzle Brake",
+          "tags": [],
+          "image": "images/attachments/muzzle_Muzzle_Brake_0.png"
+        },
+        {
+          "name": "Compensator",
+          "tags": [],
+          "image": "images/attachments/muzzle_Compensator_1.png"
+        },
+        {
+          "name": "Flash Hider",
+          "tags": [],
+          "image": "images/attachments/muzzle_Flash_Hider_2.png"
+        },
+        {
+          "name": "Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Suppression_3.png"
+        },
+        {
+          "name": "AK27 Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_AK27_Suppression_4.png"
+        },
+        {
+          "name": "Forest Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Forest_Suppression_5.png"
+        },
+        {
+          "name": "Shotgun Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Shotgun_Suppression_6.png"
+        },
+        {
+          "name": "Spray Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Spray_Suppression_7.png"
+        },
+        {
+          "name": "VZ Series Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_VZ_Series_Suppression_8.png"
+        },
+        {
+          "name": "Mini Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Mini_Suppression_9.png"
+        },
+        {
+          "name": "Shotgun Choke",
+          "tags": [],
+          "image": "images/attachments/muzzle_Shotgun_Choke_10.png"
+        },
+        {
+          "name": "50BMG Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_50BMG_Suppression_11.png"
+        },
+        {
+          "name": "Hydrogen Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Hydrogen_Suppression_12.png"
+        },
+        {
+          "name": "Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_Suppression_13.png"
+        },
+        {
+          "name": "CG Suppression",
+          "tags": [],
+          "image": "images/attachments/muzzle_CG_Suppression_14.png"
+        }
       ]
     },
     "underbarrel": {
@@ -83996,6 +84215,58 @@ var CQB_DATA = {
         "Gunfighter Grip",
         "Shift Grip",
         "Nightforce"
+      ],
+      "cards": [
+        {
+          "name": "Angled Grip",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Angled_Grip_0.png"
+        },
+        {
+          "name": "Vertical Grip",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Vertical_Grip_1.png"
+        },
+        {
+          "name": "Bipod",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Bipod_2.png"
+        },
+        {
+          "name": "Grip Pod",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Grip_Pod_3.png"
+        },
+        {
+          "name": "CQB Grip",
+          "tags": [],
+          "image": "images/attachments/underbarrel_CQB_Grip_4.png"
+        },
+        {
+          "name": "GV46",
+          "tags": [],
+          "image": "images/attachments/underbarrel_GV46_5.png"
+        },
+        {
+          "name": "SP67",
+          "tags": [],
+          "image": "images/attachments/underbarrel_SP67_6.png"
+        },
+        {
+          "name": "Gunfighter Grip",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Gunfighter_Grip_7.png"
+        },
+        {
+          "name": "Shift Grip",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Shift_Grip_8.png"
+        },
+        {
+          "name": "Nightforce",
+          "tags": [],
+          "image": "images/attachments/underbarrel_Nightforce_9.png"
+        }
       ]
     },
     "utility": {
@@ -84016,7 +84287,549 @@ var CQB_DATA = {
         "PEQ-15 (Laser + Flashlight)",
         "Sunshine (Flashlight)",
         "PEQ-2 (Laser + Flashlight)"
+      ],
+      "cards": [
+        {
+          "name": "Laser",
+          "tags": [
+            "LASER"
+          ],
+          "image": "images/attachments/utility_Laser_0.png"
+        },
+        {
+          "name": "Flashlight",
+          "tags": [
+            "FLASHLIGHT"
+          ],
+          "image": "images/attachments/utility_Flashlight_1.png"
+        },
+        {
+          "name": "AN PEQ",
+          "tags": [
+            "LASER",
+            "LIGHT"
+          ],
+          "image": "images/attachments/utility_AN_PEQ_2.png"
+        },
+        {
+          "name": "DBG13",
+          "tags": [
+            "LASER"
+          ],
+          "image": "images/attachments/utility_DBG13_3.png"
+        },
+        {
+          "name": "PEQ-15",
+          "tags": [
+            "LASER",
+            "LIGHT"
+          ],
+          "image": "images/attachments/utility_PEQ-15_4.png"
+        },
+        {
+          "name": "Sunshine",
+          "tags": [
+            "FLASHLIGHT"
+          ],
+          "image": "images/attachments/utility_Sunshine_5.png"
+        },
+        {
+          "name": "PEQ-2",
+          "tags": [
+            "LASER",
+            "LIGHT"
+          ],
+          "image": "images/attachments/utility_PEQ-2_6.png"
+        }
       ]
     }
-  }
+  },
+  "equipment": [
+    {
+      "id": "medical",
+      "title": {
+        "en": "🩺 Medical Items & Armor",
+        "tc": "🩺 醫療物資與防彈護甲",
+        "sc": "🩺 医疗物资与防弹护甲",
+        "ja": "🩺 医療品 & アーマー",
+        "ko": "🩺 의료품 & 방탄복",
+        "ru": "🩺 Медицина и броня",
+        "th": "🩺 ยาและเกราะกันกระสุน"
+      },
+      "items": [
+        {
+          "name": "Bandage",
+          "desc": {
+            "en": "Restores 20 HP. Found in Sawmill & enemy drops.",
+            "tc": "回復 20 點生命值。可於鋸木廠 (Sawmill) 與敵人掉落取得。",
+            "sc": "回复 20 点生命值。可于锯木厂 (Sawmill) 与敌人掉落获取。",
+            "ja": "HPを20回復。製材所(Sawmill)や敵ドロップで入手。",
+            "ko": "HP 20 회복. 제재소(Sawmill) 및 적 드랍.",
+            "ru": "Восстанавливает 20 HP. Находится на лесопилке и выпадает с врагов.",
+            "th": "ฟื้นฟู 20 HP พบได้ในโรงเลื่อยและดรอปจากศัตรู"
+          },
+          "image": "images/equipment/Bandage_0.webp"
+        },
+        {
+          "name": "First Aid Kit",
+          "desc": {
+            "en": "Restores 40 HP. Available from Medical Vending Machines.",
+            "tc": "回復 40 點生命值。可於醫療販賣機購買。",
+            "sc": "回复 40 点生命值。可于医疗贩卖机购买。",
+            "ja": "HPを40回復。医療自販機から入手。",
+            "ko": "HP 40 회복. 의료 자판기에서 구매.",
+            "ru": "Восстанавливает 40 HP. Продаётся в медицинском автомате.",
+            "th": "ฟื้นฟู 40 HP ซื้อได้จากตู้ขายยา"
+          },
+          "image": "images/equipment/First_Aid_Kit_1.webp"
+        },
+        {
+          "name": "Big First Aid Kit",
+          "desc": {
+            "en": "Restores 60 HP. Available from Medical Vending Machines.",
+            "tc": "回復 60 點生命值。可於醫療販賣機購買。",
+            "sc": "回复 60 点生命值。可于医疗贩卖机购买。",
+            "ja": "HPを60回復。医療自販機から入手。",
+            "ko": "HP 60 회복. 의료 자판기에서 구매.",
+            "ru": "Восстанавливает 60 HP. Продаётся в медицинском автомате.",
+            "th": "ฟื้นฟู 60 HP ซื้อได้จากตู้ขายยา"
+          },
+          "image": "images/equipment/Big_First_Aid_Kit_2.webp"
+        },
+        {
+          "name": "Body Armor",
+          "desc": {
+            "en": "Grants +50 Armor HP (150 total max HP).",
+            "tc": "提供 +50 點護甲值（最高累計 150 總血量）。",
+            "sc": "提供 +50 点护甲值（最高累计 150 总血量）。",
+            "ja": "アーマーHP +50（最大合計150）。",
+            "ko": "방탄복 HP +50 부여 (최대 총 150).",
+            "ru": "Даёт +50 брони (максимум 150 HP суммарно).",
+            "th": "เพิ่มเกราะ +50 HP (รวมสูงสุด 150)"
+          },
+          "image": "images/equipment/Body_Armor_3.webp"
+        },
+        {
+          "name": "Regen Stim",
+          "desc": {
+            "en": "Boosts natural health regeneration for 3 minutes. Enemy drops & dispensers.",
+            "tc": "提升自然回血速度持續 3 分鐘。敵人掉落與配給機取得。",
+            "sc": "提升自然回血速度持续 3 分钟。敌人掉落与配给机获取。",
+            "ja": "3分間、自然HP回復速度を強化。敵ドロップ＆ディスペンサー。",
+            "ko": "3분간 자연 체력 회복 가속. 적 드랍 및 디스펜서.",
+            "ru": "Ускоряет регенерацию здоровья на 3 минуты.",
+            "th": "เร่งการฟื้นฟูเลือดอัตโนมัติ 3 นาที"
+          },
+          "image": "images/equipment/Regen_Stim_4.png"
+        },
+        {
+          "name": "Health Stim",
+          "desc": {
+            "en": "Grants +100 HP and 25 overheal. Can self-revive.",
+            "tc": "回復 +100 HP 並提供 25 點超額護盾血量，支援倒地自我復活。",
+            "sc": "回复 +100 HP 并提供 25 点超额护盾血量，支持倒地自我复活。",
+            "ja": "HP+100＆オーバーヒール25。ダウン時の自己蘇生が可能。",
+            "ko": "+100 HP 및 25 오버힐 부여. 자가 소생 가능.",
+            "ru": "Даёт +100 HP и 25 сверхздоровья. Позволяет самовозродиться.",
+            "th": "เพิ่ม +100 HP และเลือดเกิน 25 สามารถชุบชีวิตตัวเองได้"
+          },
+          "image": "images/equipment/Health_Stim_5.png"
+        }
+      ]
+    },
+    {
+      "id": "ammo_packs",
+      "title": {
+        "en": "📦 Ammunition Packs",
+        "tc": "📦 彈藥補給箱",
+        "sc": "📦 弹药补给箱",
+        "ja": "📦 弾薬パック",
+        "ko": "📦 탄약 보급팩",
+        "ru": "📦 Пачки патронов",
+        "th": "📦 กล่องกระสุน"
+      },
+      "items": [
+        {
+          "name": "Ammunition Pack (10)",
+          "desc": {
+            "en": "Small pack (+10 rounds). Vending, Sawmill & enemies.",
+            "tc": "小型彈藥包（+10 發）。販賣機、鋸木廠與敵人掉落。",
+            "sc": "小型弹药包（+10 发）。贩卖机、锯木厂与敌人掉落。",
+            "ja": "小型弾薬パック（+10発）。自販機・製材所・敵ドロップ。",
+            "ko": "소형 탄약팩 (+10발). 자판기, 제재소, 적 드랍.",
+            "ru": "Малая пачка (+10 патр.). Автомат, лесопилка и враги.",
+            "th": "กล่องเล็ก (+10 นัด) จากตู้ขาย โรงเลื่อย และศัตรู"
+          },
+          "image": "images/equipment/Ammunition_Pack__10_6.webp"
+        },
+        {
+          "name": "Ammunition Pack (30)",
+          "desc": {
+            "en": "Standard pack (+30 rounds). Vending & enemy drops.",
+            "tc": "標準彈藥包（+30 發）。販賣機與敵人掉落。",
+            "sc": "标准弹药包（+30 发）。贩卖机与敌人掉落。",
+            "ja": "標準弾薬パック（+30発）。自販機・敵ドロップ。",
+            "ko": "표준 탄약팩 (+30발). 자판기 및 적 드랍.",
+            "ru": "Стандартная пачка (+30 патр.). Автомат и враги.",
+            "th": "กล่องมาตรฐาน (+30 นัด) จากตู้ขายและศัตรู"
+          },
+          "image": "images/equipment/Ammunition_Pack__30_7.webp"
+        },
+        {
+          "name": "Ammunition Pack (60)",
+          "desc": {
+            "en": "Medium pack (+60 rounds). Ammo Vending & Sawmill.",
+            "tc": "中型彈藥包（+60 發）。彈藥販賣機與鋸木廠。",
+            "sc": "中型弹药包（+60 发）。弹药贩卖机与锯木厂。",
+            "ja": "中型弾薬パック（+60発）。弾薬自販機＆製材所。",
+            "ko": "중형 탄약팩 (+60발). 탄약 자판기 및 제재소.",
+            "ru": "Средняя пачка (+60 патр.). Автомат и лесопилка.",
+            "th": "กล่องกลาง (+60 นัด) จากตู้กระสุนและโรงเลื่อย"
+          },
+          "image": "images/equipment/Ammunition_Pack__60_8.webp"
+        },
+        {
+          "name": "Ammunition Pack (90)",
+          "desc": {
+            "en": "Large pack (+90 rounds). Ammo Vending only.",
+            "tc": "大型彈藥包（+90 發）。僅限彈藥販賣機購買。",
+            "sc": "大型弹药包（+90 发）。仅限弹药贩卖机购买。",
+            "ja": "大型弾薬パック（+90発）。弾薬自販機限定。",
+            "ko": "대형 탄약팩 (+90발). 탄약 자판기 전용.",
+            "ru": "Большая пачка (+90 патр.). Только в автомате.",
+            "th": "กล่องใหญ่ (+90 นัด) เฉพาะตู้ขายกระสุน"
+          },
+          "image": "images/equipment/Ammunition_Pack__90_9.webp"
+        },
+        {
+          "name": "Ammunition Pack (120)",
+          "desc": {
+            "en": "Max pack (+120 rounds). Ammo Vending only.",
+            "tc": "特大型彈藥箱（+120 發）。僅限彈藥販賣機購買。",
+            "sc": "特大型弹药箱（+120 发）。仅限弹药贩卖机购买。",
+            "ja": "最大弾薬パック（+120発）。弾薬自販機限定。",
+            "ko": "최대 탄약팩 (+120발). 탄약 자판기 전용.",
+            "ru": "Макс. пачка (+120 патр.). Только в автомате.",
+            "th": "กล่องใหญ่สุด (+120 นัด) เฉพาะตู้ขายกระสุน"
+          },
+          "image": "images/equipment/Ammunition_Pack__120_10.webp"
+        }
+      ]
+    },
+    {
+      "id": "grenades",
+      "title": {
+        "en": "💣 Grenades & Throwables",
+        "tc": "💣 手榴彈與投擲物",
+        "sc": "💣 手榴弹与投掷物",
+        "ja": "💣 グレネード & 投擲物",
+        "ko": "💣 수류탄 & 투척물",
+        "ru": "💣 Гранаты и метательное",
+        "th": "💣 ระเบิดและอาวุธขว้าง"
+      },
+      "items": [
+        {
+          "name": "F1 Frag Grenade",
+          "desc": {
+            "en": "Low radius, high damage. Lethal at close range. High ricochet.",
+            "tc": "小範圍高殺傷破片手榴彈，近距離致命且具高跳彈反彈力。",
+            "sc": "小范围高杀伤破片手榴弹，近距离致命且具高跳弹反弹力。",
+            "ja": "小範囲・高威力。至近距離致死で跳弾性が高い。",
+            "ko": "좁은 범위, 높은 피해. 근거리 치명적이며 도탄성 높음.",
+            "ru": "Малый радиус, высокий урон и сильный рикошет.",
+            "th": "รัศมีแคบแต่ดาเมจสูงมาก ชิ่งกำแพงได้ดี"
+          },
+          "image": "images/equipment/F1_Frag_Grenade_11.webp"
+        },
+        {
+          "name": "M67 Grenade",
+          "desc": {
+            "en": "High explosion radius and base damage. Better against tanks.",
+            "tc": "大爆炸半徑與高基礎傷害，對裝甲與重型目標效果更佳。",
+            "sc": "大爆炸半径与高基础伤害，对装甲与重型目标效果更佳。",
+            "ja": "広い爆発範囲と高ダメージ。重装甲目標に有効。",
+            "ko": "넓은 폭발 반경과 높은 기본 피해. 중장갑에 효과적.",
+            "ru": "Большой радиус взрыва и высокий урон по технике.",
+            "th": "รัศมีระเบิดกว้างและดาเมจพื้นฐานสูง ดีต่อเป้าหมายหุ้มเกราะ"
+          },
+          "image": "images/equipment/M67_Grenade_12.webp"
+        },
+        {
+          "name": "Anti-Tank Grenade",
+          "desc": {
+            "en": "Deals 2× damage to tanks. Long fuse.",
+            "tc": "對坦克／重裝載具造成 2 倍傷害，引信較長。",
+            "sc": "对坦克／重装载具造成 2 倍伤害，引信较长。",
+            "ja": "戦車・装甲目標に2倍ダメージ。信管が長め。",
+            "ko": "전차/장갑 대상 2배 피해. 긴 신관.",
+            "ru": "Наносит 2× урона танкам. Длинный запал.",
+            "th": "สร้างดาเมจ 2 เท่าต่อรถถัง ชนวนยาว"
+          },
+          "image": "images/equipment/Anti-Tank_Grenade_13.webp"
+        },
+        {
+          "name": "Incendiary Grenade",
+          "desc": {
+            "en": "Creates a small fire patch for 5–10 seconds.",
+            "tc": "投擲後形成持續 5–10 秒的燃燒區域封鎖敵人。",
+            "sc": "投掷后形成持续 5–10 秒的燃烧区域封锁敌人。",
+            "ja": "5〜10秒間持続する燃焼エリアを生成。",
+            "ko": "5~10초간 지속되는 화염 지대 생성.",
+            "ru": "Создаёт очаг огня на 5–10 секунд.",
+            "th": "สร้างกองไฟเผาไหม้ต่อเนื่อง 5–10 วินาที"
+          },
+          "image": "images/equipment/Incendiary_Grenade_14.png"
+        },
+        {
+          "name": "Impact Grenade",
+          "desc": {
+            "en": "Similar to F1, but with a shorter fuse.",
+            "tc": "威力類似 F1 手榴彈，但引信極短、觸碰即爆。",
+            "sc": "威力类似 F1 手榴弹，但引信极短、触碰即爆。",
+            "ja": "F1に近い威力で、より短い信管を持つ。",
+            "ko": "F1과 유사하지만 신관이 훨씬 짧음.",
+            "ru": "Похожа на F1, но с коротким запалом.",
+            "th": "คล้ายระเบิด F1 แต่ชนวนสั้นกว่ามาก"
+          },
+          "image": "images/equipment/Impact_Grenade_15.png"
+        },
+        {
+          "name": "Thermobaric Grenade",
+          "desc": {
+            "en": "Big explosion, same fuse as F1.",
+            "tc": "超大範圍溫壓爆破，引信時間與 F1 相同。",
+            "sc": "超大范围温压爆破，引信时间与 F1 相同。",
+            "ja": "F1と同じ信管で巨大なサーモバリック爆発。",
+            "ko": "F1과 동일한 신관의 초대형 열압력 폭발.",
+            "ru": "Огромный термобарический взрыв, запал как у F1.",
+            "th": "ระเบิดแรงอัดขนาดใหญ่ ชนวนเท่ากับ F1"
+          },
+          "image": "images/equipment/Thermobaric_Grenade_16.png"
+        },
+        {
+          "name": "Flashbang",
+          "desc": {
+            "en": "Stuns nearby enemies. Limited effect on bosses.",
+            "tc": "致盲並暈眩周圍敵人（對 Boss 效果有限）。",
+            "sc": "致盲并晕眩周围敌人（对 Boss 效果有限）。",
+            "ja": "周囲の敵をスタンさせる（ボスには効果限定的）。",
+            "ko": "주변 적 기절. 보스에게는 효과 제한적.",
+            "ru": "Ослепляет и оглушает врагов (слабее на боссах).",
+            "th": "ทำให้ศัตรูรอบข้างมึนงง (ผลจำกัดต่อบอส)"
+          },
+          "image": "images/equipment/Flashbang_17.jpg"
+        }
+      ]
+    },
+    {
+      "id": "loot",
+      "title": {
+        "en": "🎒 Tactical Gear & Enemy Loot",
+        "tc": "🎒 戰術裝備與敵人戰利品",
+        "sc": "🎒 战术装备与敌人战利品",
+        "ja": "🎒 タクティカル装備 & ドロップ",
+        "ko": "🎒 전술 장비 & 적 드랍",
+        "ru": "🎒 Снаряжение и лут",
+        "th": "🎒 อุปกรณ์ยุทธวิธีและของดรอป"
+      },
+      "items": [
+        {
+          "name": "Gun Cleaning Kit",
+          "desc": {
+            "en": "Removes jamming for 100 rounds. Unlocks G18 semi/auto.",
+            "tc": "清除卡彈並提供 100 發免卡彈保護；亦可解鎖 G18 半自動／全自動切換。",
+            "sc": "清除卡弹并提供 100 发免卡弹保护；亦可解锁 G18 半自动／全自动切换。",
+            "ja": "100発分ジャム防止。G18のセミ/フル切替を解放。",
+            "ko": "100발 동안 기능고장 제거. G18 단발/자동 해금.",
+            "ru": "Убирает клины на 100 выстрелов. Открывает режимы G18.",
+            "th": "กันปืนขัดลำกล้อง 100 นัด และปลดล็อกโหมดยิง G18"
+          },
+          "image": "images/equipment/Gun_Cleaning_Kit_18.png"
+        },
+        {
+          "name": "Combat Stim",
+          "desc": {
+            "en": "3 min: +Speed, damage reduction, removes gun weight.",
+            "tc": "持續 3 分鐘：移速提升、減傷並完全消除槍械負重懲罰。",
+            "sc": "持续 3 分钟：移速提升、减伤并完全消除枪械负重惩罚。",
+            "ja": "3分間：移動速度UP・被ダメ軽減・武器重量無効化。",
+            "ko": "3분간 이동속도 증가, 피해 감소, 무기 무게 제거.",
+            "ru": "3 мин: +скорость, снижение урона, убирает вес оружия.",
+            "th": "3 นาที: วิ่งไวขึ้น ลดดาเมจที่ได้รับ และลบน้ำหนักปืน"
+          },
+          "image": "images/equipment/Combat_Stim_19.jpg"
+        },
+        {
+          "name": "NVG",
+          "desc": {
+            "en": "Night Vision Goggles for dark rooms and sectors.",
+            "tc": "戰術夜視鏡，專為昏暗室內與無光區域作戰設計。",
+            "sc": "战术夜视镜，专为昏暗室内与无光区域作战设计。",
+            "ja": "暗所・夜間セクター用のナイトビジョンゴーグル。",
+            "ko": "어두운 구역 작전용 야간투시경.",
+            "ru": "Прибор ночного видения для тёмных помещений.",
+            "th": "กล้องมองกลางคืนสำหรับพื้นที่มืด"
+          },
+          "image": "images/equipment/NVG_20.webp"
+        },
+        {
+          "name": "Chemlights",
+          "desc": {
+            "en": "Gives 5× chemlights with 17 random glow colors.",
+            "tc": "給予 5 支戰術螢光棒，內含 17 種隨機發光顏色。",
+            "sc": "给予 5 支战术荧光棒，内含 17 种随机发光颜色。",
+            "ja": "ランダム17色のケミカルライトを5本付与。",
+            "ko": "17가지 랜덤 색상의 야광봉 5개 지급.",
+            "ru": "Даёт 5 ХИС с 17 случайными цветами свечения.",
+            "th": "ได้รับแท่งเรืองแสง 5 แท่ง สุ่มสี 17 สี"
+          },
+          "image": "images/equipment/Chemlights_21.webp"
+        },
+        {
+          "name": "Crayons",
+          "desc": {
+            "en": "Restores 10 HP (classic Marine snack!).",
+            "tc": "食用可回復 10 點生命值（經典陸戰隊彩蛋梗）。",
+            "sc": "食用可回复 10 点生命值（经典陆战队彩蛋梗）。",
+            "ja": "HPを10回復する（お馴染みのネタアイテム）。",
+            "ko": "HP 10 회복 (해병대 밈 아이템).",
+            "ru": "Восстанавливает 10 HP.",
+            "th": "ฟื้นฟู 10 HP"
+          },
+          "image": "images/equipment/Crayons_22.png"
+        },
+        {
+          "name": "Crumpled Paper",
+          "desc": {
+            "en": "Absolutely useless loot.",
+            "tc": "揉皺的廢紙，完全沒有任何用途的搞笑戰利品。",
+            "sc": "揉皱的废纸，完全没有任何用途的搞笑战利品。",
+            "ja": "完全に何の役にも立たないハズレ戦利品。",
+            "ko": "완전히 쓸모없는 전리품.",
+            "ru": "Абсолютно бесполезный лут.",
+            "th": "กระดาษขยำ ไม่มีประโยชน์ใดๆ ทั้งสิ้น"
+          },
+          "image": "images/equipment/Crumpled_Paper_23.webp"
+        }
+      ]
+    },
+    {
+      "id": "machines",
+      "title": {
+        "en": "🏪 Interactive Machines & Objects",
+        "tc": "🏪 地圖互動販賣機與物件",
+        "sc": "🏪 地图互动贩卖机与物件",
+        "ja": "🏪 自販機 & インタラクト施設",
+        "ko": "🏪 자판기 & 상호작용 오브젝트",
+        "ru": "🏪 Автоматы и объекты",
+        "th": "🏪 ตู้ขายของและวัตถุโต้ตอบ"
+      },
+      "items": [
+        {
+          "name": "Medical Vending Machine",
+          "desc": {
+            "en": "Dispenses Bandages, First Aid Kits, and Big First Aid Kits.",
+            "tc": "販售繃帶、急救包與大型急救包。",
+            "sc": "贩售绷带、急救包与大型急救包。",
+            "ja": "包帯・救急キット・大型救急キットを販売。",
+            "ko": "붕대, 구급상자, 대형 구급상자 판매.",
+            "ru": "Бинты, аптечки и большие аптечки.",
+            "th": "ขายผ้าพันแผล ชุดปฐมพยาบาล และชุดยาใหญ่"
+          },
+          "image": "images/equipment/Medical_Vending_Machine_24.webp"
+        },
+        {
+          "name": "Armor Vending Machine",
+          "desc": {
+            "en": "Dispenses Body Armor (+50 Armor HP).",
+            "tc": "販售防彈背心（+50 護甲值）。",
+            "sc": "贩售防弹背心（+50 护甲值）。",
+            "ja": "ボディアーマー（+50）を販売。",
+            "ko": "방탄복 (+50 방어력) 판매.",
+            "ru": "Бронежилеты (+50 брони).",
+            "th": "ขายเสื้อเกราะกันกระสุน (+50 เกราะ)"
+          },
+          "image": "images/equipment/Armor_Vending_Machine_25.webp"
+        },
+        {
+          "name": "Ammunition Vending Machine",
+          "desc": {
+            "en": "Dispenses Ammo Packs: 10 / 30 / 60 / 90 / 120.",
+            "tc": "販售 10 / 30 / 60 / 90 / 120 發五種規格彈藥箱。",
+            "sc": "贩售 10 / 30 / 60 / 90 / 120 发五种规格弹药箱。",
+            "ja": "10 / 30 / 60 / 90 / 120発の弾薬パックを販売。",
+            "ko": "10 / 30 / 60 / 90 / 120발 탄약팩 판매.",
+            "ru": "Пачки патронов на 10 / 30 / 60 / 90 / 120.",
+            "th": "ขายกล่องกระสุนขนาด 10 / 30 / 60 / 90 / 120 นัด"
+          },
+          "image": "images/equipment/Ammunition_Vending_Machine_26.webp"
+        },
+        {
+          "name": "Grenade Vending Machine",
+          "desc": {
+            "en": "Dispenses F1, M67, and Anti-Tank grenades.",
+            "tc": "販售 F1、M67 與反戰車手榴彈。",
+            "sc": "贩售 F1、M67 与反战车手榴弹。",
+            "ja": "F1・M67・対戦車グレネードを販売。",
+            "ko": "F1, M67, 대전차 수류탄 판매.",
+            "ru": "Гранаты F1, M67 и противотанковые.",
+            "th": "ขายระเบิด F1, M67 และระเบิดต่อต้านรถถัง"
+          },
+          "image": "images/equipment/Grenade_Vending_Machine_27.webp"
+        },
+        {
+          "name": "Weapon Attachment Machine",
+          "desc": {
+            "en": "Modify sights, muzzles, underbarrel grips, and ammo types.",
+            "tc": "武器改裝站：可更換瞄具、槍口、下掛握把與彈藥類型。",
+            "sc": "武器改装站：可更换瞄具、枪口、下挂握把与弹药类型。",
+            "ja": "サイト・マズル・グリップ・弾薬をカスタマイズ。",
+            "ko": "조준경, 총구, 그립, 탄약 개조 스테이션.",
+            "ru": "Установка прицелов, глушителей, рукояток и патронов.",
+            "th": "สถานีแต่งปืน เปลี่ยนกล้อง ท่อเก็บเสียง ด้ามจับ และกระสุน"
+          },
+          "image": "images/equipment/Weapon_Attachment_Machine_28.webp"
+        },
+        {
+          "name": "Random Weapon Machine",
+          "desc": {
+            "en": "Spend points to roll a random firearm.",
+            "tc": "花費點數隨機抽取一把武器。",
+            "sc": "花费点数随机抽取一把武器。",
+            "ja": "ポイントを消費してランダムな武器を入手。",
+            "ko": "포인트로 무작위 무기 뽑기.",
+            "ru": "Случайное оружие за очки.",
+            "th": "ใช้แต้มสุ่มรับอาวุธ"
+          },
+          "image": "images/equipment/Random_Weapon_Machine_29.webp"
+        },
+        {
+          "name": "Random Item Machine",
+          "desc": {
+            "en": "Dispenses a wide variety of random loot and tactical supplies.",
+            "tc": "隨機抽取各式戰術補給品與特殊道具。",
+            "sc": "随机抽取各式战术补给品与特殊道具。",
+            "ja": "様々なランダム補給品・アイテムを排出。",
+            "ko": "다양한 전술 보급품 및 아이템 랜덤 지급.",
+            "ru": "Случайные предметы и припасы.",
+            "th": "สุ่มรับไอเทมและเสบียงยุทธวิธีหลากหลายชนิด"
+          },
+          "image": "images/equipment/Random_Item_Machine_30.webp"
+        },
+        {
+          "name": "Coffee Table",
+          "desc": {
+            "en": "Restores a very small amount of HP.",
+            "tc": "地圖互動咖啡桌，可回復極少量生命值。",
+            "sc": "地图互动咖啡桌，可回复极少量生命值。",
+            "ja": "HPをほんの少し回復できるコーヒーテーブル。",
+            "ko": "아주 소량의 HP를 회복하는 커피 테이블.",
+            "ru": "Восстанавливает немного HP.",
+            "th": "โต๊ะกาแฟ ฟื้นฟูเลือดเล็กน้อย"
+          },
+          "image": "images/equipment/Coffee_Table_31.webp"
+        }
+      ]
+    }
+  ]
 };
