@@ -1,4 +1,4 @@
-// CQB HELL WEAPONS DATABASE // V2.1 LIVE-WIKI SYNCED
+// CQB HELL WEAPONS DATABASE // V2.2 WITH VERIFIED OFFICIAL WIKI LINKS
 var CQB_DATA = {
   "categories": {
     "primary": {
@@ -677,7 +677,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "FN FAL 50.00"
+      "irl_counterpart": "FN FAL 50.00",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/FM-20"
     },
     {
       "id": "FM-58",
@@ -1048,7 +1049,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "AKM with no recoil spring"
+      "irl_counterpart": "AKM with no recoil spring",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/FM-58"
     },
     {
       "id": "GV-15",
@@ -1465,7 +1467,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/GV-15"
     },
     {
       "id": "IWC-37",
@@ -1797,7 +1800,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-37"
     },
     {
       "id": "KT-277",
@@ -2018,7 +2022,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "KT-277"
+      "irl_counterpart": "KT-277",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/KT-277"
     },
     {
       "id": "L1",
@@ -2586,7 +2591,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Karabiner 98k"
+      "irl_counterpart": "Karabiner 98k",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/L1"
     },
     {
       "id": "Lee_Enfield",
@@ -3154,7 +3160,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Lee-Enfield"
+      "irl_counterpart": "Lee-Enfield",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Lee_Enfield"
     },
     {
       "id": "R-762",
@@ -3703,7 +3710,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-762"
     },
     {
       "id": "RG-1",
@@ -4240,7 +4248,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG1"
     },
     {
       "id": "RG-22",
@@ -4584,7 +4593,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-22"
     },
     {
       "id": "RG-64",
@@ -5121,7 +5131,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-64"
     },
     {
       "id": "SAR_DMR",
@@ -5670,7 +5681,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/SAR_DMR"
     },
     {
       "id": "SAR",
@@ -6014,7 +6026,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "SAR"
+      "irl_counterpart": "SAR",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/SAR"
     },
     {
       "id": "VZ-14",
@@ -6346,7 +6359,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-14"
     },
     {
       "id": "VZ-54",
@@ -6666,7 +6680,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-54"
     },
     {
       "id": "Whisper",
@@ -6974,7 +6989,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Whisper"
     },
     {
       "id": "AT4",
@@ -7282,7 +7298,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/AT4"
     },
     {
       "id": "GM-52",
@@ -7626,7 +7643,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/GM-52"
     },
     {
       "id": "M202",
@@ -7811,7 +7829,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/M202"
     },
     {
       "id": "MG999",
@@ -8146,7 +8165,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MG999"
     },
     {
       "id": "RPD",
@@ -8454,7 +8474,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RPD"
     },
     {
       "id": "RPG7",
@@ -8639,7 +8660,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RPG7"
     },
     {
       "id": "VZ-LMG",
@@ -8836,7 +8858,8 @@ var CQB_DATA = {
           "sc": "负责封锁要道与走廊预射压制，防止敌方小队侧翼包抄。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-LMG"
     },
     {
       "id": "AKM_with_no_recoil_spring",
@@ -9392,7 +9415,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "AKM with no recoil spring"
+      "irl_counterpart": "AKM with no recoil spring",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/AKM_with_no_recoil_spring"
     },
     {
       "id": "AKM",
@@ -9944,7 +9968,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "AK-47"
+      "irl_counterpart": "AK-47",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/AKM"
     },
     {
       "id": "AR-556",
@@ -10533,7 +10558,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Colt M4A1 Carbine"
+      "irl_counterpart": "Colt M4A1 Carbine",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/AR-556"
     },
     {
       "id": "AR-75",
@@ -11064,7 +11090,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Colt M16A1"
+      "irl_counterpart": "Colt M16A1",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/AR-75"
     },
     {
       "id": "ARP",
@@ -11640,7 +11667,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "ARP"
+      "irl_counterpart": "ARP",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/ARP"
     },
     {
       "id": "DW-15",
@@ -12193,7 +12221,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "CAR-15 XM177 Commando"
+      "irl_counterpart": "CAR-15 XM177 Commando",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/DW-15"
     },
     {
       "id": "DW-556",
@@ -12782,7 +12811,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Q Sugar Weasel"
+      "irl_counterpart": "Q Sugar Weasel",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/DW-556"
     },
     {
       "id": "FM-2",
@@ -13362,7 +13392,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "IMBEL IA2 5.56"
+      "irl_counterpart": "IMBEL IA2 5.56",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/FM-2"
     },
     {
       "id": "FM-9",
@@ -13951,7 +13982,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "FN FAL / MPA-971"
+      "irl_counterpart": "FN FAL / MPA-971",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/FM-9"
     },
     {
       "id": "Gopak",
@@ -14519,7 +14551,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + CQB 握把 / 直角握把。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Mayak Plant Hopak-61"
+      "irl_counterpart": "Mayak Plant Hopak-61",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Gopak"
     },
     {
       "id": "Hammer_MK4",
@@ -15111,7 +15144,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Spike's Tactical Compressor"
+      "irl_counterpart": "Spike's Tactical Compressor",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Hammer_MK4"
     },
     {
       "id": "Honey_Badger",
@@ -15688,7 +15722,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Honey Badger"
+      "irl_counterpart": "Honey Badger",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Honey_Badger"
     },
     {
       "id": "RG-20",
@@ -16277,7 +16312,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Howa Type 20"
+      "irl_counterpart": "Howa Type 20",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-20"
     },
     {
       "id": "RG-83",
@@ -16866,7 +16902,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "L85A3"
+      "irl_counterpart": "L85A3",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-83"
     },
     {
       "id": "SAR_PDW",
@@ -17455,7 +17492,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "FN SCAR SC"
+      "irl_counterpart": "FN SCAR SC",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/SAR_PDW"
     },
     {
       "id": "SAR-7",
@@ -18044,7 +18082,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "SCAR-47"
+      "irl_counterpart": "SCAR-47",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/SAR-7"
     },
     {
       "id": "VZ-16",
@@ -18633,7 +18672,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "SS2-V1"
+      "irl_counterpart": "SS2-V1",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-16"
     },
     {
       "id": "VZ-191",
@@ -19222,7 +19262,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "QBZ-191"
+      "irl_counterpart": "QBZ-191",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-191"
     },
     {
       "id": "VZ-2",
@@ -19811,7 +19852,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Daewoo K2C"
+      "irl_counterpart": "Daewoo K2C",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-2"
     },
     {
       "id": "VZ-39S",
@@ -20364,7 +20406,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "AS Val"
+      "irl_counterpart": "AS Val",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-39S"
     },
     {
       "id": "VZ-56",
@@ -20953,7 +20996,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Zastava M59/66"
+      "irl_counterpart": "Zastava M59/66",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-56"
     },
     {
       "id": "VZ-74",
@@ -21518,7 +21562,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "AK-74"
+      "irl_counterpart": "AK-74",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-74"
     },
     {
       "id": "VZ-82",
@@ -22071,7 +22116,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "Valmet M82"
+      "irl_counterpart": "Valmet M82",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-82"
     },
     {
       "id": "VZ-94",
@@ -22648,7 +22694,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "AKU-94"
+      "irl_counterpart": "AKU-94",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-94"
     },
     {
       "id": "VZ-951",
@@ -23240,7 +23287,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "QBZ-95-1"
+      "irl_counterpart": "QBZ-95-1",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-951"
     },
     {
       "id": "VZS-74U",
@@ -23805,7 +23853,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：优先选用「高级子弹」（初速 +30% 且几乎不卡弹），遭遇重甲敌人切换「穿甲弹」。"
         }
       },
-      "irl_counterpart": "AKS-74U"
+      "irl_counterpart": "AKS-74U",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZS-74U"
     },
     {
       "id": "DW-61",
@@ -24137,7 +24186,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/DW-61"
     },
     {
       "id": "Intervention_CQB",
@@ -24501,7 +24551,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Intervention_CQB"
     },
     {
       "id": "IWC-577",
@@ -24865,7 +24916,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-577"
     },
     {
       "id": "Musket",
@@ -25255,7 +25307,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Musket"
     },
     {
       "id": "RG-50",
@@ -25684,7 +25737,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-50"
     },
     {
       "id": "RG-B50",
@@ -26069,7 +26123,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：LPVO 或 ACOG Dual 倍率瞄具 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-B50"
     },
     {
       "id": "VZ-50",
@@ -26401,7 +26456,8 @@ var CQB_DATA = {
           "sc": "主打长廊架枪与穿墙狙杀，进入狭窄房间前务必切换机动副武器。推荐改装配置：补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-50"
     },
     {
       "id": "DW-9",
@@ -26613,7 +26669,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/DW-9"
     },
     {
       "id": "FME",
@@ -26960,7 +27017,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/FME"
     },
     {
       "id": "IWC-217",
@@ -27280,7 +27338,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-217"
     },
     {
       "id": "MPD-57",
@@ -27615,7 +27674,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD-57"
     },
     {
       "id": "MPD45",
@@ -27962,7 +28022,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD45"
     },
     {
       "id": "MPD4SD",
@@ -28282,7 +28343,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD4SD"
     },
     {
       "id": "PK-41",
@@ -28602,7 +28664,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/PK-41"
     },
     {
       "id": "SAR_PARA",
@@ -28937,7 +29000,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/SAR_PARA"
     },
     {
       "id": "Spectre",
@@ -29272,7 +29336,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Spectre"
     },
     {
       "id": "Uzi",
@@ -29607,7 +29672,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Uzi"
     },
     {
       "id": "V-17",
@@ -29954,7 +30020,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/V-17"
     },
     {
       "id": "Blunderbuss",
@@ -30498,7 +30565,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Blunderbuss"
+      "irl_counterpart": "Blunderbuss",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Blunderbuss"
     },
     {
       "id": "Browning_Auto-12",
@@ -31090,7 +31158,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Browning Auto-5 / Remington Model 11"
+      "irl_counterpart": "Browning Auto-5 / Remington Model 11",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Browning_Auto-12"
     },
     {
       "id": "DW-24",
@@ -31670,7 +31739,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "KelTec KSG"
+      "irl_counterpart": "KelTec KSG",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/DW-24"
     },
     {
       "id": "F13",
@@ -32235,7 +32305,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Beretta 1301"
+      "irl_counterpart": "Beretta 1301",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/F13"
     },
     {
       "id": "Genady",
@@ -32827,7 +32898,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "WIP"
+      "irl_counterpart": "WIP",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Genady"
     },
     {
       "id": "Hammer_G12",
@@ -33355,7 +33427,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Derya Arms MK-12"
+      "irl_counterpart": "Derya Arms MK-12",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Hammer_G12"
     },
     {
       "id": "IWC-12SL",
@@ -33920,7 +33993,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：霰弹收束器 (Choke) 或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Sjögren Inertia Shotgun"
+      "irl_counterpart": "Sjögren Inertia Shotgun",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-12SL"
     },
     {
       "id": "KT12",
@@ -34448,7 +34522,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Israeli Weapons Industries Tavor TS12"
+      "irl_counterpart": "Israeli Weapons Industries Tavor TS12",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/KT12"
     },
     {
       "id": "M79",
@@ -34979,7 +35054,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Winchester Model 1897"
+      "irl_counterpart": "Winchester Model 1897",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/M79"
     },
     {
       "id": "R-500",
@@ -35535,7 +35611,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：霰弹收束器 (Choke) 或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Mossberg 590"
+      "irl_counterpart": "Mossberg 590",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-500"
     },
     {
       "id": "R-500M",
@@ -36115,7 +36192,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Mossberg 590M"
+      "irl_counterpart": "Mossberg 590M",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-500M"
     },
     {
       "id": "R8",
@@ -36698,7 +36776,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Remington Model 870"
+      "irl_counterpart": "Remington Model 870",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R8"
     },
     {
       "id": "RG-14",
@@ -37222,7 +37301,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + 霰弹收束器 (Choke) 或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Benelli M4 Super 90"
+      "irl_counterpart": "Benelli M4 Super 90",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-14"
     },
     {
       "id": "VZ-12",
@@ -37778,7 +37858,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：霰弹收束器 (Choke) 或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Atchisson AA-12"
+      "irl_counterpart": "Atchisson AA-12",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-12"
     },
     {
       "id": "VZ-5",
@@ -38331,7 +38412,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Kalashnikov Group Saiga-12"
+      "irl_counterpart": "Kalashnikov Group Saiga-12",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/VZ-5"
     },
     {
       "id": "WM-106",
@@ -38896,7 +38978,8 @@ var CQB_DATA = {
           "sc": "专精 0–12 米破门接敌，利用掩体快探并锁定胸口以上部位输出。推荐改装配置：EOTech / Mini REFLEX 红点 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Tula Arms TOZ-34"
+      "irl_counterpart": "Tula Arms TOZ-34",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/WM-106"
     },
     {
       "id": "Flintlock",
@@ -39283,7 +39366,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Flintlock"
+      "irl_counterpart": "Flintlock",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Flintlock"
     },
     {
       "id": "IWC-DB",
@@ -39669,7 +39753,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "IWC-DB"
+      "irl_counterpart": "IWC-DB",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-DB"
     },
     {
       "id": "M320_Hornets_Nest",
@@ -39869,7 +39954,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "M320 Hornets Nest"
+      "irl_counterpart": "M320 Hornets Nest",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/M320_Hornets_Nest"
     },
     {
       "id": "R-500B",
@@ -40204,7 +40290,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-500B"
     },
     {
       "id": "R-500S",
@@ -40539,7 +40626,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-500S"
     },
     {
       "id": "R8-Shorty",
@@ -40928,7 +41016,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "R8-Shorty"
+      "irl_counterpart": "R8-Shorty",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R8-Shorty"
     },
     {
       "id": "Peacemaker",
@@ -41170,7 +41259,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器。"
         }
       },
-      "irl_counterpart": "Peacemaker"
+      "irl_counterpart": "Peacemaker",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Peacemaker"
     },
     {
       "id": "Webley",
@@ -41399,7 +41489,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Webley"
+      "irl_counterpart": "Webley",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Webley"
     },
     {
       "id": "_44_Magnum",
@@ -41641,7 +41732,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器。"
         }
       },
-      "irl_counterpart": ".44 Magnum"
+      "irl_counterpart": ".44 Magnum",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/.44_Magnum"
     },
     {
       "id": "F57",
@@ -41961,7 +42053,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/F57"
     },
     {
       "id": "IWC-39",
@@ -42335,7 +42428,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "IWC-39"
+      "irl_counterpart": "IWC-39",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-39"
     },
     {
       "id": "Makarov",
@@ -42733,7 +42827,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Makarov"
+      "irl_counterpart": "Makarov",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Makarov"
     },
     {
       "id": "MD12",
@@ -43119,7 +43214,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "MD12"
+      "irl_counterpart": "MD12",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MD12"
     },
     {
       "id": "MD45",
@@ -43370,7 +43466,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "Eagle.50"
+      "irl_counterpart": "Eagle.50",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MD45"
     },
     {
       "id": "RG-08",
@@ -43612,7 +43709,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器。"
         }
       },
-      "irl_counterpart": "RG-08"
+      "irl_counterpart": "RG-08",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-08"
     },
     {
       "id": "Semi-Mag",
@@ -43986,7 +44084,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。推荐改装配置：补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Semi-Mag"
+      "irl_counterpart": "Semi-Mag",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Semi-Mag"
     },
     {
       "id": "Welrod",
@@ -44228,7 +44327,8 @@ var CQB_DATA = {
           "sc": "极适合在主武器打空或卡弹瞬间快速切枪补刀，危急时刻扭转战局。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": "Welrod"
+      "irl_counterpart": "Welrod",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Welrod"
     },
     {
       "id": "Calico",
@@ -44536,7 +44636,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Calico"
     },
     {
       "id": "D-44F",
@@ -44773,7 +44874,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "D-44F"
+      "irl_counterpart": "D-44F",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/D-44F"
     },
     {
       "id": "G18",
@@ -45050,7 +45152,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "G18"
+      "irl_counterpart": "G18",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/G18"
     },
     {
       "id": "MAT49",
@@ -45436,7 +45539,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "MAT49"
+      "irl_counterpart": "MAT49",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MAT49"
     },
     {
       "id": "MPD-7",
@@ -45837,7 +45941,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "MPD-7"
+      "irl_counterpart": "MPD-7",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD-7"
     },
     {
       "id": "MPD4K",
@@ -46223,7 +46328,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。"
         }
       },
-      "irl_counterpart": "MPD4K"
+      "irl_counterpart": "MPD4K",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD4K"
     },
     {
       "id": "Skorpion",
@@ -46621,7 +46727,8 @@ var CQB_DATA = {
           "sc": "极适合 5–20 米高速清房推进，保持爆头线预瞄发挥射速优势。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Skorpion"
+      "irl_counterpart": "Skorpion",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Skorpion"
     },
     {
       "id": "Contender",
@@ -46964,7 +47071,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "the Contender"
+      "irl_counterpart": "the Contender",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Contender"
     },
     {
       "id": "D-44_Carabine",
@@ -47397,7 +47505,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点 + 补偿器或消音器 + CQB 握把 / 直角握把 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/D-44_Carabine"
     },
     {
       "id": "G19B",
@@ -47697,7 +47806,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/G19B"
     },
     {
       "id": "Gold_Eagle",
@@ -48000,7 +48110,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Gold_Eagle"
     },
     {
       "id": "Gold_M2",
@@ -48303,7 +48414,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Gold_M2"
     },
     {
       "id": "Gold_Magnum",
@@ -48606,7 +48718,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Gold_Magnum"
     },
     {
       "id": "Hand_Crossbow",
@@ -48909,7 +49022,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Hand_Crossbow"
     },
     {
       "id": "M92CQB",
@@ -49209,7 +49323,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/M92CQB"
     },
     {
       "id": "Spooky_Hunter",
@@ -49512,7 +49627,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Spooky_Hunter"
     },
     {
       "id": "ATeto4",
@@ -49820,7 +49936,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/ATeto4"
     },
     {
       "id": "IWC-M2",
@@ -50180,7 +50297,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "IWC-M2"
+      "irl_counterpart": "IWC-M2",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-M2"
     },
     {
       "id": "IWC-P2",
@@ -50570,7 +50688,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器 + PEQ-15 激光电筒模组。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "IWC-P2"
+      "irl_counterpart": "IWC-P2",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/IWC-P2"
     },
     {
       "id": "OBREZ",
@@ -50947,7 +51066,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "Obrez"
+      "irl_counterpart": "Obrez",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Obrez"
     },
     {
       "id": "R-500BN",
@@ -51332,7 +51452,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/R-500BN"
     },
     {
       "id": "Really_Sawed-Off_DB",
@@ -51631,7 +51752,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Really_Sawed-Off_DB"
     },
     {
       "id": "RG-LCP",
@@ -51856,7 +51978,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器。"
         }
       },
-      "irl_counterpart": "RG-LCP"
+      "irl_counterpart": "RG-LCP",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-LCP"
     },
     {
       "id": "RG-MK4",
@@ -52230,7 +52353,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": "RG-MK4"
+      "irl_counterpart": "RG-MK4",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RG-MK4"
     },
     {
       "id": "Tapok",
@@ -52403,7 +52527,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Tapok"
     },
     {
       "id": "Taser",
@@ -52788,7 +52913,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Taser"
     },
     {
       "id": "Terminator",
@@ -53087,7 +53213,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：EOTech / Mini REFLEX 红点。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Terminator"
     },
     {
       "id": "Casull",
@@ -53387,7 +53514,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Casull"
     },
     {
       "id": "Gold_Peacemaker",
@@ -53576,7 +53704,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Gold_Peacemaker"
     },
     {
       "id": "Jackal",
@@ -53882,7 +54011,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。固定架构平台无多余配件槽，请善用机械准星与掩体走位。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Jackal"
     },
     {
       "id": "Rhino",
@@ -54235,7 +54365,8 @@ var CQB_DATA = {
           "sc": "适用 10–35 米室内走廊交火，远距采精准点射、近距发挥持续压制力。推荐改装配置：补偿器或消音器。弹药推荐：对抗重甲目标首选「穿甲弹」，追求极致单发伤害则可选用「重型子弹」。"
         }
       },
-      "irl_counterpart": ""
+      "irl_counterpart": "",
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Rhino"
     },
     {
       "id": "MPD-EMGS",
@@ -54535,7 +54666,8 @@ var CQB_DATA = {
           "tc": "負責架槍封鎖長廊與出入口要道，建議搭配高機動主武器或衝鋒槍進行快速轉移。",
           "sc": "负责架枪封锁长廊与出入口要道，建议搭配高机动主武器或冲锋枪进行快速转移。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/MPD-EMGS"
     },
     {
       "id": "Eagle_50",
@@ -54937,7 +55069,8 @@ var CQB_DATA = {
           "tc": "掌控射擊節奏專注爆頭點射，建議搭配「穿甲彈」或「重型子彈」最大化對重甲目標的威脅。",
           "sc": "掌控射击节奏专注爆头点射，建议搭配「穿甲弹」或「重型子弹」最大化对重甲目标的威胁。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Eagle.50"
     },
     {
       "id": "RPG22",
@@ -55110,7 +55243,8 @@ var CQB_DATA = {
           "tc": "發射前務必確認掩體與隊友安全距離，專用於遠距清理集結敵群且不佔用主武器欄位。",
           "sc": "发射前务必确认掩体与队友安全距离，专用于远距清理集结敌群且不占用主武器栏位。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/RPG22"
     },
     {
       "id": "Sledgehammer",
@@ -55274,7 +55408,8 @@ var CQB_DATA = {
           "tc": "利用門框轉角埋伏貼近重甲敵人，出鎚前留意剩餘體力以確保一擊必殺。",
           "sc": "利用门框转角埋伏贴近重甲敌人，出锤前留意剩余体力以确保一击必杀。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Sledgehammer"
     },
     {
       "id": "Tactical_Axe",
@@ -55438,7 +55573,8 @@ var CQB_DATA = {
           "tc": "適合靜音轉角突襲，或在狹窄房間槍械打空彈匣時迅速切換收頭。",
           "sc": "适合静音转角突袭，或在狭窄房间枪械打空弹匣时迅速切换收头。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Tactical_Axe"
     },
     {
       "id": "Aluminium_Bat",
@@ -55602,7 +55738,8 @@ var CQB_DATA = {
           "tc": "善用高速移動與低體力消耗優勢，在窄道中連續橫掃壓制衝鋒敵人。",
           "sc": "善用高速移动与低体力消耗优势，在窄道中连续横扫压制冲锋敌人。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Aluminium_Bat"
     },
     {
       "id": "Machete",
@@ -55766,7 +55903,8 @@ var CQB_DATA = {
           "tc": "泛用性極佳的近戰副手利器，適合轉角補刀與快速清理殘血目標。",
           "sc": "泛用性极佳的近战副手利器，适合转角补刀与快速清理残血目标。"
         }
-      }
+      },
+      "wiki_url": "https://cqb-hell.fandom.com/wiki/Machete"
     }
   ],
   "ammo_guide": [

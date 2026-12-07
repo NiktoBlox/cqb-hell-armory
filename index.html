@@ -800,7 +800,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
       flex-shrink: 0;
     }
     .modal-header-title {
@@ -840,6 +841,29 @@
     }
     .modal-header-compare-btn:hover { border-color: var(--cyan); color: var(--cyan); }
     .modal-header-compare-btn.active { background: var(--cyan); border-color: var(--cyan); color: #000; font-weight: 700; }
+
+    .modal-wiki-btn {
+      background: rgba(255, 90, 31, 0.12);
+      border: 1px solid rgba(255, 90, 31, 0.45);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .modal-wiki-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #000;
+      box-shadow: 0 0 12px var(--accent-glow);
+    }
 
     .modal-close-btn {
       background: #191e2c;
@@ -1638,6 +1662,9 @@
           </div>
         </div>
         <div class="modal-header-actions">
+          <a class="modal-wiki-btn" id="modal-wiki-link" href="#" target="_blank" rel="noopener noreferrer" title="Official CQB HELL Wiki">
+            <span>🔗</span> <span id="modal-wiki-text">Official Wiki</span>
+          </a>
           <button class="modal-header-compare-btn" id="modal-compare-btn" onclick="toggleCompareFromModal()">
             <span>⚖️</span> <span id="modal-compare-text">Compare</span>
           </button>
@@ -1704,6 +1731,7 @@
         weaponsUnit: "WEAPONS",
         allCategory: "ALL ARSENAL",
         viewDossier: "📖 View Dossier",
+        officialWiki: "Official Wiki",
         compare: "Compare",
         compared: "Selected",
         dockTitle: "⚖️ WEAPON COMPARISON (MAX 2)",
@@ -1796,6 +1824,7 @@
         weaponsUnit: "把武器",
         allCategory: "全部軍械",
         viewDossier: "📖 查看檔案",
+        officialWiki: "官方原網址",
         compare: "對比",
         compared: "已選取",
         dockTitle: "⚖️ 武器對比系統 (僅限 2 把)",
@@ -1888,6 +1917,7 @@
         weaponsUnit: "把武器",
         allCategory: "全部军械",
         viewDossier: "📖 查看档案",
+        officialWiki: "官方原网址",
         compare: "对比",
         compared: "已选取",
         dockTitle: "⚖️ 武器对比系统 (仅限 2 把)",
@@ -2390,6 +2420,11 @@
       document.getElementById('modal-weapon-name').textContent = w.name;
       document.getElementById('modal-weapon-subcat').textContent =
         `${subMeta[currentLang].toUpperCase()}  //  ${w.stats.weapon_class[currentLang]}`;
+      const wikiEl = document.getElementById('modal-wiki-link');
+      if (wikiEl) {
+        wikiEl.href = w.wiki_url || `https://cqb-hell.fandom.com/wiki/${encodeURIComponent(w.name.replace(/ /g, '_'))}`;
+        document.getElementById('modal-wiki-text').textContent = t.officialWiki;
+      }
       updateModalCompareBtn(id);
 
       const contractTxt = w.stats.contract_i18n ? w.stats.contract_i18n[currentLang] : (w.stats.contract || 'Default');
