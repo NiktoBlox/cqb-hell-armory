@@ -1215,7 +1215,8 @@
     .picker-modal-container {
       width: 94vw;
       max-width: 1240px;
-      max-height: 88vh;
+      height: 84vh;
+      max-height: 860px;
     }
     .picker-top-controls {
       background: #0e1119;
@@ -1306,6 +1307,7 @@
     .picker-tile-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
+      align-content: start;
       gap: 14px;
       padding: 20px 22px 26px;
       overflow-y: auto;
@@ -3006,7 +3008,7 @@
 
     function selectPickerMainCat(mainCat) {
       pickerMainCat = mainCat;
-      pickerSubCat = (SUB_CATS[mainCat] || [])[0] || '';
+      pickerSubCat = mainCat === 'all' ? 'all' : ((SUB_CATS[mainCat] || [])[0] || 'all');
       const searchEl = document.getElementById('picker-search-input');
       if (searchEl) searchEl.value = '';
       renderWeaponPickerTabs();
@@ -3022,21 +3024,37 @@
     }
 
     function renderWeaponPickerTabs() {
+      const t = I18N[currentLang];
       const mainWrap = document.getElementById('picker-main-tabs');
-      mainWrap.innerHTML = ['primary', 'secondary', 'tertiary'].map(mc => {
-        const meta = CQB_DATA.categories[mc];
+      mainWrap.innerHTML = ['primary', 'secondary', 'tertiary', 'all'].map(mc => {
         const isAct = mc === pickerMainCat ? 'active' : '';
+        if (mc === 'all') {
+          return `<button type="button" class="picker-main-tab ${isAct}" onclick="selectPickerMainCat('all')">🌐 ${t.allCategory} (${CQB_DATA.weapons.length})</button>`;
+        }
+        const meta = CQB_DATA.categories[mc];
         return `<button type="button" class="picker-main-tab ${isAct}" onclick="selectPickerMainCat('${mc}')">${meta.emoji} ${meta[currentLang]}</button>`;
       }).join('');
 
       const subWrap = document.getElementById('picker-sub-tabs');
-      const subs = SUB_CATS[pickerMainCat] || [];
-      subWrap.innerHTML = subs.map(sc => {
-        const meta = CQB_DATA.categories[sc];
-        const cnt = CQB_DATA.weapons.filter(w => w.cat_sub === sc).length;
-        const isAct = sc === pickerSubCat ? 'active' : '';
-        return `<button type="button" class="picker-sub-tab ${isAct}" onclick="selectPickerSubCat('${sc}')">${meta.emoji} ${meta[currentLang]} (${cnt})</button>`;
-      }).join('');
+      if (pickerMainCat === 'all') {
+        const allSubs = [...SUB_CATS.primary, ...SUB_CATS.secondary, ...SUB_CATS.tertiary];
+        subWrap.innerHTML =
+          `<button type="button" class="picker-sub-tab ${pickerSubCat === 'all' ? 'active' : ''}" onclick="selectPickerSubCat('all')">✦ ${t.allCategory} (${CQB_DATA.weapons.length})</button>` +
+          allSubs.map(sc => {
+            const meta = CQB_DATA.categories[sc];
+            const cnt = CQB_DATA.weapons.filter(w => w.cat_sub === sc).length;
+            const isAct = sc === pickerSubCat ? 'active' : '';
+            return `<button type="button" class="picker-sub-tab ${isAct}" onclick="selectPickerSubCat('${sc}')">${meta.emoji} ${meta[currentLang]} (${cnt})</button>`;
+          }).join('');
+      } else {
+        const subs = SUB_CATS[pickerMainCat] || [];
+        subWrap.innerHTML = subs.map(sc => {
+          const meta = CQB_DATA.categories[sc];
+          const cnt = CQB_DATA.weapons.filter(w => w.cat_sub === sc).length;
+          const isAct = sc === pickerSubCat ? 'active' : '';
+          return `<button type="button" class="picker-sub-tab ${isAct}" onclick="selectPickerSubCat('${sc}')">${meta.emoji} ${meta[currentLang]} (${cnt})</button>`;
+        }).join('');
+      }
     }
 
     function renderWeaponPickerGrid() {
@@ -3052,6 +3070,7 @@
             (w.irl_counterpart || '').toLowerCase().includes(q) ||
             (meta?.[currentLang] || '').toLowerCase().includes(q);
         }
+        if (pickerSubCat === 'all') return true;
         return w.cat_sub === pickerSubCat;
       }).sort((a, b) => a.name.localeCompare(b.name));
 
