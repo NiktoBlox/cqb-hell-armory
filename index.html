@@ -2334,7 +2334,7 @@
       </div>
       <div>
         <a class="footer-feedback-btn" href="https://tally.so/r/Gezlbk" target="_blank" rel="noopener noreferrer">
-          <span>💬</span> <span>Comments and Suggestions</span>
+          <span>💬</span> <span id="ui-footer-feedback">Comments and Suggestions</span>
         </a>
       </div>
       <div class="footer-stats-row">
@@ -2564,6 +2564,7 @@
         attDesc: "Complete catalog of compatible sights, muzzle devices, underbarrel grips, and rail utilities.",
         filterByAmmo: "Filter Weapons Using This Ammo →",
         globalVisitsLabel: "Global Total Visits: ",
+        feedbackBtn: "Comments and Suggestions",
         userVisitsLabel: "Your Visits: ",
         userVisitsUnit: " times",
         filterFireModeAll: "🔥 All Fire Modes",
@@ -2675,6 +2676,7 @@
         attDesc: "完整彙整遊戲內所有光學瞄具、消音與制退槍口、下掛握把腳架與戰術雷射電筒模組。",
         filterByAmmo: "篩選支援此彈藥的武器 →",
         globalVisitsLabel: "全站總造訪次數：",
+        feedbackBtn: "意見回饋與建議",
         userVisitsLabel: "您的造訪次數：",
         userVisitsUnit: " 次",
         filterFireModeAll: "🔥 全部射擊模式",
@@ -2786,6 +2788,7 @@
         attDesc: "完整汇总游戏内所有光学瞄具、消音与制退枪口、下挂握把脚架与战术激光电筒模组。",
         filterByAmmo: "筛选支持此弹药的武器 →",
         globalVisitsLabel: "全站总访问次数：",
+        feedbackBtn: "意见反馈与建议",
         userVisitsLabel: "您的访问次数：",
         userVisitsUnit: " 次",
         filterFireModeAll: "🔥 全部射击模式",
@@ -2897,6 +2900,7 @@
         "attDesc": "全光学サイト、マズル・サプレッサー、グリップ、レーザー＆ライトを収録。",
         "filterByAmmo": "この弾薬に対応する武器を表示 →",
         "globalVisitsLabel": "累計アクセス数：",
+        "feedbackBtn": "ご意見・ご要望",
         "userVisitsLabel": "あなたの訪問回数：",
         "userVisitsUnit": " 回",
         "filterFireModeAll": "🔥 すべての射撃モード",
@@ -3008,6 +3012,7 @@
         "attDesc": "모든 광학 조준경, 총구 소음기/보정기, 하부 그립, 레이저/손전등 목록입니다.",
         "filterByAmmo": "이 탄약을 지원하는 무기 보기 →",
         "globalVisitsLabel": "전체 누적 방문수: ",
+        "feedbackBtn": "의견 및 건의사항",
         "userVisitsLabel": "나의 방문 횟수: ",
         "userVisitsUnit": " 회",
         "filterFireModeAll": "🔥 전체 사격 모드",
@@ -3119,6 +3124,7 @@
         "attDesc": "Полный список прицелов, глушителей, рукояток, лазеров и фонарей.",
         "filterByAmmo": "Показать оружие с этими патронами →",
         "globalVisitsLabel": "Всего посещений: ",
+        "feedbackBtn": "Отзывы и предложения",
         "userVisitsLabel": "Ваши визиты: ",
         "userVisitsUnit": " раз",
         "filterFireModeAll": "🔥 Все режимы огня",
@@ -3230,6 +3236,7 @@
         "attDesc": "รวมกล้องเล็ง ท่อเก็บเสียง ด้ามจับ เลเซอร์ และไฟฉายยุทธวิธีทั้งหมด",
         "filterByAmmo": "กรองอาวุธที่ใช้กระสุนนี้ →",
         "globalVisitsLabel": "ยอดเข้าชมรวมทั้งหมด: ",
+        "feedbackBtn": "ความคิดเห็นและข้อเสนอแนะ",
         "userVisitsLabel": "จำนวนครั้งที่คุณเข้าชม: ",
         "userVisitsUnit": " ครั้ง",
         "filterFireModeAll": "🔥 โหมดยิงทั้งหมด",
@@ -3395,6 +3402,7 @@
       setText('ui-att-desc', t.attDesc);
       // Footer labels ONLY — NEVER mutate global-visitor-badge src!
       setText('ui-footer-global-visits', t.globalVisitsLabel);
+      setText('ui-footer-feedback', t.feedbackBtn);
       setText('ui-footer-user-visits', t.userVisitsLabel);
       setText('ui-footer-user-unit', t.userVisitsUnit);
 
