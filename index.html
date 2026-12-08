@@ -250,6 +250,52 @@
       padding: 20px 24px 80px;
     }
 
+    /* Armory Page Title Banner (above Telemetry Strip) */
+    .armory-page-banner {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding: 14px 18px;
+      background: linear-gradient(135deg, rgba(18, 22, 32, 0.9), rgba(10, 12, 18, 0.92));
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+    }
+    .armory-page-banner-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 90, 31, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .armory-page-banner-icon img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 6px rgba(255, 90, 31, 0.45));
+    }
+    .armory-page-banner h2 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #fff;
+      line-height: 1.15;
+    }
+    .armory-page-banner h2 span { color: var(--accent); }
+    .armory-page-banner p {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      letter-spacing: 0.5px;
+    }
+
     /* Telemetry Strip */
     .telemetry-strip {
       display: grid;
@@ -2066,11 +2112,11 @@
   <!-- Sticky Top Header -->
   <header class="top-header">
     <div class="header-inner">
-      <a href="#" class="brand" onclick="switchView('armory'); return false;">
+      <a href="https://niktoblox.github.io/better-cqb-hell-wiki/" class="brand" title="Better CQB HELL | Advanced Wiki">
         <div class="brand-emblem">CQB</div>
         <div class="brand-title">
-          <h1><span>CQB HELL</span> // ARMORY CODEX</h1>
-          <p id="ui-subtitle">TACTICAL WEAPON CODEX &amp; HEAD-TO-HEAD COMPARISON</p>
+          <h1><span>Better CQB HELL</span> | Advanced Wiki</h1>
+          <p>ADVANCED TACTICAL COMMAND PORTAL</p>
         </div>
       </a>
 
@@ -2080,7 +2126,7 @@
           <span>🏠</span> <span id="ui-nav-home">Home</span>
         </a>
         <button class="nav-mode-btn active" id="nav-armory" onclick="switchView('armory')">
-          <span>🔫</span> <span id="ui-nav-armory">Armory Codex</span>
+          <img src="images/armory-icon.png" alt="" style="width:16px; height:16px; object-fit:contain;"> <span id="ui-nav-armory">Armory Codex</span>
         </button>
         <button class="nav-mode-btn" id="nav-attachments" onclick="switchView('attachments')">
           <span>🔧</span> <span id="ui-nav-attachments">Attachments</span>
@@ -2097,7 +2143,7 @@
         <div class="update-date-badge" title="Last Database Update (MM/DD/YYYY)">
           <span>🕒</span>
           <span id="ui-update-label">Updated: </span>
-          <strong>12/07/2026</strong>
+          <strong>12/08/2026</strong>
         </div>
         <a href="https://www.roblox.com/users/78257680" target="_blank" rel="noopener noreferrer" class="author-badge" title="NiktoBlox Roblox Profile">
           <span>🎖️</span>
@@ -2123,14 +2169,25 @@
   <main class="container">
     <!-- ==================== VIEW 1: ARMORY CODEX ==================== -->
     <div id="view-armory" class="armory-section">
+      <!-- Page Title Banner -->
+      <div class="armory-page-banner">
+        <div class="armory-page-banner-icon">
+          <img src="images/armory-icon.png" alt="Armory Codex">
+        </div>
+        <div>
+          <h2><span>CQB HELL</span> // ARMORY CODEX</h2>
+          <p id="ui-subtitle">TACTICAL WEAPON CODEX &amp; HEAD-TO-HEAD COMPARISON</p>
+        </div>
+      </div>
+
       <!-- Live Telemetry Strip -->
       <section class="telemetry-strip">
         <div class="tele-card">
           <div>
             <div class="tele-label" id="ui-tele-total">TOTAL ARSENAL</div>
-            <div class="tele-val" id="tele-total-val">131</div>
+            <div class="tele-val" id="tele-total-val">139</div>
           </div>
-          <span class="tele-icon">🔫</span>
+          <img src="images/armory-icon.png" alt="" style="width:28px; height:28px; object-fit:contain; opacity:0.9;">
         </div>
         <div class="tele-card cyan">
           <div>
