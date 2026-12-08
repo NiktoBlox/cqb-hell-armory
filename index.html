@@ -2139,7 +2139,7 @@
         <div class="brand-emblem">CQB</div>
         <div class="brand-title">
           <h1><span>Better CQB HELL</span> | Advanced Wiki</h1>
-          <p>ADVANCED TACTICAL COMMAND PORTAL</p>
+          <p id="ui-header-sub">ADVANCED TACTICAL COMMAND PORTAL</p>
         </div>
       </a>
 
@@ -2484,6 +2484,7 @@
     const I18N = {
       en: {
         subtitle: "TACTICAL WEAPON CODEX & HEAD-TO-HEAD COMPARISON",
+        headerSub: "ADVANCED TACTICAL COMMAND PORTAL",
         navHome: "Home",
         navArmory: "Armory Codex",
         navAttachments: "Attachments",
@@ -2596,6 +2597,7 @@
       },
       tc: {
         subtitle: "CQB HELL 高精度武器圖鑑與雙武器自由對比系統",
+        headerSub: "次世代戰術情報主入口平台",
         navHome: "返回首頁",
         navArmory: "武器軍械圖鑑",
         navAttachments: "槍械配件",
@@ -2708,6 +2710,7 @@
       },
       sc: {
         subtitle: "CQB HELL 高精度武器图鉴与双武器自由对比系统",
+        headerSub: "次世代战术情报主入口平台",
         navHome: "返回首页",
         navArmory: "武器军械图鉴",
         navAttachments: "枪械配件",
@@ -2820,6 +2823,7 @@
       },
       ja: {
         "subtitle": "CQB HELL 高精度武器図鑑 & 2武器フリー比較システム",
+        "headerSub": "次世代タクティカル情報ポータル",
         "navHome": "ホーム",
         "navArmory": "武器図鑑",
         "navAttachments": "アタッチメント",
@@ -2932,6 +2936,7 @@
 },
       ko: {
         "subtitle": "CQB HELL 정밀 무기 도감 & 2무기 자유 비교 시스템",
+        "headerSub": "차세대 전술 정보 포털",
         "navHome": "홈",
         "navArmory": "무기 도감",
         "navAttachments": "총기 부착물",
@@ -3044,6 +3049,7 @@
 },
       ru: {
         "subtitle": "CQB HELL // ТАКТИЧЕСКИЙ СПРАВОЧНИК И СРАВНЕНИЕ ОРУЖИЯ",
+        "headerSub": "ПРОДВИНУТЫЙ ТАКТИЧЕСКИЙ ПОРТАЛ",
         "navHome": "Главная",
         "navArmory": "Арсенал",
         "navAttachments": "Обвесы",
@@ -3156,6 +3162,7 @@
 },
       th: {
         "subtitle": "CQB HELL // คู่มืออาวุธและระบบเปรียบเทียบอาวุธแบบเรียลไทม์",
+        "headerSub": "พอร์ทัลข้อมูลยุทธวิธีขั้นสูง",
         "navHome": "หน้าหลัก",
         "navArmory": "คลังอาวุธ",
         "navAttachments": "ของแต่งปืน",
@@ -3371,6 +3378,7 @@
       const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
 
       setText('ui-subtitle', t.subtitle);
+      setText('ui-header-sub', t.headerSub);
       setText('ui-nav-home', t.navHome);
       setText('ui-nav-armory', t.navArmory);
       setText('ui-nav-attachments', t.navAttachments);
@@ -4409,58 +4417,86 @@
         `;
       };
 
-      // Verdicts (Tri-lingual & Accurate)
+      // Verdicts (7-Language & Accurate)
       let cqbWinner = wA, cqbReason = {};
       if ((wA.cat_sub === 'shotguns' || wA.cat_sub === 'machine_pistols') && wB.cat_sub !== 'shotguns') {
         cqbWinner = wA;
         cqbReason = {
           en: `${wA.name} dominates point-blank breaching with devastating close-range burst lethality.`,
           tc: `${wA.name} 在破門與極近距離接敵具備壓倒性的高爆發傷害輸出。`,
-          sc: `${wA.name} 在破门与极近距离接敌具备压倒性的高爆发伤害输出。`
+          sc: `${wA.name} 在破门与极近距离接敌具备压倒性的高爆发伤害输出。`,
+          ja: `${wA.name} はゼロ距離突入と至近戦において圧倒的な瞬間火力を発揮します。`,
+          ko: `${wA.name}은(는) 초근접 돌파와 근거리 교전에서 압도적인 순간 화력을 발휘합니다.`,
+          ru: `${wA.name} доминирует при штурме в упор благодаря сокрушительному взрывному урону.`,
+          th: `${wA.name} ครองความได้เปรียบในการบุกทะลวงระยะเผาขนด้วยพลังยิงระเบิดความเสียหายสูง`
         };
       } else if (wB.cat_sub === 'shotguns' || wB.cat_sub === 'machine_pistols') {
         cqbWinner = wB;
         cqbReason = {
           en: `${wB.name} delivers superior burst lethality and room-clearing power in tight quarters.`,
           tc: `${wB.name} 在狹小空間交火中具備更優異的破門殺傷力與極速制止力。`,
-          sc: `${wB.name} 在狭小空间交火中具备更优异的破门杀伤力与极速制止力。`
+          sc: `${wB.name} 在狭小空间交火中具备更优异的破门杀伤力与极速制止力。`,
+          ja: `${wB.name} は狭所戦において優れた瞬間殺傷力と室内制圧力を発揮します。`,
+          ko: `${wB.name}은(는) 좁은 실내 교전에서 더욱 뛰어난 돌파 화력과 저지력을 제공합니다.`,
+          ru: `${wB.name} обеспечивает превосходную убойность и мощь при зачистке тесных помещений.`,
+          th: `${wB.name} มอบพลังทำลายฉับพลันและการเคลียร์ห้องในพื้นที่แคบได้เหนือกว่า`
         };
       } else if (magA > magB && (wA.stats.fire_mode.en || '').includes('Auto')) {
         cqbWinner = wA;
         cqbReason = {
           en: `Larger magazine (${magA} vs ${magB}) and full-auto fire sustain aggressive room pushes.`,
           tc: `更充裕的彈匣容量 (${magA} vs ${magB}) 與全自動火力，提供連續清房壓制優勢。`,
-          sc: `更充裕的弹匣容量 (${magA} vs ${magB}) 与全自动火力，提供连续清房压制优势。`
+          sc: `更充裕的弹匣容量 (${magA} vs ${magB}) 与全自动火力，提供连续清房压制优势。`,
+          ja: `大容量マガジン (${magA} vs ${magB}) とフルオート火力により、連続した室内制圧に優れます。`,
+          ko: `더 넉넉한 탄창 용량(${magA} vs ${magB})과 전자동 화력으로 연속 실내 제압에 유리합니다.`,
+          ru: `Увеличенный магазин (${magA} против ${magB}) и автоматический огонь поддерживают агрессивный штурм.`,
+          th: `ซองกระสุนใหญ่กว่า (${magA} vs ${magB}) พร้อมโหมดยิงอัตโนมัติ ช่วยบุกเคลียร์ห้องได้ต่อเนื่อง`
         };
       } else if (magB > magA && (wB.stats.fire_mode.en || '').includes('Auto')) {
         cqbWinner = wB;
         cqbReason = {
           en: `Superior magazine sustain (${magB} vs ${magA}) handles multiple hostiles without reloading.`,
           tc: `更強大的續航彈匣 (${magB} vs ${magA})，面對多名敵方威脅無須頻繁換彈。`,
-          sc: `更强大的续航弹匣 (${magB} vs ${magA})，面对多名敌方威胁无需频繁换弹。`
+          sc: `更强大的续航弹匣 (${magB} vs ${magA})，面对多名敌方威胁无需频繁换弹。`,
+          ja: `優れた装弾数 (${magB} vs ${magA}) により、リロードなしで複数の敵に対応できます。`,
+          ko: `우수한 탄창 지속력(${magB} vs ${magA})으로 재장전 없이 다수의 적을 제압할 수 있습니다.`,
+          ru: `Преимущество по ёмкости магазина (${magB} против ${magA}) позволяет отбить группу врагов без перезарядки.`,
+          th: `ความจุกระสุนที่เหนือกว่า (${magB} vs ${magA}) รับมือศัตรูหลายคนได้โดยไม่ต้องรีโหลดบ่อย`
         };
       } else {
         cqbWinner = velA >= velB ? wA : wB;
         cqbReason = {
           en: `Faster ballistic response and weapon handling give an edge in sudden corridor ambushes.`,
           tc: `更快的彈道反應與操控節奏，在走廊遭遇戰中具備先手優勢。`,
-          sc: `更快的弹道反应与操控节奏，在走廊遭遇战中具备先手优势。`
+          sc: `更快的弹道反应与操控节奏，在走廊遭遇战中具备先手优势。`,
+          ja: `素早い弾道レスポンスと取り回しにより、廊下での突発的な遭遇戦で先手を取れます。`,
+          ko: `더 빠른 탄도 반응과 조작성으로 복도 돌발 교전에서 선제 우위를 점합니다.`,
+          ru: `Более быстрый баллистический отклик и управляемость дают преимущество при внезапных стычках.`,
+          th: `การตอบสนองของวิถีกระสุนและการควบคุมที่ไวกว่า ช่วยให้ได้เปรียบในการปะทะฉับพลันตามทางเดิน`
         };
       }
 
       const rangeWinner = wbA !== wbB ? (wbA > wbB ? wA : wB) : (velA >= velB ? wA : wB);
       const rangeReason = {
-        en: `${rangeWinner.name} leads with ${rangeWinner.stats.wallbang.en} penetration and ${rangeWinner.stats.muzzle_velocity.en} velocity.`,
-        tc: `${rangeWinner.name} 憑藉「${rangeWinner.stats.wallbang.tc}」穿牆與 ${rangeWinner.stats.muzzle_velocity.tc} 初速佔據中遠距優勢。`,
-        sc: `${rangeWinner.name} 凭借「${rangeWinner.stats.wallbang.sc}」穿墙与 ${rangeWinner.stats.muzzle_velocity.sc} 初速占据中远距优势。`
+        en: `${rangeWinner.name} leads with ${L(rangeWinner.stats.wallbang)} penetration and ${L(rangeWinner.stats.muzzle_velocity)} velocity.`,
+        tc: `${rangeWinner.name} 憑藉「${L(rangeWinner.stats.wallbang)}」穿牆與 ${L(rangeWinner.stats.muzzle_velocity)} 初速佔據中遠距優勢。`,
+        sc: `${rangeWinner.name} 凭借「${L(rangeWinner.stats.wallbang)}」穿墙与 ${L(rangeWinner.stats.muzzle_velocity)} 初速占据中远距优势。`,
+        ja: `${rangeWinner.name} は「${L(rangeWinner.stats.wallbang)}」貫通力と初速 ${L(rangeWinner.stats.muzzle_velocity)} により中遠距離で優位に立ちます。`,
+        ko: `${rangeWinner.name}은(는) 「${L(rangeWinner.stats.wallbang)}」 벽 관통력과 ${L(rangeWinner.stats.muzzle_velocity)} 탄속으로 중장거리 우위를 점합니다.`,
+        ru: `${rangeWinner.name} лидирует на дистанции благодаря пробитию «${L(rangeWinner.stats.wallbang)}» и скорости ${L(rangeWinner.stats.muzzle_velocity)}.`,
+        th: `${rangeWinner.name} ได้เปรียบระยะกลาง-ไกลด้วยพลังเจาะกำแพง "${L(rangeWinner.stats.wallbang)}" และความเร็วต้น ${L(rangeWinner.stats.muzzle_velocity)}`
       };
 
       const relWinner = (wA.stats.can_jam.en === 'NO' && wB.stats.can_jam.en === 'YES') ? wA
         : ((wB.stats.can_jam.en === 'NO' && wA.stats.can_jam.en === 'YES') ? wB : (ammoA >= ammoB ? wA : wB));
       const relReason = {
-        en: `${relWinner.name} offers superior field reliability (Can Jam: ${relWinner.stats.can_jam.en}) and ${relWinner.stats.starting_ammo.en} starting ammo.`,
-        tc: `${relWinner.name} 具備更佳可靠度（卡彈：${relWinner.stats.can_jam.tc}）與 ${relWinner.stats.starting_ammo.tc} 備彈續航。`,
-        sc: `${relWinner.name} 具备更佳可靠度（卡弹：${relWinner.stats.can_jam.sc}）与 ${relWinner.stats.starting_ammo.sc} 备弹续航。`
+        en: `${relWinner.name} offers superior field reliability (Can Jam: ${L(relWinner.stats.can_jam)}) and ${L(relWinner.stats.starting_ammo)} starting ammo.`,
+        tc: `${relWinner.name} 具備更佳可靠度（卡彈：${L(relWinner.stats.can_jam)}）與 ${L(relWinner.stats.starting_ammo)} 備彈續航。`,
+        sc: `${relWinner.name} 具备更佳可靠度（卡弹：${L(relWinner.stats.can_jam)}）与 ${L(relWinner.stats.starting_ammo)} 备弹续航。`,
+        ja: `${relWinner.name} は高い信頼性（ジャム：${L(relWinner.stats.can_jam)}）と初期弾薬 ${L(relWinner.stats.starting_ammo)} による継戦力を備えます。`,
+        ko: `${relWinner.name}은(는) 뛰어난 신뢰성(기능고장: ${L(relWinner.stats.can_jam)})과 ${L(relWinner.stats.starting_ammo)} 초기 탄약 지속력을 제공합니다.`,
+        ru: `${relWinner.name} отличается высокой надёжностью (клин: ${L(relWinner.stats.can_jam)}) и стартовым боезапасом ${L(relWinner.stats.starting_ammo)}.`,
+        th: `${relWinner.name} มีความเสถียรในการรบสูงกว่า (ขัดลำกล้อง: ${L(relWinner.stats.can_jam)}) พร้อมกระสุนเริ่มต้น ${L(relWinner.stats.starting_ammo)}`
       };
 
       const stdA = (wA.ammo_matrix || []).find(r => r.ammo_type.en.toLowerCase().includes('standard')) || (wA.ammo_matrix || [])[0];

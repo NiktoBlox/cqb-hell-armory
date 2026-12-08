@@ -175,7 +175,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifle",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル",
+          "ko": "전투소총",
+          "ru": "Боевая винтовка",
+          "th": "ปืนไรเฟิลประจัญบาน"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -246,7 +250,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -1006,7 +1014,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -1060,7 +1072,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifles & DMR",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル & DMR",
+          "ko": "전투소총 & DMR",
+          "ru": "Боевые винтовки и DMR",
+          "th": "ปืนไรเฟิลประจัญบาน & DMR"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -1131,7 +1147,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -1553,7 +1573,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -1604,7 +1628,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Semi-Auto Rifle",
           "tc": "半自動步槍",
-          "sc": "半自动步枪"
+          "sc": "半自动步枪",
+          "ja": "セミオートライフル",
+          "ko": "반자동 소총",
+          "ru": "Полуавтоматическая винтовка",
+          "th": "ปืนไรเฟิลกึ่งอัตโนมัติ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -2192,7 +2220,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -2246,7 +2278,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "ライフル",
+          "ko": "소총",
+          "ru": "Винтовка",
+          "th": "ปืนไรเฟิล"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -2317,7 +2353,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -2692,7 +2732,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -2743,7 +2787,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -2993,7 +3041,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -3041,7 +3093,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifle",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル",
+          "ko": "전투소총",
+          "ru": "Боевая винтовка",
+          "th": "ปืนไรเฟิลประจัญบาน"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -3856,7 +3912,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -3910,7 +3970,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifle",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル",
+          "ko": "전투소총",
+          "ru": "Боевая винтовка",
+          "th": "ปืนไรเฟิลประจัญบาน"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -4725,7 +4789,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -4779,7 +4847,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Designated Battle Rifle",
           "tc": "特製戰鬥步槍",
-          "sc": "特制战斗步枪"
+          "sc": "特制战斗步枪",
+          "ja": "指定バトルライフル",
+          "ko": "지정 전투소총",
+          "ru": "Боевая марксманская винтовка",
+          "th": "ปืนไรเฟิลประจัญบานเฉพาะกิจ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -4850,7 +4922,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -5590,7 +5666,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -5641,7 +5721,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Semi-Auto Rifle",
           "tc": "半自動步槍",
-          "sc": "半自动步枪"
+          "sc": "半自动步枪",
+          "ja": "セミオートライフル",
+          "ko": "반자동 소총",
+          "ru": "Полуавтоматическая винтовка",
+          "th": "ปืนไรเฟิลกึ่งอัตโนมัติ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -5712,7 +5796,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -6432,7 +6520,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -6483,7 +6575,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Designated Battle Rifle",
           "tc": "特製戰鬥步槍",
-          "sc": "特制战斗步枪"
+          "sc": "特制战斗步枪",
+          "ja": "指定バトルライフル",
+          "ko": "지정 전투소총",
+          "ru": "Боевая марксманская винтовка",
+          "th": "ปืนไรเฟิลประจัญบานเฉพาะกิจ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -6953,7 +7049,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -7004,7 +7104,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifle",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル",
+          "ko": "전투소총",
+          "ru": "Боевая винтовка",
+          "th": "ปืนไรเฟิลประจัญบาน"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -7075,7 +7179,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -7795,7 +7903,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -7846,7 +7958,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "DMR",
           "tc": "精確射手步槍",
-          "sc": "精确射手步枪"
+          "sc": "精确射手步枪",
+          "ja": "マークスマンライフル (DMR)",
+          "ko": "지정사수소총 (DMR)",
+          "ru": "Марксманская винтовка (DMR)",
+          "th": "ปืนไรเฟิลแม่นปืน (DMR)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -7917,7 +8033,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -8657,7 +8777,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -8708,7 +8832,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifles & DMR",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル & DMR",
+          "ko": "전투소총 & DMR",
+          "ru": "Боевые винтовки и DMR",
+          "th": "ปืนไรเฟิลประจัญบาน & DMR"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -8779,7 +8907,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -9174,7 +9306,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -9225,7 +9361,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Designated Marksman Rifle",
           "tc": "精確射手步槍",
-          "sc": "精确射手步枪"
+          "sc": "精确射手步枪",
+          "ja": "指定射手ライフル (DMR)",
+          "ko": "지정사수소총 (DMR)",
+          "ru": "Марксманская винтовка",
+          "th": "ปืนไรเฟิลแม่นปืนเฉพาะกิจ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -9296,7 +9436,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -10043,7 +10187,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -10094,7 +10242,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifles & DMR",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル & DMR",
+          "ko": "전투소총 & DMR",
+          "ru": "Боевые винтовки и DMR",
+          "th": "ปืนไรเฟิลประจัญบาน & DMR"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -10165,7 +10317,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -10520,7 +10676,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -10571,7 +10731,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Battle Rifle",
           "tc": "戰鬥步槍",
-          "sc": "战斗步枪"
+          "sc": "战斗步枪",
+          "ja": "バトルライフル",
+          "ko": "전투소총",
+          "ru": "Боевая винтовка",
+          "th": "ปืนไรเฟิลประจัญบาน"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -10981,7 +11145,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Precision & Barrier Breaker",
           "tc": "重裝精準破甲戰鬥步槍",
-          "sc": "重装精准破甲战斗步枪"
+          "sc": "重装精准破甲战斗步枪",
+          "ja": "重精密射撃 & 遮蔽物貫通アタッカー",
+          "ko": "고화력 정밀 사격 및 엄폐물 관통",
+          "ru": "Тяжёлая точность и пробитие укрытий",
+          "th": "ยิงแม่นยำพลังสูงและเจาะสิ่งกีดขวาง"
         },
         "pros": {
           "en": [
@@ -11032,7 +11200,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rocket Launcher",
           "tc": "火箭發射器",
-          "sc": "火箭发射器"
+          "sc": "火箭发射器",
+          "ja": "ロケットランチャー",
+          "ko": "로켓 발사기",
+          "ru": "Ракетная установка",
+          "th": "เครื่องยิงจรวด"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -11442,7 +11614,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -11493,7 +11669,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "LMG",
           "tc": "輕機槍",
-          "sc": "轻机枪"
+          "sc": "轻机枪",
+          "ja": "軽機関銃 (LMG)",
+          "ko": "경기관총 (LMG)",
+          "ru": "Ручной пулемёт (LMG)",
+          "th": "ปืนกลเบา (LMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -11963,7 +12143,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -12014,7 +12198,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rocket Launcher",
           "tc": "火箭發射器",
-          "sc": "火箭发射器"
+          "sc": "火箭发射器",
+          "ja": "ロケットランチャー",
+          "ko": "로켓 발사기",
+          "ru": "Ракетная установка",
+          "th": "เครื่องยิงจรวด"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -12217,7 +12405,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -12268,7 +12460,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Laser Rifle",
           "tc": "雷射步槍",
-          "sc": "激光步枪"
+          "sc": "激光步枪",
+          "ja": "レーザーライフル",
+          "ko": "레이저 소총",
+          "ru": "Лазерная винтовка",
+          "th": "ปืนไรเฟิลเลเซอร์"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -12718,7 +12914,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -12772,7 +12972,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Light Machine Gun (LMG)",
           "tc": "輕機槍",
-          "sc": "轻机枪"
+          "sc": "轻机枪",
+          "ja": "軽機関銃 (LMG)",
+          "ko": "경기관총 (LMG)",
+          "ru": "Ручной пулемёт (LMG)",
+          "th": "ปืนกลเบา (LMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -13182,7 +13386,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -13233,7 +13441,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rocket Launcher",
           "tc": "火箭發射器",
-          "sc": "火箭发射器"
+          "sc": "火箭发射器",
+          "ja": "ロケットランチャー",
+          "ko": "로켓 발사기",
+          "ru": "Ракетная установка",
+          "th": "เครื่องยิงจรวด"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -13436,7 +13648,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -13487,7 +13703,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Light Machine Gun (LMG)",
           "tc": "輕機槍",
-          "sc": "轻机枪"
+          "sc": "轻机枪",
+          "ja": "軽機関銃 (LMG)",
+          "ko": "경기관총 (LMG)",
+          "ru": "Ручной пулемёт (LMG)",
+          "th": "ปืนกลเบา (LMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -13558,7 +13778,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -13706,7 +13930,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Firepower & Area Suppression",
           "tc": "重火力壓制與破防支援平台",
-          "sc": "重火力压制与破防支援平台"
+          "sc": "重火力压制与破防支援平台",
+          "ja": "重火力 & エリア制圧プラットフォーム",
+          "ko": "중화력 및 지역 제압 화기",
+          "ru": "Тяжёлая огневая мощь и подавление зоны",
+          "th": "พลังยิงหนักและยิงกดดันพื้นที่"
         },
         "pros": {
           "en": [
@@ -13757,7 +13985,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -14552,7 +14784,11 @@ var CQB_DATA = {
         "role": {
           "en": "Manual-Cycle Challenge Rifle",
           "tc": "手動栓動挑戰型步槍",
-          "sc": "手动栓动挑战型步枪"
+          "sc": "手动栓动挑战型步枪",
+          "ja": "手動排莢・チャレンジライフル",
+          "ko": "수동 장전 챌린지 소총",
+          "ru": "Винтовка с ручной перезарядкой для челленджа",
+          "th": "ปืนไรเฟิลบรรจุมือสายท้าทาย"
         },
         "pros": {
           "en": [
@@ -14606,7 +14842,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -14677,7 +14917,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -15404,7 +15648,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -15455,7 +15703,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -16310,7 +16562,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -16361,7 +16617,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -17115,7 +17375,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -17169,7 +17433,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -18011,7 +18279,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -18062,7 +18334,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -18857,7 +19133,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -18908,7 +19188,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -19763,7 +20047,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -19814,7 +20102,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -19885,7 +20177,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -20645,7 +20941,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -20699,7 +20999,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -20770,7 +21074,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -21550,7 +21858,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -21601,7 +21913,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -22416,7 +22732,11 @@ var CQB_DATA = {
         "role": {
           "en": "Manual-Cycle Challenge Rifle",
           "tc": "手動栓動挑戰型步槍",
-          "sc": "手动栓动挑战型步枪"
+          "sc": "手动栓动挑战型步枪",
+          "ja": "手動排莢・チャレンジライフル",
+          "ko": "수동 장전 챌린지 소총",
+          "ru": "Винтовка с ручной перезарядкой для челленджа",
+          "th": "ปืนไรเฟิลบรรจุมือสายท้าทาย"
         },
         "pros": {
           "en": [
@@ -22470,7 +22790,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -23325,7 +23649,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -23379,7 +23707,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -24214,7 +24546,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -24265,7 +24601,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -24336,7 +24676,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -25116,7 +25460,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -25167,7 +25515,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -25238,7 +25590,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -26018,7 +26374,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -26069,7 +26429,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -26140,7 +26504,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -26920,7 +27288,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -26971,7 +27343,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -27042,7 +27418,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -27822,7 +28202,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -27873,7 +28257,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -27944,7 +28332,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -28724,7 +29116,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -28775,7 +29171,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -28846,7 +29246,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -29626,7 +30030,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -29677,7 +30085,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -29748,7 +30160,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -30528,7 +30944,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -30579,7 +30999,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -30650,7 +31074,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -31370,7 +31798,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -31421,7 +31853,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -31492,7 +31928,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -32272,7 +32712,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -32323,7 +32767,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -32394,7 +32842,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -33134,7 +33586,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -33185,7 +33641,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -33256,7 +33716,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -33976,7 +34440,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -34027,7 +34495,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -34098,7 +34570,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -34858,7 +35334,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -34909,7 +35389,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -34980,7 +35464,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -35760,7 +36248,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -35814,7 +36306,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Assault Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "アサルトライフル",
+          "ko": "돌격소총",
+          "ru": "Штурмовая винтовка",
+          "th": "ปืนไรเฟิลจู่โจม"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -35885,7 +36381,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -36625,7 +37125,11 @@ var CQB_DATA = {
         "role": {
           "en": "Versatile CQB Pointman Rifle",
           "tc": "全能室內攻堅突擊步槍",
-          "sc": "全能室内攻坚突击步枪"
+          "sc": "全能室内攻坚突击步枪",
+          "ja": "汎用CQB先鋒ライフル",
+          "ko": "다목적 CQB 선봉 소총",
+          "ru": "Универсальная штурмовая винтовка для CQB",
+          "th": "ปืนไรเฟิลแนวหน้า CQB สารพัดประโยชน์"
         },
         "pros": {
           "en": [
@@ -36676,7 +37180,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Sniper Rifle",
           "tc": "狙擊步槍",
-          "sc": "狙击步枪"
+          "sc": "狙击步枪",
+          "ja": "スナイパーライフル",
+          "ko": "저격소총",
+          "ru": "Снайперская винтовка",
+          "th": "ปืนไรเฟิลซุ่มยิง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -37126,7 +37634,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -37177,7 +37689,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Sniper Rifle",
           "tc": "狙擊步槍",
-          "sc": "狙击步枪"
+          "sc": "狙击步枪",
+          "ja": "スナイパーライフル",
+          "ko": "저격소총",
+          "ru": "Снайперская винтовка",
+          "th": "ปืนไรเฟิลซุ่มยิง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -37676,7 +38192,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -37730,7 +38250,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rifle",
           "tc": "步槍",
-          "sc": "步枪"
+          "sc": "步枪",
+          "ja": "ライフル",
+          "ko": "소총",
+          "ru": "Винтовка",
+          "th": "ปืนไรเฟิล"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -37801,7 +38325,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -38225,7 +38753,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -38279,7 +38811,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Muzzle-Loaded Long Gun",
           "tc": "前膛裝填長槍",
-          "sc": "前膛装填长枪"
+          "sc": "前膛装填长枪",
+          "ja": "前装式長銃",
+          "ko": "전장식 장총",
+          "ru": "Дульнозарядное длинноствольное",
+          "th": "ปืนยาวบรรจุปากกระบอก"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -38827,7 +39363,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -38878,7 +39418,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Anti-Material Rifle",
           "tc": "反器材步槍",
-          "sc": "反器材步枪"
+          "sc": "反器材步枪",
+          "ja": "対物ライフル",
+          "ko": "대물 저격총",
+          "ru": "Крупнокалиберная винтовка",
+          "th": "ไรเฟิลต่อต้านวัตถุ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -38949,7 +39493,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -39482,7 +40030,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -39536,7 +40088,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Anti-Material Rifle",
           "tc": "反器材步槍",
-          "sc": "反器材步枪"
+          "sc": "反器材步枪",
+          "ja": "対物ライフル",
+          "ko": "대물 저격총",
+          "ru": "Крупнокалиберная винтовка",
+          "th": "ไรเฟิลต่อต้านวัตถุ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -39607,7 +40163,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -40071,7 +40631,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -40122,7 +40686,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Anti-Material Rifle",
           "tc": "反器材步槍",
-          "sc": "反器材步枪"
+          "sc": "反器材步枪",
+          "ja": "対物ライフル",
+          "ko": "대물 저격총",
+          "ru": "Крупнокалиберная винтовка",
+          "th": "ไรเฟิลต่อต้านวัตถุ"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -40193,7 +40761,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -40568,7 +41140,11 @@ var CQB_DATA = {
         "role": {
           "en": "Anti-Material & Overwatch Marksman",
           "tc": "反器材穿透與致命狙擊核心",
-          "sc": "反器材穿透与致命狙击核心"
+          "sc": "反器材穿透与致命狙击核心",
+          "ja": "対物狙撃 & オーバーウォッチ射手",
+          "ko": "대물 저격 & 엄호 지정사수",
+          "ru": "Крупнокалиберный снайпер и прикрытие",
+          "th": "พลซุ่มยิงต่อต้านวัตถุและคุ้มกันระยะไกล"
         },
         "pros": {
           "en": [
@@ -40619,7 +41195,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -40862,7 +41442,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -40916,7 +41500,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -41386,7 +41974,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -41440,7 +42032,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Handgun",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ハンドガン",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -41511,7 +42107,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -41866,7 +42466,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -41917,7 +42521,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -41988,7 +42596,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -42363,7 +42975,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -42417,7 +43033,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -42488,7 +43108,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -42883,7 +43507,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -42937,7 +43565,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -43008,7 +43640,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -43363,7 +43999,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -43414,7 +44054,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -43844,7 +44488,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -43895,7 +44543,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -43966,7 +44618,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -44341,7 +44997,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -44395,7 +45055,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -44845,7 +45509,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -44899,7 +45567,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -45349,7 +46021,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -45403,7 +46079,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -45873,7 +46553,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Mobility Room Clearer",
           "tc": "高機動極速清房衝鋒槍",
-          "sc": "高机动极速清房冲锋枪"
+          "sc": "高机动极速清房冲锋枪",
+          "ja": "高機動・室内クリアリング特化",
+          "ko": "고기동 실내 소탕 특화 화기",
+          "ru": "Высокомобильный штурмовик для зачистки комнат",
+          "th": "อาวุธคล่องตัวสูงสำหรับเคลียร์ห้อง"
         },
         "pros": {
           "en": [
@@ -45927,7 +46611,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -45998,7 +46686,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -46698,7 +47390,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -46752,7 +47448,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -47607,7 +48307,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -47661,7 +48365,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -48496,7 +49204,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -48550,7 +49262,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -49365,7 +50081,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -49416,7 +50136,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -50271,7 +50995,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -50325,7 +51053,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -51079,7 +51811,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -51130,7 +51866,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -51201,7 +51941,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -51941,7 +52685,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -51992,7 +52740,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -52746,7 +53498,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -52797,7 +53553,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -53551,7 +54311,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -53605,7 +54369,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -53676,7 +54444,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -54396,7 +55168,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -54450,7 +55226,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -54521,7 +55301,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -55281,7 +56065,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -55335,7 +56123,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -55406,7 +56198,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -56166,7 +56962,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -56223,7 +57023,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -56294,7 +57098,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -56965,7 +57773,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -57016,7 +57828,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -57087,7 +57903,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -57807,7 +58627,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -57861,7 +58685,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -57932,7 +58760,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -58652,7 +59484,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -58703,7 +59539,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Primary",
@@ -59518,7 +60358,11 @@ var CQB_DATA = {
         "role": {
           "en": "Point-Blank Breaching Specialist",
           "tc": "破門極近距一擊制止專家",
-          "sc": "破门极近距一击制止专家"
+          "sc": "破门极近距一击制止专家",
+          "ja": "ゼロ距離・突入ブリーチング特化",
+          "ko": "초근접 돌파 브리칭 전문가",
+          "ru": "Специалист по штурму в упор",
+          "th": "ผู้เชี่ยวชาญการบุกทะลวงระยะเผาขน"
         },
         "pros": {
           "en": [
@@ -59569,7 +60413,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Muzzle-Loaded",
           "tc": "前膛裝填步槍",
-          "sc": "前膛装填步枪"
+          "sc": "前膛装填步枪",
+          "ja": "前装銃",
+          "ko": "전장식 총기",
+          "ru": "Дульнозарядное оружие",
+          "th": "ปืนบรรจุปากกระบอก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -60058,7 +60906,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -60109,7 +60961,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -60180,7 +61036,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -60601,7 +61461,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -60652,7 +61516,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Grenade Launcher",
           "tc": "榴彈發射器",
-          "sc": "榴弹发射器"
+          "sc": "榴弹发射器",
+          "ja": "グレネードランチャー",
+          "ko": "유탄발사기",
+          "ru": "Гранатомёт",
+          "th": "เครื่องยิงลูกระเบิด"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -60854,7 +61722,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -60905,7 +61777,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -60976,7 +61852,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -61351,7 +62231,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -61405,7 +62289,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -61476,7 +62364,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -61851,7 +62743,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -61905,7 +62801,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -61976,7 +62876,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -62397,7 +63301,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Breaching Secondary",
           "tc": "特化型破門 / 奇襲副武器",
-          "sc": "特化型破门 / 奇袭副武器"
+          "sc": "特化型破门 / 奇袭副武器",
+          "ja": "突入特化・タクティカル副装備",
+          "ko": "돌파 특화 전술 보조무기",
+          "ru": "Специализированное штурмовое вторичное оружие",
+          "th": "อาวุธรองเฉพาะทางสำหรับบุกทะลวง"
         },
         "pros": {
           "en": [
@@ -62451,7 +63359,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -62700,7 +63612,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Caliber Alpha Hand Cannon",
           "tc": "高口徑單發重擊左輪手槍",
-          "sc": "高口径单发重击左轮手枪"
+          "sc": "高口径单发重击左轮手枪",
+          "ja": "大口径・単発高火力ハンドキャノン",
+          "ko": "대구경 고화력 핸드캐논",
+          "ru": "Крупнокалиберная ручная пушка с высоким альфа-уроном",
+          "th": "ปืนพกใหญ่ดาเมจต่อนัดสูงมาก"
         },
         "pros": {
           "en": [
@@ -62754,7 +63670,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -62825,7 +63745,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -62978,7 +63902,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Caliber Alpha Hand Cannon",
           "tc": "高口徑單發重擊左輪手槍",
-          "sc": "高口径单发重击左轮手枪"
+          "sc": "高口径单发重击左轮手枪",
+          "ja": "大口径・単発高火力ハンドキャノン",
+          "ko": "대구경 고화력 핸드캐논",
+          "ru": "Крупнокалиберная ручная пушка с высоким альфа-уроном",
+          "th": "ปืนพกใหญ่ดาเมจต่อนัดสูงมาก"
         },
         "pros": {
           "en": [
@@ -63032,7 +63960,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -63103,7 +64035,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -63277,7 +64213,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Caliber Alpha Hand Cannon",
           "tc": "高口徑單發重擊左輪手槍",
-          "sc": "高口径单发重击左轮手枪"
+          "sc": "高口径单发重击左轮手枪",
+          "ja": "大口径・単発高火力ハンドキャノン",
+          "ko": "대구경 고화력 핸드캐논",
+          "ru": "Крупнокалиберная ручная пушка с высоким альфа-уроном",
+          "th": "ปืนพกใหญ่ดาเมจต่อนัดสูงมาก"
         },
         "pros": {
           "en": [
@@ -63331,7 +64271,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -63402,7 +64346,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Fabrique Militaire",
           "tc": "Fabrique Militaire 軍工契約",
-          "sc": "Fabrique Militaire 军工契约"
+          "sc": "Fabrique Militaire 军工契约",
+          "ja": "Fabrique Militaire（軍需工場契約）",
+          "ko": "Fabrique Militaire (군수 공장 계약)",
+          "ru": "Fabrique Militaire (Военная фабрика)",
+          "th": "Fabrique Militaire (สัญญาโรงงานทหาร)"
         },
         "availability_i18n": null
       },
@@ -63757,7 +64705,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -63808,7 +64760,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Handgun",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ハンドガン",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -63879,7 +64835,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Imperial Weapons Collection",
           "tc": "Imperial Weapons Collection 帝國軍械契約",
-          "sc": "Imperial Weapons Collection 帝国军械契约"
+          "sc": "Imperial Weapons Collection 帝国军械契约",
+          "ja": "Imperial Weapons Collection（帝国兵器コレクション）",
+          "ko": "Imperial Weapons Collection (제국 무기 컬렉션)",
+          "ru": "Imperial Weapons Collection (Имперская коллекция)",
+          "th": "Imperial Weapons Collection (คอลเลกชันอาวุธจักรวรรดิ)"
         },
         "availability_i18n": null
       },
@@ -64280,7 +65240,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -64331,7 +65295,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -64847,7 +65815,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -64898,7 +65870,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -65394,7 +66370,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -65445,7 +66425,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -65714,7 +66698,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -65765,7 +66753,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -65836,7 +66828,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Ravenwood Armaments & Redline Group",
           "tc": "Ravenwood Armaments & Redline Group 聯合契約",
-          "sc": "Ravenwood Armaments & Redline Group 联合契约"
+          "sc": "Ravenwood Armaments & Redline Group 联合契约",
+          "ja": "Ravenwood Armaments & Redline Group",
+          "ko": "Ravenwood Armaments & Redline Group",
+          "ru": "Ravenwood Armaments & Redline Group",
+          "th": "Ravenwood Armaments & Redline Group"
         },
         "availability_i18n": null
       },
@@ -66010,7 +67006,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -66064,7 +67064,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -66540,7 +67544,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -66591,7 +67599,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -66840,7 +67852,11 @@ var CQB_DATA = {
         "role": {
           "en": "Tactical Backup Sidearm",
           "tc": "戰術緊急備援手槍",
-          "sc": "战术紧急备援手枪"
+          "sc": "战术紧急备援手枪",
+          "ja": "タクティカル予備サイドアーム",
+          "ko": "전술 예비 보조 권총",
+          "ru": "Тактический запасной пистолет",
+          "th": "ปืนพกสำรองยุทธวิธี"
         },
         "pros": {
           "en": [
@@ -66894,7 +67910,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -67304,7 +68324,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -67355,7 +68379,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -67618,7 +68646,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -67669,7 +68701,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Auto Pistol",
           "tc": "衝鋒手槍",
-          "sc": "冲锋手枪"
+          "sc": "冲锋手枪",
+          "ja": "フルオートピストル",
+          "ko": "자동 권총",
+          "ru": "Автоматический пистолет",
+          "th": "ปืนพกอัตโนมัติ"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -67740,7 +68776,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -67960,7 +69000,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -68011,7 +69055,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Machine Pistol",
           "tc": "衝鋒手槍",
-          "sc": "冲锋手枪"
+          "sc": "冲锋手枪",
+          "ja": "マシンピストル",
+          "ko": "기관권총",
+          "ru": "Автоматический пистолет",
+          "th": "ปืนพกกล"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -68082,7 +69130,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Vzorek",
           "tc": "Vzorek 軍工契約",
-          "sc": "Vzorek 军工契约"
+          "sc": "Vzorek 军工契约",
+          "ja": "Vzorek（東欧試作兵工廠）",
+          "ko": "Vzorek (동유럽 병기창 계약)",
+          "ru": "Vzorek (Восточноевропейский контракт)",
+          "th": "Vzorek (สัญญาคลังแสงยุโรปตะวันออก)"
         },
         "availability_i18n": null
       },
@@ -68503,7 +69555,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -68554,7 +69610,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Personal Defense Weapon",
           "tc": "個人防衛武器 (PDW)",
-          "sc": "个人防卫武器 (PDW)"
+          "sc": "个人防卫武器 (PDW)",
+          "ja": "個人防衛火器 (PDW)",
+          "ko": "개인방어화기 (PDW)",
+          "ru": "Оружие самообороны (PDW)",
+          "th": "อาวุธป้องกันตัว (PDW)"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -68625,7 +69685,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -69066,7 +70130,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -69120,7 +70188,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Submachine Gun",
           "tc": "衝鋒槍",
-          "sc": "冲锋枪"
+          "sc": "冲锋枪",
+          "ja": "サブマシンガン (SMG)",
+          "ko": "기관단총 (SMG)",
+          "ru": "Пистолет-пулемёт (SMG)",
+          "th": "ปืนกลมือ (SMG)"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -69191,7 +70263,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Modular Precision Defense",
           "tc": "Modular Precision Defense 模組精準防務契約",
-          "sc": "Modular Precision Defense 模组精准防务契约"
+          "sc": "Modular Precision Defense 模组精准防务契约",
+          "ja": "Modular Precision Defense（精密防衛契約）",
+          "ko": "Modular Precision Defense (모듈러 정밀 방어)",
+          "ru": "Modular Precision Defense (Модульная точная оборона)",
+          "th": "Modular Precision Defense (สัญญาป้องกันแม่นยำ)"
         },
         "availability_i18n": null
       },
@@ -69612,7 +70688,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -69663,7 +70743,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Machine Pistol",
           "tc": "衝鋒手槍",
-          "sc": "冲锋手枪"
+          "sc": "冲锋手枪",
+          "ja": "マシンピストル",
+          "ko": "기관권총",
+          "ru": "Автоматический пистолет",
+          "th": "ปืนพกกล"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -70179,7 +71263,11 @@ var CQB_DATA = {
         "role": {
           "en": "Pocket Full-Auto CQB Sprayer",
           "tc": "隨身全自動近戰火力副手",
-          "sc": "随身全自动近战火力副手"
+          "sc": "随身全自动近战火力副手",
+          "ja": "携帯型フルオートCQB制圧サブ武器",
+          "ko": "휴대용 전자동 근접전 제압 화기",
+          "ru": "Карманный автоматический ствол для CQB",
+          "th": "ปืนพกกลยิงรัวระยะประชิดขนาดพกพา"
         },
         "pros": {
           "en": [
@@ -70230,7 +71318,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -70310,7 +71402,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (27.07.2026 – 16.08.2026): Marketplace Only",
           "tc": "限時活動限定 (2026/07/27 - 08/16)：目前僅限市場交易取得",
-          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取"
+          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取",
+          "ja": "イベント限定 (2026/07/27–08/16)：マーケットプレイス限定",
+          "ko": "이벤트 한정 (2026.07.27–08.16): 마켓플레이스 전용",
+          "ru": "Эксклюзив события (27.07.2026 – 16.08.2026): только Рынок",
+          "th": "เฉพาะอีเวนต์ (27.07.2026 – 16.08.2026): เฉพาะตลาดกลางเท่านั้น"
         }
       },
       "overview": {
@@ -70664,7 +71760,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -70718,7 +71818,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Carbine",
           "tc": "卡賓槍",
-          "sc": "卡宾枪"
+          "sc": "卡宾枪",
+          "ja": "カービン",
+          "ko": "카빈",
+          "ru": "Карабин",
+          "th": "ปืนคาร์ไบน์"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -70798,7 +71902,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (27.07.2026 – 16.08.2026): Marketplace Only",
           "tc": "限時活動限定 (2026/07/27 - 08/16)：目前僅限市場交易取得",
-          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取"
+          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取",
+          "ja": "イベント限定 (2026/07/27–08/16)：マーケットプレイス限定",
+          "ko": "이벤트 한정 (2026.07.27–08.16): 마켓플레이스 전용",
+          "ru": "Эксклюзив события (27.07.2026 – 16.08.2026): только Рынок",
+          "th": "เฉพาะอีเวนต์ (27.07.2026 – 16.08.2026): เฉพาะตลาดกลางเท่านั้น"
         }
       },
       "overview": {
@@ -71330,7 +72438,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -71384,7 +72496,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -71464,7 +72580,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (27.07.2026 – 16.08.2026): Marketplace Only",
           "tc": "限時活動限定 (2026/07/27 - 08/16)：目前僅限市場交易取得",
-          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取"
+          "sc": "限时活动限定 (2026/07/27 - 08/16)：目前仅限市场交易获取",
+          "ja": "イベント限定 (2026/07/27–08/16)：マーケットプレイス限定",
+          "ko": "이벤트 한정 (2026.07.27–08.16): 마켓플레이스 전용",
+          "ru": "Эксклюзив события (27.07.2026 – 16.08.2026): только Рынок",
+          "th": "เฉพาะอีเวนต์ (27.07.2026 – 16.08.2026): เฉพาะตลาดกลางเท่านั้น"
         }
       },
       "overview": {
@@ -71778,7 +72898,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -71829,7 +72953,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -71909,7 +73037,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Weekly Leaderboard Top 3 Reward or Marketplace",
           "tc": "每週排行榜前 3 名獎勵，或透過市場交易取得",
-          "sc": "每周排行榜前 3 名奖励，或通过市场交易获取"
+          "sc": "每周排行榜前 3 名奖励，或通过市场交易获取",
+          "ja": "週間ランキングTOP3報酬 または マーケットプレイス",
+          "ko": "주간 리더보드 TOP 3 보상 또는 마켓플레이스",
+          "ru": "Награда Топ-3 недельного рейтинга или Рынок",
+          "th": "รางวัล Top 3 ตารางอันดับประจำสัปดาห์ หรือ ตลาดกลาง"
         }
       },
       "overview": {
@@ -72223,7 +73355,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -72277,7 +73413,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -72357,7 +73497,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Requisition or Marketplace",
           "tc": "可透過物資徵召 (Requisition) 或市場交易取得",
-          "sc": "可通过物资征召 (Requisition) 或市场交易获取"
+          "sc": "可通过物资征召 (Requisition) 或市场交易获取",
+          "ja": "補給申請（Requisition）または マーケットプレイス",
+          "ko": "보급 신청(Requisition) 또는 마켓플레이스",
+          "ru": "Запрос снабжения или Рынок",
+          "th": "เบิกยุทโธปกรณ์ (Requisition) หรือ ตลาดกลาง"
         }
       },
       "overview": {
@@ -72671,7 +73815,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -72725,7 +73873,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -72805,7 +73957,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Weekly Leaderboard Top 3 Reward or Marketplace",
           "tc": "每週排行榜前 3 名獎勵，或透過市場交易取得",
-          "sc": "每周排行榜前 3 名奖励，或通过市场交易获取"
+          "sc": "每周排行榜前 3 名奖励，或通过市场交易获取",
+          "ja": "週間ランキングTOP3報酬 または マーケットプレイス",
+          "ko": "주간 리더보드 TOP 3 보상 또는 마켓플레이스",
+          "ru": "Награда Топ-3 недельного рейтинга или Рынок",
+          "th": "รางวัล Top 3 ตารางอันดับประจำสัปดาห์ หรือ ตลาดกลาง"
         }
       },
       "overview": {
@@ -73119,7 +74275,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -73173,7 +74333,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -73253,7 +74417,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (22.10.2026 – 05.11.2026): Boss Drop (Classic Mode, excl. Allik) or Marketplace",
           "tc": "限時活動限定 (2026/10/22 - 11/05)：經典模式 Boss 掉落 (Allik 除外) 或市場交易",
-          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易"
+          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易",
+          "ja": "イベント限定 (2026/10/22–11/05)：ボスドロップ（クラシック・Allik除く）またはマーケットプレイス",
+          "ko": "이벤트 한정 (2026.10.22–11.05): 보스 드롭 (클래식 모드, Allik 제외) 또는 마켓플레이스",
+          "ru": "Эксклюзив события (22.10.2026 – 05.11.2026): дроп с босса (Классика, кроме Allik) или Рынок",
+          "th": "เฉพาะอีเวนต์ (22.10.2026 – 05.11.2026): ดรอปจากบอส (โหมดคลาสสิก ยกเว้น Allik) หรือตลาดกลาง"
         }
       },
       "overview": {
@@ -73567,7 +74735,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -73621,7 +74793,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -73701,7 +74877,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (22.10.2026 – 05.11.2026): Boss Drop (Classic Mode, excl. Allik) or Marketplace",
           "tc": "限時活動限定 (2026/10/22 - 11/05)：經典模式 Boss 掉落 (Allik 除外) 或市場交易",
-          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易"
+          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易",
+          "ja": "イベント限定 (2026/10/22–11/05)：ボスドロップ（クラシック・Allik除く）またはマーケットプレイス",
+          "ko": "이벤트 한정 (2026.10.22–11.05): 보스 드롭 (클래식 모드, Allik 제외) 또는 마켓플레이스",
+          "ru": "Эксклюзив события (22.10.2026 – 05.11.2026): дроп с босса (Классика, кроме Allik) или Рынок",
+          "th": "เฉพาะอีเวนต์ (22.10.2026 – 05.11.2026): ดรอปจากบอส (โหมดคลาสสิก ยกเว้น Allik) หรือตลาดกลาง"
         }
       },
       "overview": {
@@ -74015,7 +75195,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -74066,7 +75250,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -74146,7 +75334,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Event Exclusive (22.10.2026 – 05.11.2026): Boss Drop (Classic Mode, excl. Allik) or Marketplace",
           "tc": "限時活動限定 (2026/10/22 - 11/05)：經典模式 Boss 掉落 (Allik 除外) 或市場交易",
-          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易"
+          "sc": "限时活动限定 (2026/10/22 - 11/05)：经典模式 Boss 掉落 (Allik 除外) 或市场交易",
+          "ja": "イベント限定 (2026/10/22–11/05)：ボスドロップ（クラシック・Allik除く）またはマーケットプレイス",
+          "ko": "이벤트 한정 (2026.10.22–11.05): 보스 드롭 (클래식 모드, Allik 제외) 또는 마켓플레이스",
+          "ru": "Эксклюзив события (22.10.2026 – 05.11.2026): дроп с босса (Классика, кроме Allik) или Рынок",
+          "th": "เฉพาะอีเวนต์ (22.10.2026 – 05.11.2026): ดรอปจากบอส (โหมดคลาสสิก ยกเว้น Allik) หรือตลาดกลาง"
         }
       },
       "overview": {
@@ -74460,7 +75652,11 @@ var CQB_DATA = {
         "role": {
           "en": "Limited-Edition Event Collector Weapon",
           "tc": "限時活動典藏戰術武器",
-          "sc": "限时活动典藏战术武器"
+          "sc": "限时活动典藏战术武器",
+          "ja": "期間限定イベント・コレクターズ兵器",
+          "ko": "한정판 이벤트 수집용 무기",
+          "ru": "Лимитированное коллекционное оружие события",
+          "th": "อาวุธสะสมลิมิเต็ดประจำอีเวนต์"
         },
         "pros": {
           "en": [
@@ -74514,7 +75710,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rocket Launcher",
           "tc": "火箭發射器",
-          "sc": "火箭发射器"
+          "sc": "火箭发射器",
+          "ja": "ロケットランチャー",
+          "ko": "로켓 발사기",
+          "ru": "Ракетная установка",
+          "th": "เครื่องยิงจรวด"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -74585,7 +75785,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -74920,7 +76124,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -74971,7 +76179,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Handgun",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ハンドガン",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -75042,7 +76254,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -75437,7 +76653,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -75488,7 +76708,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Handgun",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ハンドガン",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -75568,7 +76792,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -75988,7 +77216,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -76039,7 +77271,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Sawed-Off Rifle",
           "tc": "削短型步槍",
-          "sc": "削短型步枪"
+          "sc": "削短型步枪",
+          "ja": "ソードオフ・ライフル",
+          "ko": "소드오프 소총",
+          "ru": "Обрез винтовки",
+          "th": "ปืนไรเฟิลตัดลำกล้อง"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -76110,7 +77346,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -76511,7 +77751,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -76565,7 +77809,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -76645,7 +77893,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -77097,7 +78349,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -77151,7 +78407,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shotgun",
           "tc": "霰彈槍",
-          "sc": "霰弹枪"
+          "sc": "霰弹枪",
+          "ja": "ショットガン",
+          "ko": "산탄총",
+          "ru": "Дробовик",
+          "th": "ปืนลูกซอง"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -77222,7 +78482,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -77537,7 +78801,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -77591,7 +78859,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -77662,7 +78934,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -77830,7 +79106,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -77881,7 +79161,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -77952,7 +79236,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -78353,7 +79641,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -78404,7 +79696,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol (Nail gun)",
           "tc": "手槍 (射釘槍)",
-          "sc": "手枪 (射钉枪)"
+          "sc": "手枪 (射钉枪)",
+          "ja": "ピストル（ネイルガン）",
+          "ko": "권총 (네일건)",
+          "ru": "Пистолет (гвоздомёт)",
+          "th": "ปืนพก (ปืนยิงตะปู)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -78475,7 +79771,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -78583,7 +79883,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -78634,7 +79938,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Electroshock Weapon",
           "tc": "電擊武器",
-          "sc": "电击武器"
+          "sc": "电击武器",
+          "ja": "スタンガン / 電撃兵器",
+          "ko": "전기충격기",
+          "ru": "Электрошокер",
+          "th": "อาวุธช็อตไฟฟ้า"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -78714,7 +80022,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -79166,7 +80478,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -79220,7 +80536,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "TBA",
           "tc": "待確認",
-          "sc": "待确认"
+          "sc": "待确认",
+          "ja": "未定 (TBA)",
+          "ko": "미정 (TBA)",
+          "ru": "Будет объявлено (TBA)",
+          "th": "รอประกาศ (TBA)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -79291,7 +80611,11 @@ var CQB_DATA = {
         "contract_i18n": {
           "en": "Marketplace / Rare Enemy Drop",
           "tc": "市場交易 / 敵人低機率掉落",
-          "sc": "市场交易 / 敌人低几率掉落"
+          "sc": "市场交易 / 敌人低几率掉落",
+          "ja": "マーケットプレイス / レア敵ドロップ",
+          "ko": "마켓플레이스 / 희귀 적 드롭",
+          "ru": "Рынок / Редкий трофей с врагов",
+          "th": "ตลาดกลาง / ดรอปหายากจากศัตรู"
         },
         "availability_i18n": null
       },
@@ -79606,7 +80930,11 @@ var CQB_DATA = {
         "role": {
           "en": "Specialized Tactical Utility Platform",
           "tc": "特殊戰術奇襲平台",
-          "sc": "特殊战术奇袭平台"
+          "sc": "特殊战术奇袭平台",
+          "ja": "特殊戦術ユーティリティ装備",
+          "ko": "특수 전술 유틸리티 플랫폼",
+          "ru": "Специализированная тактическая утилитарная платформа",
+          "th": "อาวุธยุทธวิธีอเนกประสงค์เฉพาะทาง"
         },
         "pros": {
           "en": [
@@ -79660,7 +80988,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Heavy Magnum Pistol",
           "tc": "重型麥格農手槍",
-          "sc": "重型马格南手枪"
+          "sc": "重型马格南手枪",
+          "ja": "大型マグナム拳銃",
+          "ko": "중형 매그넘 권총",
+          "ru": "Тяжёлый пистолет Магнум",
+          "th": "ปืนพกแม็กนั่มขนาดหนัก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -79740,7 +81072,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Moderators Exclusive",
           "tc": "管理員專屬限定 (Mods Exclusive)",
-          "sc": "管理员专属限定 (Mods Exclusive)"
+          "sc": "管理员专属限定 (Mods Exclusive)",
+          "ja": "モデレーター限定",
+          "ko": "운영자(모더레이터) 전용",
+          "ru": "Эксклюзив для модераторов",
+          "th": "เฉพาะผู้ดูแลระบบ"
         }
       },
       "overview": {
@@ -80054,7 +81390,11 @@ var CQB_DATA = {
         "role": {
           "en": "Developer / Staff Exclusive Overpowered Asset",
           "tc": "開發團隊限定特權武裝",
-          "sc": "开发团队限定特权武装"
+          "sc": "开发团队限定特权武装",
+          "ja": "開発者・スタッフ限定の規格外兵器",
+          "ko": "개발자/스태프 전용 초월급 무기",
+          "ru": "Сверхмощный эксклюзив разработчиков / персонала",
+          "th": "อาวุธสุดโกงเฉพาะผู้พัฒนาและทีมงาน"
         },
         "pros": {
           "en": [
@@ -80105,7 +81445,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Revolver",
           "tc": "左輪手槍",
-          "sc": "左轮手枪"
+          "sc": "左轮手枪",
+          "ja": "リボルバー",
+          "ko": "리볼버",
+          "ru": "Револьвер",
+          "th": "ปืนลูกโม่"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -80185,7 +81529,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Developers Exclusive",
           "tc": "開發團隊專屬限定 (Devs Exclusive)",
-          "sc": "开发团队专属限定 (Devs Exclusive)"
+          "sc": "开发团队专属限定 (Devs Exclusive)",
+          "ja": "開発者限定",
+          "ko": "개발자 전용",
+          "ru": "Эксклюзив для разработчиков",
+          "th": "เฉพาะผู้พัฒนา"
         }
       },
       "overview": {
@@ -80312,7 +81660,11 @@ var CQB_DATA = {
         "role": {
           "en": "Developer / Staff Exclusive Overpowered Asset",
           "tc": "開發團隊限定特權武裝",
-          "sc": "开发团队限定特权武装"
+          "sc": "开发团队限定特权武装",
+          "ja": "開発者・スタッフ限定の規格外兵器",
+          "ko": "개발자/스태프 전용 초월급 무기",
+          "ru": "Сверхмощный эксклюзив разработчиков / персонала",
+          "th": "อาวุธสุดโกงเฉพาะผู้พัฒนาและทีมงาน"
         },
         "pros": {
           "en": [
@@ -80363,7 +81715,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Heavy Pistol",
           "tc": "重型手槍",
-          "sc": "重型手枪"
+          "sc": "重型手枪",
+          "ja": "大型ピストル",
+          "ko": "대구경 권총",
+          "ru": "Тяжёлый пистолет",
+          "th": "ปืนพกขนาดหนัก"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -80443,7 +81799,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Testers Exclusive",
           "tc": "測試員專屬限定 (Testers Exclusive)",
-          "sc": "测试员专属限定 (Testers Exclusive)"
+          "sc": "测试员专属限定 (Testers Exclusive)",
+          "ja": "テスター限定",
+          "ko": "테스터 전용",
+          "ru": "Эксклюзив для тестеров",
+          "th": "เฉพาะผู้ทดสอบระบบ"
         }
       },
       "overview": {
@@ -80757,7 +82117,11 @@ var CQB_DATA = {
         "role": {
           "en": "Developer / Staff Exclusive Overpowered Asset",
           "tc": "開發團隊限定特權武裝",
-          "sc": "开发团队限定特权武装"
+          "sc": "开发团队限定特权武装",
+          "ja": "開発者・スタッフ限定の規格外兵器",
+          "ko": "개발자/스태프 전용 초월급 무기",
+          "ru": "Сверхмощный эксклюзив разработчиков / персонала",
+          "th": "อาวุธสุดโกงเฉพาะผู้พัฒนาและทีมงาน"
         },
         "pros": {
           "en": [
@@ -80814,7 +82178,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Revolver",
           "tc": "左輪手槍",
-          "sc": "左轮手枪"
+          "sc": "左轮手枪",
+          "ja": "リボルバー",
+          "ko": "리볼버",
+          "ru": "Револьвер",
+          "th": "ปืนลูกโม่"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -80894,7 +82262,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Wiki Staff Exclusive",
           "tc": "Wiki 編輯團隊專屬限定 (Wiki Staff)",
-          "sc": "Wiki 编辑团队专属限定 (Wiki Staff)"
+          "sc": "Wiki 编辑团队专属限定 (Wiki Staff)",
+          "ja": "Wikiスタッフ限定",
+          "ko": "Wiki 스태프 전용",
+          "ru": "Эксклюзив для команды Wiki",
+          "th": "เฉพาะทีมงาน Wiki"
         }
       },
       "overview": {
@@ -81297,7 +82669,11 @@ var CQB_DATA = {
         "role": {
           "en": "Developer / Staff Exclusive Overpowered Asset",
           "tc": "開發團隊限定特權武裝",
-          "sc": "开发团队限定特权武装"
+          "sc": "开发团队限定特权武装",
+          "ja": "開発者・スタッフ限定の規格外兵器",
+          "ko": "개발자/스태프 전용 초월급 무기",
+          "ru": "Сверхмощный эксклюзив разработчиков / персонала",
+          "th": "อาวุธสุดโกงเฉพาะผู้พัฒนาและทีมงาน"
         },
         "pros": {
           "en": [
@@ -81349,7 +82725,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "LMG",
           "tc": "輕機槍",
-          "sc": "轻机枪"
+          "sc": "轻机枪",
+          "ja": "軽機関銃 (LMG)",
+          "ko": "경기관총 (LMG)",
+          "ru": "Ручной пулемёт (LMG)",
+          "th": "ปืนกลเบา (LMG)"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -81429,7 +82809,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Gold Vending Machine or Marketplace",
           "tc": "僅限黃金販賣機 (Gold Vending Machine) 或市場交易取得",
-          "sc": "仅限黄金贩卖机 (Gold Vending Machine) 或市场交易获取"
+          "sc": "仅限黄金贩卖机 (Gold Vending Machine) 或市场交易获取",
+          "ja": "ゴールド自販機 または マーケットプレイス",
+          "ko": "골드 자판기 또는 마켓플레이스",
+          "ru": "Золотой торговый автомат или Рынок",
+          "th": "ตู้ขายอัตโนมัติสีทอง หรือ ตลาดกลาง"
         }
       },
       "overview": {
@@ -81743,7 +83127,11 @@ var CQB_DATA = {
         "role": {
           "en": "Belt-Fed Heavy Suppression Prototype",
           "tc": "彈鏈重火力壓制原型機槍",
-          "sc": "弹链重火力压制原型机枪"
+          "sc": "弹链重火力压制原型机枪",
+          "ja": "ベルト給弾式・重制圧プロトタイプ",
+          "ko": "탄띠 급탄 중화력 제압 프로토타입",
+          "ru": "Прототип ленточного пулемёта подавления",
+          "th": "ต้นแบบปืนกลสายกระสุนยิงกดดันหนัก"
         },
         "pros": {
           "en": [
@@ -81794,7 +83182,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Pistol",
           "tc": "手槍",
-          "sc": "手枪"
+          "sc": "手枪",
+          "ja": "ピストル",
+          "ko": "권총",
+          "ru": "Пистолет",
+          "th": "ปืนพก"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -82362,7 +83754,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Caliber .50 Sidearm Cannon",
           "tc": "大口徑 .50 重型制止手槍",
-          "sc": "大口径 .50 重型制止手枪"
+          "sc": "大口径 .50 重型制止手枪",
+          "ja": ".50口径・大火力ハンドキャノン",
+          "ko": ".50 구경 대구경 핸드캐논 보조무기",
+          "ru": "Крупнокалиберная .50 ручная пушка",
+          "th": "ปืนพกใหญ่ลำกล้อง .50 พลังทำลายสูง"
         },
         "pros": {
           "en": [
@@ -82413,7 +83809,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Rocket Launcher",
           "tc": "火箭發射器",
-          "sc": "火箭发射器"
+          "sc": "火箭发射器",
+          "ja": "ロケットランチャー",
+          "ko": "로켓 발사기",
+          "ru": "Ракетная установка",
+          "th": "เครื่องยิงจรวด"
         },
         "weapon_slot": {
           "en": "Secondary",
@@ -82596,7 +83996,11 @@ var CQB_DATA = {
         "role": {
           "en": "Secondary Pocket Anti-Armor Launcher",
           "tc": "副手單發破陣火箭筒",
-          "sc": "副手单发破阵火箭筒"
+          "sc": "副手单发破阵火箭筒",
+          "ja": "副装備・携帯対戦車ロケットランチャー",
+          "ko": "보조 휴대용 대전차 발사기",
+          "ru": "Вторичный карманный противотанковый гранатомёт",
+          "th": "เครื่องยิงต่อต้านเกราะขนาดพกพาช่องรอง"
         },
         "pros": {
           "en": [
@@ -82647,7 +84051,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Melee",
           "tc": "近戰武器",
-          "sc": "近战武器"
+          "sc": "近战武器",
+          "ja": "近接武器",
+          "ko": "근접 무기",
+          "ru": "Оружие ближнего боя",
+          "th": "อาวุธระยะประชิด"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -82727,7 +84135,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Boss Allik Drop",
           "tc": "市場交易，或擊殺初始 Boss Allik 掉落",
-          "sc": "市场交易，或击杀初始 Boss Allik 掉落"
+          "sc": "市场交易，或击杀初始 Boss Allik 掉落",
+          "ja": "マーケットプレイス または ボス Allik ドロップ",
+          "ko": "마켓플레이스 또는 보스 Allik 드롭",
+          "ru": "Рынок или дроп с босса Allik",
+          "th": "ตลาดกลาง หรือ ดรอปจากบอส Allik"
         }
       },
       "overview": {
@@ -82813,7 +84225,11 @@ var CQB_DATA = {
         "role": {
           "en": "Heavy Breaching & Armor-Crushing Melee",
           "tc": "重型破門與破甲近戰重鎚",
-          "sc": "重型破门与破甲近战重锤"
+          "sc": "重型破门与破甲近战重锤",
+          "ja": "重突入 & 重装粉砕近接武器",
+          "ko": "중형 돌파 및 장갑 파쇄 근접 무기",
+          "ru": "Тяжёлое штурмовое и бронедробящее оружие",
+          "th": "อาวุธประชิดพังประตูและบดขยี้เกราะ"
         },
         "pros": {
           "en": [
@@ -82864,7 +84280,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Melee",
           "tc": "近戰武器",
-          "sc": "近战武器"
+          "sc": "近战武器",
+          "ja": "近接武器",
+          "ko": "근접 무기",
+          "ru": "Оружие ближнего боя",
+          "th": "อาวุธระยะประชิด"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -82944,7 +84364,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -83030,7 +84454,11 @@ var CQB_DATA = {
         "role": {
           "en": "Dual-Purpose Armor-Piercing Melee",
           "tc": "雙用途破甲近戰戰術斧",
-          "sc": "双用途破甲近战战术斧"
+          "sc": "双用途破甲近战战术斧",
+          "ja": "多用途・対アーマー貫通近接武器",
+          "ko": "다목적 방탄 관통 근접 무기",
+          "ru": "Универсальное бронебойное оружие ближнего боя",
+          "th": "อาวุธประชิดเจาะเกราะอเนกประสงค์"
         },
         "pros": {
           "en": [
@@ -83081,7 +84509,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Melee",
           "tc": "近戰武器",
-          "sc": "近战武器"
+          "sc": "近战武器",
+          "ja": "近接武器",
+          "ko": "근접 무기",
+          "ru": "Оружие ближнего боя",
+          "th": "อาวุธระยะประชิด"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -83161,7 +84593,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -83247,7 +84683,11 @@ var CQB_DATA = {
         "role": {
           "en": "High-Speed Sweeping Melee",
           "tc": "高速長距橫掃近戰武器",
-          "sc": "高速长距横扫近战武器"
+          "sc": "高速长距横扫近战武器",
+          "ja": "高速薙ぎ払い・近接スイーパー",
+          "ko": "고속 광역 타격 근접 무기",
+          "ru": "Скоростное размашистое оружие ближнего боя",
+          "th": "อาวุธประชิดฟาดกวาดความเร็วสูง"
         },
         "pros": {
           "en": [
@@ -83298,7 +84738,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Melee",
           "tc": "近戰武器",
-          "sc": "近战武器"
+          "sc": "近战武器",
+          "ja": "近接武器",
+          "ko": "근접 무기",
+          "ru": "Оружие ближнего боя",
+          "th": "อาวุธระยะประชิด"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -83378,7 +84822,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -83464,7 +84912,11 @@ var CQB_DATA = {
         "role": {
           "en": "Balanced High-Momentum Slashing Blade",
           "tc": "均衡高動能近戰開山刀",
-          "sc": "均衡高动能近战开山刀"
+          "sc": "均衡高动能近战开山刀",
+          "ja": "高威力バランス型斬撃ブレード",
+          "ko": "균형 잡힌 고위력 참격 근접 무기",
+          "ru": "Сбалансированный рубящий клинок",
+          "th": "อาวุธมีคมฟันแรงสมดุลสูง"
         },
         "pros": {
           "en": [
@@ -83516,7 +84968,11 @@ var CQB_DATA = {
         "weapon_class": {
           "en": "Shield",
           "tc": "防彈盾牌",
-          "sc": "防弹盾牌"
+          "sc": "防弹盾牌",
+          "ja": "防弾シールド",
+          "ko": "방탄 방패",
+          "ru": "Баллистический щит",
+          "th": "โล่กันกระสุน"
         },
         "weapon_slot": {
           "en": "Tertiary",
@@ -83596,7 +85052,11 @@ var CQB_DATA = {
         "availability_i18n": {
           "en": "Marketplace or Rare Enemy Drop",
           "tc": "僅限市場交易，或擊殺敵人低機率掉落",
-          "sc": "仅限市场交易，或击杀敌人低几率掉落"
+          "sc": "仅限市场交易，或击杀敌人低几率掉落",
+          "ja": "マーケットプレイス または レア敵ドロップ",
+          "ko": "마켓플레이스 또는 희귀 적 드롭",
+          "ru": "Рынок или редкий трофей с врагов",
+          "th": "ตลาดกลาง หรือ ดรอปหายากจากศัตรู"
         }
       },
       "overview": {
@@ -83696,7 +85156,11 @@ var CQB_DATA = {
         "role": {
           "en": "Mobile Ballistic Cover & Pointman Shield",
           "tc": "移動彈道掩體與破門先鋒盾牌",
-          "sc": "移动弹道掩体与破门先锋盾牌"
+          "sc": "移动弹道掩体与破门先锋盾牌",
+          "ja": "移動式防弾カバー & 先鋒シールド",
+          "ko": "이동식 방탄 엄폐물 & 선봉 방패",
+          "ru": "Мобильное баллистическое укрытие и щит штурмовика",
+          "th": "โล่กันกระสุนเคลื่อนที่สำหรับแนวหน้า"
         },
         "pros": {
           "en": [
